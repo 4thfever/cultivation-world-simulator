@@ -1,0 +1,39 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Died from severe injuries"
+msgstr "Ağır yaralardan öldü"
+
+msgid "Died of old age"
+msgstr "Yaşlılıktan öldü"
+
+# Cultivation System - Realm
+# Realm Status
+msgid "Needs breakthrough"
+msgstr "Atılım gerekiyor"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Not at bottleneck, no breakthrough needed"
+msgstr "Darboğazda değil, atılım gerekmiyor"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "{realm}{stage}(Level {level}). At bottleneck: {status}"
+msgstr "{realm}{stage} (Seviye {level}). Darboğazda: {status}"
+
+msgid "{realm}{stage}(Level {level}){status}"
+msgstr "{realm}{stage} (Seviye {level}){status}"

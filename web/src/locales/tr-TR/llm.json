@@ -1,0 +1,123 @@
+{
+  "loading": "Yükleniyor...",
+  "fetch_failed": "Ayarlar alınamadı",
+  "test_success": "Bağlantı çalışıyor",
+  "save_success": "Ayarlar kaydedildi",
+  "test_save_failed": "Denenemedi ya da kaydedilemedi: {error}",
+  "test_save_failed_title": "Denenemedi ya da Kaydedilemedi",
+  "api_key_required": "API anahtarını gir",
+  "base_url_required": "Base URL'yi gir",
+  "api_key_saved_hint": "API anahtarın kayıtlı. Aynısını kullanmak için boş bırak, değiştirmek için yenisini yaz.",
+  "preset_applied": "{name} hazır ayarı uygulandı ({extra})",
+  "preset_extra_key": "API anahtarını gir",
+  "preset_extra_keep_saved_key": "kayıtlı API anahtarın kullanılacak, sağlayıcıyı değiştirdiysen yenisini gir",
+  "preset_extra_keep_draft_key": "yazdığın API anahtarı korundu",
+  "preset_extra_local": "yerel Ollama'da API anahtarı gerekmez, Ollama'nın açık ve modelin indirilmiş olduğundan emin ol",
+  "clear_key": {
+    "title": "Kayıtlı API anahtarı silinsin mi?",
+    "content": "Silersen, anahtar isteyen sağlayıcılar yeni bir API anahtarı girene kadar çalışmaz.",
+    "confirm": "Sil",
+    "success": "Kayıtlı API anahtarı silindi",
+    "failed": "API anahtarı silinemedi"
+  },
+  "sections": {
+    "normal_model_config": "Ana Model Ayarı",
+    "fast_model_config": "Hızlı Model Ayarı",
+    "quick_fill": "Hazır Ayarlar",
+    "api_config": "API Ayarı",
+    "model_selection": "Model Seçimi",
+    "run_mode": "Çalışma Biçimi"
+  },
+  "labels": {
+    "separate_fast_config": "Hızlı model için ayrı bir servis kullan",
+    "api_key": "API Anahtarı",
+    "base_url": "Base URL",
+    "normal_model": "Ana Model (Normal)",
+    "fast_model": "Hızlı Model (Fast)",
+    "max_concurrent_requests": "Aynı Anda En Fazla İstek",
+    "what_is_api": "API nedir, nereden alınır?",
+    "api_format": "API Biçimi"
+  },
+  "descs": {
+    "separate_fast_config": "Açarsan hızlı model kendi Base URL'sini, API anahtarını ve API biçimini kullanır. Kapalıyken ana modelin ayarlarını paylaşır.",
+    "normal_model": "Karmaşık kararlar, hikâye yazımı ve benzeri işler için.",
+    "fast_model": "Basit kararlar, sık yaşanan etkileşimler ve benzeri işler için.",
+    "max_concurrent_requests": "Yapay zekâya aynı anda gönderilen istek sayısı. Yükseltirsen oyun hızlanır ama sağlayıcının sınırına takılabilirsin. Önerilen: 5-20."
+  },
+  "placeholders": {
+    "api_key": "API anahtarını buraya yaz (genellikle sk- ile başlar)",
+    "api_key_saved": "Kayıtlı anahtarı değiştirmek için yenisini yaz",
+    "base_url": "https://api.example.com/v1",
+    "normal_model": "ör. gpt-4, claude-3-opus, qwen-plus",
+    "fast_model": "ör. gpt-3.5-turbo, qwen3.5-flash",
+    "max_concurrent_requests": "Varsayılan: 10"
+  },
+  "modes": {
+    "default": "Dengeli (Varsayılan)",
+    "default_desc": "Modeli işe göre seçer (önerilen)",
+    "normal": "Akıllı (Normal)",
+    "normal_desc": "Her iş için ana modeli kullanır",
+    "fast": "Hızlı (Fast)",
+    "fast_desc": "Her iş için hızlı modeli kullanır"
+  },
+  "formats": {
+    "openai": "OpenAI Uyumlu",
+    "openai_desc": "Çoğu sağlayıcı destekler",
+    "anthropic": "Anthropic",
+    "anthropic_desc": "Doğrudan Anthropic Claude API"
+  },
+  "actions": {
+    "testing": "Bağlantı deneniyor...",
+    "test_and_save": "Bağlantıyı Dene ve Kaydet",
+    "clear_saved_key": "Kayıtlı Anahtarı Sil"
+  },
+  "help": {
+    "title": "API Nedir? Ayar Rehberi",
+    "q1_title": "🌐 1. API nedir?",
+    "q1_content": "API'yi bir telefon hattı gibi düşün. Oyunun kendisi düşünemez, bu hattan uzaktaki bir yapay zekâ \"beynine\" (Qwen ya da DeepSeek sunucuları gibi) bağlanır. Oyun her ay sonunda karakterlerin ne yapacağına karar verirken gerekli bilgileri bu hattan yapay zekâya gönderir, o da düşünüp cevabı geri yollar.",
+    "q2_title": "⚡ 2. Önerilen modeller (2025)",
+    "q2_qwen": "Alibaba'nın modeli. Kararlı çalışır, bol ücretsiz kotası vardır, yeni başlayanlar için uygundur.",
+    "q2_deepseek": "Fiyatına göre çok iyidir, Çince metinlerde mantığı güçlüdür.",
+    "q2_gemini": "Google'ın modeli. Genel olarak en üst düzeydedir.",
+    "q3_title": "📝 3. Ayarlar nasıl doldurulur?",
+    "q3_content": "API'yi aldıktan sonra şu üç bilgiyi girmen gerekir. Hepsi genellikle sağlayıcının belgelerinde yazar:",
+    "q3_format_note": "⚠️ Not: Oyun hem OpenAI uyumlu hem de Anthropic API biçimini destekler. Sağlayıcıların çoğu OpenAI uyumludur. Doğrudan Anthropic API'ye bağlanıyorsan API Biçimi bölümünden \"Anthropic\" seçeneğini işaretle. Hazır ayarları kullanmanı öneririz.",
+    "q3_base_url": "API Base URL: Yapay zekânın giriş kapısı. Sağlayıcı verir (ör. https://api.deepseek.com).",
+    "q3_api_key": "API Anahtarı: Kimliğin. Hesap şifresi gibidir.",
+    "q3_model_name": "Model Adı: Sunucuya hangi \"beyni\" kullanacağını söyler, ör. deepseek-chat ya da gemini-3-flash-preview.",
+    "q4_title": "🔗 4. Anahtar nereden alınır?",
+    "q5_title": "🛡️ 5. Güvenlik notu",
+    "q5_p1": "API anahtarın yalnızca bilgisayarındaki kullanıcı verileri klasöründe, `secrets.json` dosyasında saklanır. Oyunun bilgisayarında çalışan bölümü, model sağlayıcısıyla doğrudan konuşur. Bu oyun (Cultivation World Simulator) tamamen açık kaynaklıdır ve anahtarını hiçbir üçüncü taraf sunucuya göndermez. settings/secrets dosyalarının durduğu klasörü kimseyle paylaşma.",
+    "q5_p2": "Token kullanımı ücretlidir, maliyeti kendin hesaplamalısın.",
+    "confirm": "Anladım"
+  },
+  "presets": {
+    "openai": "OpenAI",
+    "qwen": "Qwen",
+    "deepseek": "DeepSeek",
+    "minimax": "MiniMax",
+    "longcat": "LongCat",
+    "siliconflow": "SiliconFlow",
+    "openrouter": "OpenRouter",
+    "gemini": "Gemini",
+    "groq": "Groq",
+    "kimi": "Kimi",
+    "ollama": "Ollama",
+    "anthropic": "Anthropic"
+  },
+  "badges": {
+    "recommended": "Öneri",
+    "free": "Ucuz",
+    "local": "Yerel"
+  },
+  "help_links": {
+    "openai": "OpenAI Platform",
+    "qwen": "Aliyun Bailian (Qwen / en çok önerilen)",
+    "deepseek": "DeepSeek Platform (önerilen, ucuz)",
+    "minimax": "MiniMax Platform (1M bağlam, hızlı)",
+    "longcat": "LongCat API Platform (Meituan, bol ücretsiz kota)",
+    "openrouter": "OpenRouter (hepsi bir arada, önerilen)",
+    "siliconflow": "SiliconFlow (Çin'deki modeller bir arada)",
+    "gemini": "Google AI Studio (Gemini)"
+  }
+}

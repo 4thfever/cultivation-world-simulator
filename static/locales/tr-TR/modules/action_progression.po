@@ -1,0 +1,241 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "breakthrough probability increased by {val:.1%}"
+msgstr "Gönlü olgunlaştı, atılım ihtimali {val:.1%} arttı."
+
+# Action: Breakthrough
+msgid "breakthrough_action_name"
+msgstr "Atılım"
+
+msgid "breakthrough_description"
+msgstr ""
+"Âlem atılımını dene (başarırsan ömrün uzar, başaramazsan kısalır. Âlem "
+"yükseldikçe ihtimal düşer)"
+
+msgid "breakthrough_requirements"
+msgstr "Karakter darboğazda olmalı, art arda yapılamaz"
+
+# Action: Cast
+msgid "cast_action_name"
+msgstr "Hazine Dövme"
+
+msgid "cast_description"
+msgstr ""
+"Malzeme harcayıp hazine dövmeyi dene (target_realm: QI_REFINEMENT, "
+"FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
+
+msgid "cast_requirements"
+msgstr "Aynı âlemden 5 malzeme gerekir"
+
+# Action: DualCultivation
+msgid "dual_cultivation_action_name"
+msgstr "Çift Yetişim"
+
+msgid "dual_cultivation_description"
+msgstr ""
+"Sevgi üzerinden Dao'ya varılan çift yetişim sanatı. Karşı taraf kabul de "
+"edebilir, reddedebilir de"
+
+msgid "dual_cultivation_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "dual_cultivation_story_prompt"
+msgstr ""
+"İki yetişimci çift yetişim sırasında birbirine bağlanıyor. Zarif, üstü "
+"kapalı ve duygulu bir sahne anlat. Kişiliklerini, âlem farkını ve "
+"aralarındaki tatlı anları yansıt. Deneyim puanı ya da sayı verme."
+
+# Action: Educate
+msgid "educate_action_name"
+msgstr "Halkı Eğitme"
+
+msgid "educate_description"
+msgstr "Konfüçyüsçü yetişim. Şehirde halkı eğiterek sevap ve şans biriktir."
+
+msgid "educate_requirements"
+msgstr "Konfüçyüsçü öğretiden olmalı ve bir şehirde bulunmalı"
+
+msgid "govern_action_name"
+msgstr "Yöneticilik"
+
+msgid "govern_description"
+msgstr ""
+"Bir şehirde saray adına yöneticilik yapıp saray itibarı ve maaş kazan."
+
+msgid "govern_requirements"
+msgstr "Bir şehirde olmalı. Üç ay sürer."
+
+msgid "excellent progress"
+msgstr "çok iyi gidiyor"
+
+msgid "gained {val} cultivation"
+msgstr "Bir şeyler kavradı, yetişimi {val} arttı."
+
+# Action: Harvest
+msgid "harvest_action_name"
+msgstr "Bitki Toplama"
+
+msgid "harvest_description"
+msgstr "Bulunulan bölgede bitki toplayıp malzeme edin"
+
+msgid "harvest_requirements"
+msgstr ""
+"Bitki bulunan sıradan bir bölgede olmalı, karakterin âlemi bitkininkinden "
+"düşük olmamalı"
+
+# Action: Meditate
+msgid "meditate_action_name"
+msgstr "Meditasyon"
+
+msgid "meditate_description"
+msgstr ""
+"Budist yetişim. Zen meditasyonuyla gönlü durult. Aydınlanma gelirse yetişim "
+"birden çok artar."
+
+msgid "meditate_requirements"
+msgstr "Budist öğretiden olmalı"
+
+# Action: NurtureWeapon
+msgid "nurture_weapon_action_name"
+msgstr "Silah Besleme"
+
+msgid "nurture_weapon_description"
+msgstr "Silahını besleyip ustalığını artır"
+
+msgid "nurture_weapon_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: Refine
+msgid "refine_action_name"
+msgstr "İksir Yapımı"
+
+msgid "refine_description"
+msgstr ""
+"Malzeme harcayıp iksir yapmayı dene (target_realm: QI_REFINEMENT, "
+"FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
+
+msgid "refine_requirements"
+msgstr "Aynı âlemden 3 malzeme gerekir"
+
+# Action: Respire
+msgid "respire_action_name"
+msgstr "Qi Soluma"
+
+msgid "respire_description"
+msgstr ""
+"Göksel Dao'ya uyup Qi solu. Ruhsal enerji ne kadar yoğunsa o kadar iyi "
+"işler."
+
+msgid "respire_requirements"
+msgstr "Daocu öğretiden ya da gezgin yetişimci olmalı"
+
+msgid "respire_sect_hq_members_only"
+msgstr "Tarikat merkezinde yalnızca o tarikatın müritleri Qi soluyabilir."
+
+msgid "respire_efficiency_sect_hq"
+msgstr "düzenli ilerliyor (tarikat merkezi)"
+
+# Action: SelfHeal
+msgid "self_heal_action_name"
+msgstr "İyileşme"
+
+msgid "self_heal_description"
+msgstr ""
+"Meditasyonla yaralarını sar. Tarikat merkezinde tamamen iyileşebilirsin"
+
+msgid "self_heal_requirements"
+msgstr "Can dolu olmamalı"
+
+msgid "slow progress (essence mismatch)"
+msgstr "yavaş ilerliyor (Qi uymuyor)"
+
+msgid "slow progress (sparse essence)"
+msgstr "yavaş ilerliyor (Qi seyrek)"
+
+# Action: Temper
+msgid "temper_action_name"
+msgstr "Beden Sertleştirme"
+
+msgid "temper_description"
+msgstr ""
+"Dışarıdan yardım almadan, ruhsal Qi'ye de güvenmeden bedenini en ağır "
+"talimle sertleştir."
+
+msgid "temper_requirements"
+msgstr "Dövüş öğretisinden olmalı"
+
+msgid "{avatar} begins Zen Meditation."
+msgstr "{avatar} Zen meditasyonuna oturdu."
+
+msgid "{avatar} begins attempting breakthrough"
+msgstr "{avatar} atılımı denemeye başladı"
+
+msgid "{avatar} begins attempting to cast {realm}-tier treasure"
+msgstr "{avatar} {realm} kademesinde bir hazine dövmeye girişti"
+
+msgid "{avatar} begins attempting to refine {realm}-tier elixir"
+msgstr "{avatar} {realm} kademesinde bir iksir yapmaya girişti"
+
+msgid "{avatar} begins educating people in {city}."
+msgstr "{avatar} halkı eğitmeye başladı. Yer: {city}."
+
+msgid "{avatar} begins governing in {city}."
+msgstr "{avatar} yöneticiliğe başladı. Yer: {city}."
+
+msgid "{avatar} begins tempering body strength"
+msgstr "{avatar} Beden Sertleştirmeye başladı"
+
+msgid "{avatar} completed meditation with a peaceful mind."
+msgstr "{avatar} meditasyonu huzur içinde bitirdi."
+
+msgid "{avatar} finished educating people. Merit accumulated (+{exp})."
+msgstr "{avatar} halkı eğitmeyi bitirdi. Sevap kazandı (+{exp})."
+
+msgid ""
+"{avatar} governed effectively in {city}. Court reputation +{reputation}, "
+"salary +{salary} spirit stones."
+msgstr ""
+"{avatar} şehri iyi yönetti: {city}. Saray itibarı +{reputation}, maaş "
+"+{salary} ruh taşı."
+
+msgid ""
+"{avatar} was promoted from {old_rank} to {new_rank} for distinguished "
+"governance."
+msgstr "{avatar} üstün hizmetiyle terfi etti: {old_rank} → {new_rank}."
+
+msgid "{avatar} was governing in {city}."
+msgstr "{avatar} yöneticilik yapıyordu. Yer: {city}."
+
+msgid ""
+"{avatar} completed a round of governance, and new ripples spread through "
+"court and countryside."
+msgstr ""
+"{avatar} bir dönem yöneticiliği tamamladı, sarayda da halk arasında da yeni "
+"dalgalar yayıldı."
+
+msgid "{avatar} healing completed (recovered {amount} HP, current HP {hp})"
+msgstr "{avatar} iyileşti ({amount} can kazandı, şimdiki can {hp})"
+
+msgid "{avatar} successfully cast {realm}-tier {label} '{item}'"
+msgstr "{avatar} {realm} kademesinde bir {label} dövmeyi başardı: \"{item}\""
+
+msgid "{avatar} successfully refined {realm}-tier elixir '{item}'"
+msgstr "{avatar} {realm} kademesinde bir iksir yapmayı başardı: \"{item}\""
+
+msgid "{initiator} invites {target} for dual cultivation"
+msgstr "{initiator}, {target}~e çift yetişim teklif etti"
+
+msgid "Must be in a City to govern."
+msgstr "Yöneticilik için bir şehirde olmalı."

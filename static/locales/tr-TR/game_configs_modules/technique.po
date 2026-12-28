@@ -1,0 +1,526 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. technique.csv: 最基础的法术，凝聚火炎伤敌，简单实用。...
+msgid "TECHNIQUE_10_DESC"
+msgstr "En temel büyü. Alevi toplayıp düşmana vurur, basit ve kullanışlıdır."
+
+#. technique.csv: 火灵诀
+msgid "TECHNIQUE_10_NAME"
+msgstr "Ateş Ruhu Formülü"
+
+#. technique.csv: 纯阳之气，刚猛无铸，克制阴邪。...
+msgid "TECHNIQUE_11_DESC"
+msgstr ""
+"Saf Yang Qi'si. Serttir, durdurulamaz, karanlık ve kötücül olanı bastırır."
+
+#. technique.csv: 纯阳真功
+msgid "TECHNIQUE_11_NAME"
+msgstr "Saf Yang Gerçek Sanatı"
+
+#. technique.csv: 力能扛鼎，气力悠长，如下山猛虎。...
+msgid "TECHNIQUE_13_DESC"
+msgstr "Kazan kaldıracak güç, bitmeyen bir soluk. Dağdan inen kaplan gibi."
+
+#. technique.csv: 搬山诀
+msgid "TECHNIQUE_13_NAME"
+msgstr "Dağ Taşıma Formülü"
+
+#. technique.csv: 不动如山，动如雷震，佛门护法神功。...
+msgid "TECHNIQUE_14_DESC"
+msgstr ""
+"Dururken dağ gibi kıpırtısız, hareket edince gök gürültüsü gibi. Budistlerin"
+" koruyucu sanatı."
+
+#. technique.csv: 不动明王诀
+msgid "TECHNIQUE_14_NAME"
+msgstr "Sarsılmaz Bilge Kral Formülü"
+
+#. technique.csv: 心若冰清，天塌不惊，凝神静气。...
+msgid "TECHNIQUE_16_DESC"
+msgstr ""
+"Gönül buz gibi duruysa gök çökse irkilmez. Zihni toplar, soluğu "
+"dinginleştirir."
+
+#. technique.csv: 凝神冰心诀
+msgid "TECHNIQUE_16_NAME"
+msgstr "Buz Gönül Formülü"
+
+#. technique.csv: 寒气透骨，冻结经脉，阴狠霸道。...
+msgid "TECHNIQUE_17_DESC"
+msgstr "Soğuk Qi kemiğe işler, damarları dondurur. Sinsi ve ezicidir."
+
+#. technique.csv: 玄冰劲
+msgid "TECHNIQUE_17_NAME"
+msgstr "Kara Buz Kudreti"
+
+#. technique.csv: 身法灵动，变幻莫测，逃跑一流。...
+msgid "TECHNIQUE_19_DESC"
+msgstr ""
+"Çevik, durmadan değişen, önceden kestirilemeyen bir hareket sanatı. Kaçmakta"
+" üstüne yoktur."
+
+#. technique.csv: 流云百变身
+msgid "TECHNIQUE_19_NAME"
+msgstr "Akan Bulutun Yüz Dönüşümü"
+
+#. technique.csv: 佛门护教神功，浑身坚若金石，寻常兵刃难伤。
+msgid "TECHNIQUE_1_DESC"
+msgstr ""
+"Budistlerin inancı koruyan sanatı. Bütün beden metal ve taş gibi sertleşir, "
+"sıradan silahlar işlemez."
+
+#. technique.csv: 混元金身
+msgid "TECHNIQUE_1_NAME"
+msgstr "İlksel Altın Beden"
+
+#. technique.csv: 借力腾空，左脚踩右脚，直上青云九霄。
+msgid "TECHNIQUE_20_DESC"
+msgstr ""
+"Güç alıp havalanır. Sol ayağıyla sağ ayağına basıp dokuz kat göğe yükselir."
+
+#. technique.csv: 踏云步
+msgid "TECHNIQUE_20_NAME"
+msgstr "Bulut Basan Adım"
+
+#. technique.csv: 收敛气息，如枯木死灰，令人难以察觉。...
+msgid "TECHNIQUE_22_DESC"
+msgstr ""
+"Soluğu ve Qi'yi saklar. Kuru ağaç, soğumuş kül gibi fark edilmez kılar."
+
+#. technique.csv: 敛息术
+msgid "TECHNIQUE_22_NAME"
+msgstr "Soluk Gizleme Sanatı"
+
+#. technique.csv: 如鬼魅般难以捉摸，步法诡异，令人眼花缭乱。
+msgid "TECHNIQUE_23_DESC"
+msgstr "Hayalet gibi ele geçmez. Tuhaf adımları göz kamaştırır."
+
+#. technique.csv: 幻影迷踪步
+msgid "TECHNIQUE_23_NAME"
+msgstr "Hayalet İz Adımı"
+
+#. technique.csv: 道家正宗法术，掌心发雷，震慑妖邪。...
+msgid "TECHNIQUE_25_DESC"
+msgstr ""
+"Daocuların has büyüsü. Avuçtan yıldırım çıkar, iblisleri ve kötülüğü "
+"yıldırır."
+
+#. technique.csv: 掌心雷
+msgid "TECHNIQUE_25_NAME"
+msgstr "Avuç Yıldırımı"
+
+#. technique.csv: 役使五行之雷，刚猛霸道，无坚不摧。...
+msgid "TECHNIQUE_26_DESC"
+msgstr ""
+"Beş elementin yıldırımlarına hükmeder. Serttir, ezicidir, kıramayacağı şey "
+"yoktur."
+
+#. technique.csv: 五雷正法
+msgid "TECHNIQUE_26_NAME"
+msgstr "Beş Yıldırımın Hak Yolu"
+
+#. technique.csv: 燃烧精血，短暂爆发实力，事后虚弱。...
+msgid "TECHNIQUE_28_DESC"
+msgstr ""
+"Öz kanını yakıp gücünü kısa süreliğine patlatır, sonrasında güçsüz bırakır."
+
+#. technique.csv: 燃血爆元术
+msgid "TECHNIQUE_28_NAME"
+msgstr "Kan Yakan Öz Patlaması"
+
+#. technique.csv: 强行吸取他人灵力为己用，霸道异常，常有反噬风险。
+msgid "TECHNIQUE_29_DESC"
+msgstr ""
+"Başkasının ruh gücünü zorla emip kendine katar. Olağanüstü ezicidir, ama "
+"çoğu zaman geri tepme tehlikesi taşır."
+
+#. technique.csv: 吞灵归元功
+msgid "TECHNIQUE_29_NAME"
+msgstr "Ruh Yutan Kaynağa Dönüş Sanatı"
+
+#. technique.csv: 运气成钟，护持周身，反震外力。...
+msgid "TECHNIQUE_2_DESC"
+msgstr ""
+"Qi'yi çan biçiminde toplayıp bedeni korur, dışarıdan gelen gücü geri "
+"yansıtır."
+
+#. technique.csv: 金钟罩
+msgid "TECHNIQUE_2_NAME"
+msgstr "Altın Çan Kalkanı"
+
+#. technique.csv: 一剑枯荣，斩尽日月星辰，乃剑道至高境界。
+msgid "TECHNIQUE_30_DESC"
+msgstr ""
+"Tek kılıçla soldurur, tek kılıçla yeşertir. Güneşi, ayı, yıldızları biçer. "
+"Kılıç yolunun en yüksek basamağıdır."
+
+#. technique.csv: 斩星枯荣剑
+msgid "TECHNIQUE_30_NAME"
+msgstr "Yıldız Biçen Kılıç"
+
+#. technique.csv: 引九天雷霆入剑，煌煌天威，荡尽群魔。...
+msgid "TECHNIQUE_31_DESC"
+msgstr ""
+"Dokuz kat göğün yıldırımını kılıca indirir. Göğün görkemiyle bütün iblisleri"
+" silip süpürür."
+
+#. technique.csv: 九霄御雷术
+msgid "TECHNIQUE_31_NAME"
+msgstr "Dokuz Göğün Yıldırım Sanatı"
+
+#. technique.csv: 君不见沧浪之水天上来，奔流到海不复回。...
+msgid "TECHNIQUE_32_DESC"
+msgstr ""
+"Görmez misin, dalgalı sular gökten iner, denize koşar da bir daha dönmez."
+
+#. technique.csv: 沧浪剑意
+msgid "TECHNIQUE_32_NAME"
+msgstr "Dalgalı Su Kılıç Niyeti"
+
+#. technique.csv: 上古木系至高功法，生生不息，枯木逢春。
+msgid "TECHNIQUE_33_DESC"
+msgstr ""
+"Eski çağdan kalma, Ağaç elementinin en yüce tekniği. Yaşam durmadan "
+"yenilenir, kuru ağaç yeniden bahara kavuşur."
+
+#. technique.csv: 乙木长生诀
+msgid "TECHNIQUE_33_NAME"
+msgstr "Yi Ağacı Uzun Ömür Formülü"
+
+#. technique.csv: 以气引神，力若龙象，举手投足，镇压诸邪。
+msgid "TECHNIQUE_34_DESC"
+msgstr ""
+"Qi ile ruhu yönlendirir. Gücü ejderha ve fil gibidir, her hareketi kötülüğü "
+"ezer."
+
+#. technique.csv: 龙象镇魔功
+msgid "TECHNIQUE_34_NAME"
+msgstr "Ejderha ve Fil İblis Bastırma Sanatı"
+
+#. technique.csv: 入海为鱼，扶摇为鸟。阴阳变化，极速与吞噬并存。
+msgid "TECHNIQUE_35_DESC"
+msgstr ""
+"Denize dalınca balık, göğe yükselince kuş olur. Yin ve Yang dönüşür, hız ile"
+" yutuş bir arada yaşar."
+
+#. technique.csv: 垂天阴阳翼
+msgid "TECHNIQUE_35_NAME"
+msgstr "Göğü Örten Yin Yang Kanatları"
+
+#. technique.csv: 以无限空间证道，掌控虚空，先天立于不败之地。
+msgid "TECHNIQUE_36_DESC"
+msgstr ""
+"Dao'yu sonsuz mekânla kanıtlar. Boşluğa hükmeder, daha baştan yenilmezdir."
+
+#. technique.csv: 太虚行者录
+msgid "TECHNIQUE_36_NAME"
+msgstr "Yüce Boşluk Gezgininin Kaydı"
+
+#. technique.csv: 太上忘情，非无情，乃忘情。至公至正，威力...
+msgid "TECHNIQUE_37_DESC"
+msgstr ""
+"En yüce olan duyguyu unutur. Duygusuzluk değil, duyguyu aşmaktır. Tam bir "
+"adalet, sınırsız bir güç."
+
+#. technique.csv: 太上忘情篇
+msgid "TECHNIQUE_37_NAME"
+msgstr "Yüce Duyguyu Unutma Kitabı"
+
+#. technique.csv: 乘天地之正，而御六气之辩，以游无穷。...
+msgid "TECHNIQUE_38_DESC"
+msgstr ""
+"Göğün ve yerin doğruluğuna biner, altı Qi'nin değişimini dizginler, "
+"sonsuzlukta gezinir."
+
+#. technique.csv: 逍遥游
+msgid "TECHNIQUE_38_NAME"
+msgstr "Kaygısız Gezinti"
+
+#. technique.csv: 吞噬万千体质本源，以后天返先天，铸就混沌之躯。
+msgid "TECHNIQUE_39_DESC"
+msgstr ""
+"On binlerce bedenin özünü yutar, sonradan kazanılanı doğuştan olana çevirir,"
+" Kaos Bedeni'ni döver."
+
+#. technique.csv: 混沌噬灵诀
+msgid "TECHNIQUE_39_NAME"
+msgstr "Kaos Ruh Yutma Formülü"
+
+#. technique.csv: 魔门至高宝典，包罗万象，直指破碎虚空之境。
+msgid "TECHNIQUE_40_DESC"
+msgstr ""
+"Kötü yolun en yüce kitabı. Her şeyi içine alır, doğruca boşluğu parçalama "
+"basamağını gösterir."
+
+#. technique.csv: 罗刹魔典
+msgid "TECHNIQUE_40_NAME"
+msgstr "Rakşasa İblis Kitabı"
+
+#. technique.csv: 血海不枯，真身不死。演化亿万血神子...
+msgid "TECHNIQUE_41_DESC"
+msgstr ""
+"Kan denizi kurumadıkça gerçek beden ölmez. Yüz milyonlarca kan tanrısı "
+"evladı doğurur."
+
+#. technique.csv: 血海不灭经
+msgid "TECHNIQUE_41_NAME"
+msgstr "Kan Denizinin Yok Edilmez Kutsal Kitabı"
+
+#. technique.csv: 通过吞噬天地异火进化功法，潜力无限，号令万火...
+msgid "TECHNIQUE_42_DESC"
+msgstr ""
+"Göğün ve yerin olağanüstü alevlerini yuttukça gelişir. Sınırı yoktur, bütün "
+"ateşlere söz geçirir."
+
+#. technique.csv: 九转火源经
+msgid "TECHNIQUE_42_NAME"
+msgstr "Dokuz Dönüşlü Ateş Kaynağı Kitabı"
+
+#. technique.csv: 以天地为炉鼎，种魔种，夺天地造化，死中求生。
+msgid "TECHNIQUE_43_DESC"
+msgstr ""
+"Göğü ve yeri kazan yapar, iblis tohumu eker, evrenin yaratma gücünü çalar, "
+"ölümün içinde yaşam arar."
+
+#. technique.csv: 种魔夺天诀
+msgid "TECHNIQUE_43_NAME"
+msgstr "İblis Eken Gök Çalan Formül"
+
+#. technique.csv: 专修神识，能分心多用，操控万千法器傀儡。...
+msgid "TECHNIQUE_44_DESC"
+msgstr ""
+"Yalnızca ruh algısını geliştirir. Dikkatini bölüp on binlerce hazineyi ve "
+"kuklayı aynı anda yönetir."
+
+#. technique.csv: 千念分神术
+msgid "TECHNIQUE_44_NAME"
+msgstr "Bin Düşünceye Bölünen Ruh Sanatı"
+
+#. technique.csv: 阴阳大道，极乐飞升。双修之至高法门。...
+msgid "TECHNIQUE_45_DESC"
+msgstr ""
+"Yin ve Yang'ın büyük Dao'su, sonsuz hazla göğe yükseliş. Çift yetişimin en "
+"yüce yolu."
+
+#. technique.csv: 大乐赋
+msgid "TECHNIQUE_45_NAME"
+msgstr "Büyük Haz Şiiri"
+
+#. technique.csv: 域外天魔之舞，勾魂摄魄，乱人心智。...
+msgid "TECHNIQUE_46_DESC"
+msgstr ""
+"Dış âlem iblislerinin dansı. Canı ve ruhu ele geçirir, aklı bulandırır."
+
+#. technique.csv: 天魔舞
+msgid "TECHNIQUE_46_NAME"
+msgstr "Göksel İblis Dansı"
+
+#. technique.csv: 体迅飞凫，飘忽若神，动无常则，若危若安。
+msgid "TECHNIQUE_47_DESC"
+msgstr ""
+"Bedeni uçan ördekten hızlı, süzülüşü tanrısal. Hareketi kural tanımaz, "
+"düşecek gibi görünür ama güvendedir."
+
+#. technique.csv: 烟波渺步
+msgid "TECHNIQUE_47_NAME"
+msgstr "Sisli Dalga Adımı"
+
+#. technique.csv: 神魂不灭，超脱彼岸。修成无量法身，万劫不磨。
+msgid "TECHNIQUE_48_DESC"
+msgstr ""
+"Ruh sönmez, öte kıyıya geçer. Ölçüsüz Dharma bedenini kazanan, on bin "
+"felakette aşınmaz."
+
+#. technique.csv: 无量寂灭经
+msgid "TECHNIQUE_48_NAME"
+msgstr "Ölçüsüz Nirvana Kitabı"
+
+#. technique.csv: 佛门护法金刚之怒，如雷霆万钧，震慑一切邪魔，荡涤世间污秽。
+msgid "TECHNIQUE_49_DESC"
+msgstr ""
+"Budizm'in koruyucu Vajra'sının öfkesi. Yıldırım gibi iner, bütün iblisleri "
+"titretir, dünyanın kirini yıkar."
+
+#. technique.csv: 大威德金刚雷
+msgid "TECHNIQUE_49_NAME"
+msgstr "Yamantaka Vajra Yıldırımı"
+
+#. technique.csv: 木系基础功法，气息绵长，有驻颜延寿之效。
+msgid "TECHNIQUE_4_DESC"
+msgstr ""
+"Ağaç elementinin temel tekniği. Soluğu uzatır, gençliği korur, ömrü artırır."
+
+#. technique.csv: 青元长生功
+msgid "TECHNIQUE_4_NAME"
+msgstr "Yeşil Öz Uzun Ömür Sanatı"
+
+#. technique.csv: 唵嘛呢叭咪吽。佛门至高咒语，蕴含无尽愿力，能净化世间一切罪业与灾厄。
+msgid "TECHNIQUE_50_DESC"
+msgstr ""
+"Om Mani Padme Hum. Budizm'in en yüce mantrası. Bitmeyen bir adak gücü taşır,"
+" dünyanın bütün günahını ve felaketini arıtabilir."
+
+#. technique.csv: 六字大明咒
+msgid "TECHNIQUE_50_NAME"
+msgstr "Altı Heceli Büyük Mantra"
+
+#. technique.csv: 阴损毒辣，专破内家真气，触之即死。...
+msgid "TECHNIQUE_51_DESC"
+msgstr ""
+"Sinsi ve zalimdir. İç yetişimin gerçek Qi'sini bozar, dokunduğunu öldürür."
+
+#. technique.csv: 幽冥玄阴爪
+msgid "TECHNIQUE_51_NAME"
+msgstr "Öte Dünya Kara Yin Pençesi"
+
+#. technique.csv: 身化雷霆，瞬息千里，原地只留残影重重。
+msgid "TECHNIQUE_52_DESC"
+msgstr ""
+"Beden yıldırıma döner, göz açıp kapayana dek bin li gider. Geride yalnızca "
+"üst üste gölgeler kalır."
+
+#. technique.csv: 雷影瞬遁
+msgid "TECHNIQUE_52_NAME"
+msgstr "Yıldırım Gölgesi Kaçışı"
+
+#. technique.csv: 以自身为皮，鲜血为墨。修炼者必先历经剥皮噬血之苦。
+msgid "TECHNIQUE_53_DESC"
+msgstr ""
+"Kendi derini kâğıt, kanını mürekkep yaparsın. Bu yolu tutan önce derisinin "
+"yüzülmesine ve kanının yutulmasına katlanır."
+
+#. technique.csv: 修罗血煞功
+msgid "TECHNIQUE_53_NAME"
+msgstr "Asura Kan Sanatı"
+
+#. technique.csv: 炼器极致，化腐朽为神奇，万物皆可随心炼化。
+msgid "TECHNIQUE_54_DESC"
+msgstr ""
+"Hazine dövmenin doruğu. Çürüğü mucizeye çevirir, her şeyi gönlünce döver."
+
+#. technique.csv: 天工造物诀
+msgid "TECHNIQUE_54_NAME"
+msgstr "Göğün Eliyle Yaratma Formülü"
+
+#. technique.csv: 引周天星力，演化宇宙洪荒，攻防一体。...
+msgid "TECHNIQUE_55_DESC"
+msgstr ""
+"Bütün göğün yıldız gücünü çeker, evrenin ilk halini canlandırır. Saldırı ile"
+" savunma birdir."
+
+#. technique.csv: 万星飞仙阵
+msgid "TECHNIQUE_55_NAME"
+msgstr "On Bin Yıldız Uçan Ölümsüz Dizilimi"
+
+#. technique.csv: 化作一道流金遁光，瞬息万里，乃逃生赶路之绝学。
+msgid "TECHNIQUE_56_DESC"
+msgstr ""
+"Akan altın bir ışığa dönüşüp göz açıp kapayana dek on bin li gider. Kaçmanın"
+" ve yol almanın eşsiz sanatı."
+
+#. technique.csv: 金光遁法
+msgid "TECHNIQUE_56_NAME"
+msgstr "Altın Işık Kaçış Yolu"
+
+#. technique.csv: 天地有正气，杂然赋流形。养胸中浩然之气，诸邪不侵，万法不破。
+msgid "TECHNIQUE_57_DESC"
+msgstr ""
+"Gökte ve yerde doğruluk Qi'si vardır, karışıp türlü biçimlere bürünür. "
+"Göğsünde onu büyüten kişiye kötülük sokulamaz, hiçbir büyü onu yıkamaz."
+
+#. technique.csv: 浩然正气歌
+msgid "TECHNIQUE_57_NAME"
+msgstr "Yüce Doğruluk Ezgisi"
+
+#. technique.csv: 笔落惊风雨，诗成泣鬼神。以圣人之言判春秋功过，一字千金。
+msgid "TECHNIQUE_58_DESC"
+msgstr ""
+"Fırça inince yel ve yağmur irkilir, şiir bitince hayaletler ve tanrılar "
+"ağlar. Tarihin hayrını ve suçunu ermişlerin sözüyle tartar, bir sözü bin "
+"altına bedeldir."
+
+#. technique.csv: 春秋笔法
+msgid "TECHNIQUE_58_NAME"
+msgstr "İlkbahar ve Güz Kalemi"
+
+#. technique.csv: 口含天宪，言出法随。以圣贤之语调动天地规则，令行禁止，莫敢不从。
+msgid "TECHNIQUE_59_DESC"
+msgstr ""
+"Göğün yasası ağzındadır, söylediği olur. Ermişlerin sözüyle göğün ve yerin "
+"kurallarını harekete geçirir. Buyurursa yapılır, yasaklarsa durulur, karşı "
+"gelmeye kimse cesaret edemez."
+
+#. technique.csv: 言出法随
+msgid "TECHNIQUE_59_NAME"
+msgstr "Söz Yasadır"
+
+#. technique.csv: 汲取天地草木精气，生机浩荡，万木臣服。
+msgid "TECHNIQUE_5_DESC"
+msgstr ""
+"Gökteki ve yerdeki bitkilerin özünü çeker. Yaşam gücü taşar, bütün ağaçlar "
+"boyun eğer."
+
+#. technique.csv: 太乙青木气
+msgid "TECHNIQUE_5_NAME"
+msgstr "Taiyi Yeşil Ağaç Qi'si"
+
+#. technique.csv: Draws the purple qi of the rising sun to temper the skin...
+msgid "TECHNIQUE_60_DESC"
+msgstr ""
+"Doğan güneşin mor Qi'sini çekip deriyi döver. Beden ısınır, kan ve Qi dolar."
+
+#. technique.csv: Sun Tempering Art
+msgid "TECHNIQUE_60_NAME"
+msgstr "Doğan Güneş Beden Dövme Sanatı"
+
+#. technique.csv: Body like glazed glass...
+msgid "TECHNIQUE_61_DESC"
+msgstr ""
+"Beden sırlı cam gibidir, içi dışı duru. Kötülük sokulamaz, hiçbir şey onu "
+"kıramaz."
+
+#. technique.csv: Radiant Glass Body
+msgid "TECHNIQUE_61_NAME"
+msgstr "Kutsal Işık Cam Bedeni"
+
+#. technique.csv: The supreme technique of the Eternal Bright Palace...
+msgid "TECHNIQUE_62_DESC"
+msgstr ""
+"Sönmez Işık Sarayı'nın eşsiz sanatı. Beden ermişliğe varır, altın gövde "
+"sönmez, ışığı çağlar boyu parlar."
+
+#. technique.csv: Great Bright Golden Body
+msgid "TECHNIQUE_62_NAME"
+msgstr "Büyük Aydınlık Altın Beden"
+
+#. technique.csv: 上善若水，水利万物而不争，绵柔醇厚。...
+msgid "TECHNIQUE_7_DESC"
+msgstr ""
+"En yüce iyilik su gibidir. Su her şeye yarar ama hiçbir şeyle çekişmez. "
+"Yumuşak ve doludur."
+
+#. technique.csv: 若水诀
+msgid "TECHNIQUE_7_NAME"
+msgstr "Su Gibi Formülü"
+
+#. technique.csv: 驾驭滔滔黑水，重若千钧，拳意如深海暗流。
+msgid "TECHNIQUE_8_DESC"
+msgstr ""
+"Coşkun kara suya hükmeder. Bin jun ağırlığındadır, yumruğun niyeti derin "
+"denizin dip akıntısı gibidir."
+
+#. technique.csv: 北冥玄水拳
+msgid "TECHNIQUE_8_NAME"
+msgstr "Kuzey Karanlığı Kara Su Yumruğu"

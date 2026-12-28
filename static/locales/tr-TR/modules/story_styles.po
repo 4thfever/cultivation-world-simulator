@@ -1,0 +1,87 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+# Story Styles
+msgid "story_style.plain_narration"
+msgstr ""
+"Düz anlatım: Ölçülü bir dil, çok az süs, olayları kenardan izleyip kaydeder "
+"gibi."
+
+msgid "story_style.emotion_in_scenery"
+msgstr ""
+"Manzarada duygu: Duyguyu manzara ve mekân taşısın, içteki duygu sahneye "
+"karışsın."
+
+msgid "story_style.freehand_ancient"
+msgstr ""
+"Eski usul serbest fırça: İmgeye ve benzetmeye dayan, kısa tut, anlaşılmaz "
+"eski sözlerden kaçın."
+
+msgid "story_style.marketplace_life"
+msgstr ""
+"Çarşı pazar: Ayağı yere basan, günlük, sade ve doğal bir dil, yapmacıksız."
+
+msgid "story_style.poetic_lyricism"
+msgstr ""
+"Şiirli anlatım: Kısa cümleler, ara sıra koşut söyleyiş. Göndermeyi az "
+"kullan, süse boğma."
+
+msgid "story_style.philosophical_fable"
+msgstr ""
+"Düşündüren kıssa: Olaylar bir soru uyandırsın ya da bir iki keskin söz "
+"söyletsin, öğüt verme."
+
+msgid "story_style.chronicle"
+msgstr ""
+"Vakayiname: Olayları bir tarihçi gibi açık bir sırayla anlat, sıfatı az "
+"kullan."
+
+msgid "story_style.personified_scenery"
+msgstr ""
+"Kişileşen manzara: Manzaraya hafif bir kişilik ver, özlemleri görüntüye "
+"yerleştir, abartma."
+
+msgid "story_style.taoist_nature"
+msgstr ""
+"Daocu doğallık: Anlaşılır Daocu sözlerle metni hafifçe renklendir ve sonunda"
+" tek bir düşünceye bağla."
+
+msgid "story_style.buddhist_emptiness"
+msgstr ""
+"Budist boşluk: Geçiciliği ve boşluğu metne hafifçe sindir, anlaşılmaz hâle "
+"getirme."
+
+msgid "story_style.folk_storytelling"
+msgstr ""
+"Halk hikâyesi: Canlı bir meddahın yazıya dökülmüş sesiyle anlat, hızlı ve "
+"eğlenceli olsun."
+
+msgid "story_style.elegant_scholarly"
+msgstr ""
+"Zarif ve bilgece: Okumuş bir hava, yer yer hafif bir alıntı, hiç gösteriş "
+"yok."
+
+msgid "story_style.bold_and_open"
+msgstr ""
+"Gür ve açık: Geniş sözler, coşkun bir akış, duyguları sakınmadan dosdoğru "
+"söyleme."
+
+msgid "story_style.gorgeous_and_bizarre"
+msgstr ""
+"Görkemli ve tuhaf: Duyulara yüklen, süslü ve baştan çıkarıcı bir dil kullan,"
+" ışık ve renk tuhaf olsun."
+
+msgid "story_style.cold_and_concise"
+msgstr ""
+"Soğuk ve kısa: Kısa cümle kur, her sözün taşa vuran demir gibi ağırlığı "
+"olsun, fazladan duygu koyma."
+
+msgid "story_style.fine_line_drawing"
+msgstr ""
+"İnce çizgi: Süs ekleme, küçük hareketleri ve yüz ifadelerini yakala, ruh bu "
+"ayrıntılardan çıksın."

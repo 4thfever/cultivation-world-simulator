@@ -1,0 +1,5444 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. animal.csv: 拥有上古血脉的巨型妖兽，皮毛如铁，行走间...
+msgid "ANIMAL_10_DESC"
+msgstr ""
+"Eski çağ kanı taşıyan dev canavar. Postu demir gibidir, yürüdükçe yer "
+"yerinden oynar, gücünün sınırı yoktur"
+
+#. animal.csv: 撼地神牛
+msgid "ANIMAL_10_NAME"
+msgstr "Yer Sarsan Tanrısal Boğa"
+
+#. animal.csv: 生存于冻土深处的冷血妖兽，身躯由半透明的...
+msgid "ANIMAL_11_DESC"
+msgstr ""
+"Donmuş toprağın derininde yaşayan soğukkanlı canavar. Bedeni yarı saydam "
+"kemikten ve kırağıdan oluşur, sessizce gelir, avını bir anda dondurur"
+
+#. animal.csv: 冰魄骨蛇
+msgid "ANIMAL_11_NAME"
+msgstr "Buz Ruhlu Kemik Yılan"
+
+#. animal.csv: 天性机敏的灵性兔子，毛色雪白，蕴含微弱灵...
+msgid "ANIMAL_1_DESC"
+msgstr ""
+"Doğuştan uyanık bir ruh tavşanı. Tüyü kar gibi ak, ruh gücü azdır. Uysaldır,"
+" kolay evcilleşir"
+
+#. animal.csv: 灵兔
+msgid "ANIMAL_1_NAME"
+msgstr "Ruh Tavşanı"
+
+#. animal.csv: 凶猛的魔性狼族，体型巨大，拥有强大的魔力...
+msgid "ANIMAL_2_DESC"
+msgstr ""
+"Azgın bir iblis kurt soyu. Bedeni dev gibidir, güçlü bir iblis kudreti, "
+"keskin pençeleri ve dişleri vardır"
+
+#. animal.csv: 魔狼
+msgid "ANIMAL_2_NAME"
+msgstr "İblis Kurdu"
+
+#. animal.csv: 栖息于平原地带的温和灵兽，通体青色，角如...
+msgid "ANIMAL_3_DESC"
+msgstr ""
+"Ovalarda yaşayan uysal ruh canavarı. Baştan aşağı mavidir, boynuzları yeşim "
+"gibidir, Qi'deki değişimi iyi sezer"
+
+#. animal.csv: 青云鹿
+msgid "ANIMAL_3_NAME"
+msgstr "Mavi Bulut Geyiği"
+
+#. animal.csv: 南疆蛮荒中的敏捷猎手，身形如影，爪牙锋利...
+msgid "ANIMAL_4_DESC"
+msgstr ""
+"Güney Yabanı'nın çevik avcısı. Gölge gibi süzülür, pençesi ve dişi "
+"keskindir, sinsice avlanmakta ustadır"
+
+#. animal.csv: 暗影豹
+msgid "ANIMAL_4_NAME"
+msgstr "Gölge Parsı"
+
+#. animal.csv: 无边碧海的古老灵兽，龟甲如碧玉，能操控海...
+msgid "ANIMAL_5_DESC"
+msgstr ""
+"Uçsuz Mavi Deniz'in kadim ruh canavarı. Kabuğu yeşil yeşim gibidir, deniz "
+"suyuna hükmeder, çok uzun yaşar"
+
+#. animal.csv: 碧海龙龟
+msgid "ANIMAL_5_NAME"
+msgstr "Mavi Deniz Ejderha Kaplumbağası"
+
+#. animal.csv: 青峰山脉的强壮守护者，皮毛坚如磐石，力大...
+msgid "ANIMAL_6_DESC"
+msgstr ""
+"Yeşil Doruk Sıradağları'nın güçlü bekçisi. Postu kaya gibi sert, gücü "
+"sınırsız, huyu saf ve uysaldır"
+
+#. animal.csv: 石甲山熊
+msgid "ANIMAL_6_NAME"
+msgstr "Taş Zırhlı Dağ Ayısı"
+
+#. animal.csv: 驰骋于碧野千里的神骏灵兽，四蹄生风，速度...
+msgid "ANIMAL_7_DESC"
+msgstr ""
+"Bin Li Yeşil Kır'da dörtnala koşan görkemli ruh canavarı. Toynağından yel "
+"çıkar, yıldırım gibi hızlıdır, yelesi savrulur"
+
+#. animal.csv: 风速马
+msgid "ANIMAL_7_NAME"
+msgstr "Yel Atı"
+
+#. animal.csv: 炎狱火山中的火系灵兽，鳞片赤红如火，能在...
+msgid "ANIMAL_8_DESC"
+msgstr ""
+"Alev Zindanı Yanardağı'nda yaşayan Ateş ruh canavarı. Pulları alev gibi "
+"kızıldır, lavda yüzer, ateş püskürtür"
+
+#. animal.csv: 熔岩蜥蜴
+msgid "ANIMAL_8_NAME"
+msgstr "Lav Kertenkelesi"
+
+#. animal.csv: 迷雾沼泽的剧毒生物，体色斑斓，能释放致命...
+msgid "ANIMAL_9_DESC"
+msgstr ""
+"Sisli bataklığın çok zehirli yaratığı. Bedeni alacalıdır, öldürücü gaz "
+"salar, saklanmakta ustadır"
+
+#. animal.csv: 毒瘴蛙
+msgid "ANIMAL_9_NAME"
+msgstr "Zehirli Sis Kurbağası"
+
+#. auxiliary.csv: 以灵木纤维编织，生机盎然，防御尚可....
+msgid "AUXILIARY_2001_DESC"
+msgstr ""
+"Ruh ağacının liflerinden örülmüştür. Yaşam doludur, koruması fena değildir."
+
+#. auxiliary.csv: 木灵甲
+msgid "AUXILIARY_2001_NAME"
+msgstr "Ağaç Ruhu Zırhı"
+
+#. auxiliary.csv: 生于火麒麟滴血之处，重伤必治，无伤增功....
+msgid "AUXILIARY_2002_DESC"
+msgstr ""
+"Yang'ın en yoğun olduğu yerde yetişir, rengi kan gibidir. Yarayı "
+"iyileştirmekle kalmaz, gücü de artırır."
+
+#. auxiliary.csv: 血菩提
+msgid "AUXILIARY_2002_NAME"
+msgstr "Kan Özü Meyvesi"
+
+#. auxiliary.csv: 虽不及真品，闻一闻也能活三百六十岁....
+msgid "AUXILIARY_2003_DESC"
+msgstr "Gerçeği kadar olmasa da bir koklayan üç yüz altmış yıl yaşar."
+
+#. auxiliary.csv: 人参果(伪)
+msgid "AUXILIARY_2003_NAME"
+msgstr "Ginseng Meyvesi (Taklit)"
+
+#. auxiliary.csv: 千帆城通用的高级商令。...
+msgid "AUXILIARY_2004_DESC"
+msgstr "Bin Yelken Şehri'nde geçen yüksek dereceli tüccar nişanı."
+
+#. auxiliary.csv: 万宝令
+msgid "AUXILIARY_2004_NAME"
+msgstr "On Bin Hazine Nişanı"
+
+#. auxiliary.csv: 提炼百斤凡铁才得一两，提升法器品质的基础...
+msgid "AUXILIARY_2005_DESC"
+msgstr ""
+"Yüz jin sıradan demirden ancak bir tael çıkar. Hazinelerin niteliğini "
+"yükselten temel malzemedir."
+
+#. auxiliary.csv: 铁精
+msgid "AUXILIARY_2005_NAME"
+msgstr "Demir Özü"
+
+#. auxiliary.csv: 可勘破虚妄，直视本源，寻龙定穴....
+msgid "AUXILIARY_2006_DESC"
+msgstr ""
+"Yalanın ardını görür, özü kavrar, göğün ve yerin Qi'sini bulur, büyük Dao'ya"
+" doğrudan bakar."
+
+#. auxiliary.csv: 源天神眼
+msgid "AUXILIARY_2006_NAME"
+msgstr "Göğe Eren Dharma Gözü"
+
+#. auxiliary.csv: 步履生云，身轻如燕，赶路必备....
+msgid "AUXILIARY_2007_DESC"
+msgstr ""
+"Bastığın yerde bulut biter, bedenin kırlangıç gibi hafifler. Yola çıkanın "
+"vazgeçilmezi."
+
+#. auxiliary.csv: 踏云靴
+msgid "AUXILIARY_2007_NAME"
+msgstr "Bulut Basan Çizme"
+
+#. auxiliary.csv: 佛门至宝，持之可灵台清明，悟性大增....
+msgid "AUXILIARY_2008_DESC"
+msgstr ""
+"Budizm'in en değerli hazinesi. Taşıyanın zihni durulur, kavrayışı çok artar."
+
+#. auxiliary.csv: 菩提子
+msgid "AUXILIARY_2008_NAME"
+msgstr "Bodhi Tohumu"
+
+#. auxiliary.csv: 刀枪不入，水火不侵，贴身软甲....
+msgid "AUXILIARY_2009_DESC"
+msgstr ""
+"Ne pala işler ne mızrak, ne su geçer ne ateş. Tene giyilen yumuşak zırh."
+
+#. auxiliary.csv: 金丝软甲
+msgid "AUXILIARY_2009_NAME"
+msgstr "Altın Telli Yumuşak Zırh"
+
+#. auxiliary.csv: 古墓派至宝，在此床上修炼，事半功倍，且无...
+msgid "AUXILIARY_2010_DESC"
+msgstr ""
+"En kuzeyin kara buzundan yapılmıştır. Üstünde yetişmek gönül ateşini "
+"bastırır, yarı emekle iki kat iş görülür."
+
+#. auxiliary.csv: 寒玉床
+msgid "AUXILIARY_2010_NAME"
+msgstr "Kara Buz Yeşim Sedir"
+
+#. auxiliary.csv: 千人千面，不仅掩盖容貌，更能掩盖气息....
+msgid "AUXILIARY_2011_DESC"
+msgstr "Bin kişiye bin yüz. Yüzü de gizler, soluğu ve Qi'yi de."
+
+#. auxiliary.csv: 无相面具
+msgid "AUXILIARY_2011_NAME"
+msgstr "Biçimsiz Maske"
+
+#. auxiliary.csv: 飞行法器，速度极快，居家旅行杀人越货必备...
+msgid "AUXILIARY_2051_DESC"
+msgstr ""
+"Çok hızlı uçan bir hazine. Gezmeye de yarar, adam öldürüp mal kapmaya da."
+
+#. auxiliary.csv: 神风舟
+msgid "AUXILIARY_2051_NAME"
+msgstr "Tanrısal Rüzgâr Kayığı"
+
+#. auxiliary.csv: 上古神器，拥有穿梭时空之力，此为仿品，仅...
+msgid "AUXILIARY_2052_DESC"
+msgstr ""
+"Zamanda ve mekânda gezme gücü taşıyan eski çağın tanrısal eşyası. Bu "
+"taklididir, ancak uzakları gösterir."
+
+#. auxiliary.csv: 昆仑镜
+msgid "AUXILIARY_2052_NAME"
+msgstr "Kunlun Aynası"
+
+#. auxiliary.csv: 夺天地之造化，聚日月之精华，催熟万物....
+msgid "AUXILIARY_2053_DESC"
+msgstr ""
+"Göğün ve yerin yaratma gücünü alır, güneşin ve ayın özünü toplar. İçindeki "
+"ruh sıvısı her şeyi vaktinden önce olgunlaştırır."
+
+#. auxiliary.csv: 掌天瓶
+msgid "AUXILIARY_2053_NAME"
+msgstr "Yaratılışın Yeşil Şişesi"
+
+#. auxiliary.csv: 龙凤和鸣，心意相通，双修进境一日千里....
+msgid "AUXILIARY_2054_DESC"
+msgstr ""
+"Ejderha ile anka birlikte öter, gönüller birbirini duyar. Çift yetişimde bir"
+" günde bin li yol aldırır."
+
+#. auxiliary.csv: 龙凤呈祥戒
+msgid "AUXILIARY_2054_NAME"
+msgstr "Ejderha ve Anka Yüzüğü"
+
+#. auxiliary.csv: 披上后身形尽隐，连神识也难以察觉....
+msgid "AUXILIARY_2055_DESC"
+msgstr "Giyince beden tümüyle gizlenir, ruh algısı bile zor fark eder."
+
+#. auxiliary.csv: 隐形披风
+msgid "AUXILIARY_2055_NAME"
+msgstr "Görünmezlik Pelerini"
+
+#. auxiliary.csv: 套在妖兽颈上，任其凶焰滔天，也要乖乖听命...
+msgid "AUXILIARY_2056_DESC"
+msgstr ""
+"Canavarın boynuna takılır. Azgınlığı göğe taşsa da uslu uslu söz dinler."
+
+#. auxiliary.csv: 御兽环
+msgid "AUXILIARY_2056_NAME"
+msgstr "Canavar Dizginleyen Halka"
+
+#. auxiliary.csv: 太虚幻境所化，万法不沾，防御力惊人....
+msgid "AUXILIARY_2057_DESC"
+msgstr ""
+"Yüce Boşluk Düş Âlemi'nden doğmuştur. Hiçbir büyü tutmaz, koruması "
+"şaşırtıcıdır."
+
+#. auxiliary.csv: 太虚甲
+msgid "AUXILIARY_2057_NAME"
+msgstr "Yüce Boşluk Zırhı"
+
+#. auxiliary.csv: 仿太上老君炼丹炉，丹成九转，药效倍增....
+msgid "AUXILIARY_2058_DESC"
+msgstr ""
+"Yüce Laozi'nin iksir kazanının taklidi. İksir dokuz dönüşü tamamlar, etkisi "
+"katlanır."
+
+#. auxiliary.csv: 八卦炉
+msgid "AUXILIARY_2058_NAME"
+msgstr "Sekiz Trigram Kazanı"
+
+#. auxiliary.csv: 放入一文，取出万贯，财源滚滚....
+msgid "AUXILIARY_2059_DESC"
+msgstr "Bir kuruş koyarsın, tomar tomar para çıkar. Servet akar da akar."
+
+#. auxiliary.csv: 聚宝盆
+msgid "AUXILIARY_2059_NAME"
+msgstr "Hazine Toplayan Çanak"
+
+#. auxiliary.csv: 以天地为炉，造化为工，炼制万物....
+msgid "AUXILIARY_2060_DESC"
+msgstr "Göğü ve yeri ocak, yaratılışı usta bilip her şeyi döver."
+
+#. auxiliary.csv: 天地烘炉
+msgid "AUXILIARY_2060_NAME"
+msgstr "Gök ve Yer Ocağı"
+
+#. auxiliary.csv: 背负六道，剑出轮回，悟剑良伴....
+msgid "AUXILIARY_2061_DESC"
+msgstr ""
+"Sırtında altı yolu taşır, kılıcı yeniden doğuş çemberinden çıkar. Kılıcı "
+"kavramak isteyenin iyi yoldaşı."
+
+#. auxiliary.csv: 六道剑匣
+msgid "AUXILIARY_2061_NAME"
+msgstr "Altı Yol Kılıç Sandığı"
+
+#. auxiliary.csv: 受命于天，既寿永昌。皇威浩荡，震慑宵小....
+msgid "AUXILIARY_2062_DESC"
+msgstr ""
+"\"Buyruğu gökten aldı, ömrü uzun olsun, sonsuza dek yücelsin.\" İmparatorun "
+"görkemi her yanı sarar, soysuzları titretir."
+
+#. auxiliary.csv: 传国玉玺
+msgid "AUXILIARY_2062_NAME"
+msgstr "Hanedan Mührü"
+
+#. auxiliary.csv: 可移动的灵气之源，随身携带的洞天福地....
+msgid "AUXILIARY_2063_DESC"
+msgstr "Taşınabilen bir Qi kaynağı, yanında gezdirdiğin bir yetişim yurdu."
+
+#. auxiliary.csv: 灵眼之泉
+msgid "AUXILIARY_2063_NAME"
+msgstr "Ruh Pınarının Gözü"
+
+#. auxiliary.csv: 血海不枯，冥河不死。极度邪恶的掠夺法宝....
+msgid "AUXILIARY_2064_DESC"
+msgstr ""
+"Kan denizi kurumaz, Minghe ölmez. Son derece kötücül bir yağma hazinesi."
+
+#. auxiliary.csv: 万魂幡
+msgid "AUXILIARY_2064_NAME"
+msgstr "On Bin Ruh Sancağı"
+
+#. auxiliary.csv: 木系至宝，不仅可炼制神丹，鼎中更自成一界...
+msgid "AUXILIARY_2065_DESC"
+msgstr ""
+"Eski çağın tanrısal ağacından oyulmuştur. İksir yapmanın yanında kendi "
+"mekânını kurup ruh otlarını vaktinden önce olgunlaştırır."
+
+#. auxiliary.csv: 神木王鼎
+msgid "AUXILIARY_2065_NAME"
+msgstr "Yeşil Ağaç Tanrısal Kazanı"
+
+msgid "AUXILIARY_2081_DESC"
+msgstr ""
+"Temel ruh çağırma desenleri kazınmış bir dizilim diski. Bulunulan bölgenin "
+"Qi'sini çekip geçici dizilim kurar."
+
+msgid "AUXILIARY_2081_NAME"
+msgstr "Ruh Çağıran Dizilim Diski"
+
+msgid "AUXILIARY_2082_DESC"
+msgstr ""
+"Desenleri yüzeye yakın yer damarlarına bağlanır. Kurulan dizilim daha sağlam"
+" olur, gücü ve süresi biraz artar."
+
+msgid "AUXILIARY_2082_NAME"
+msgstr "Damar Toplayan Dizilim Diski"
+
+msgid "AUXILIARY_2083_DESC"
+msgstr ""
+"Gizemli mil desenleri birçok ruh yolunu bir arada yönetir. Dizilimi "
+"güçlendirir, harcanan ruh taşını biraz azaltır."
+
+msgid "AUXILIARY_2083_NAME"
+msgstr "Gizemli Mil Dizilim Diski"
+
+msgid "AUXILIARY_2084_DESC"
+msgstr ""
+"Ruh desenleri kendi içinde döner durur, eksik kalanı boşluğun Qi'siyle "
+"tamamlar. Dizilimin gücünü, süresini ve verimini çok artırır."
+
+msgid "AUXILIARY_2084_NAME"
+msgstr "Yüce Boşluk Dizilim Diski"
+
+msgid "AUXILIARY_2071_DESC"
+msgstr ""
+"Kaba kumaştan ve hayvan postundan yapılmış Gu kesesi, sıradan ruh "
+"böceklerini taşır."
+
+msgid "AUXILIARY_2071_NAME"
+msgstr "Yüz Böcek Kesesi"
+
+msgid "AUXILIARY_2072_DESC"
+msgstr ""
+"Beş zehrin birbirini beslemesiyle yapılmış Gu kabı. İçindeki Gu oldukça "
+"durulmuştur."
+
+msgid "AUXILIARY_2072_NAME"
+msgstr "Beş Zehirli Gu Kabı"
+
+msgid "AUXILIARY_2073_DESC"
+msgstr ""
+"Düzenek ile Gu sanatını birleştiren kutu, gizlice Gu salmaya elverişlidir."
+
+msgid "AUXILIARY_2073_NAME"
+msgstr "Bin Düzenekli Gu Kutusu"
+
+msgid "AUXILIARY_2074_DESC"
+msgstr "İçinde ana Gu çöreklenmiştir, bütün Gu'lara hükmeder."
+
+msgid "AUXILIARY_2074_NAME"
+msgstr "On Bin Gu'nun Ana Yuvası"
+
+msgid "BACKGROUND_NPC_EVENT_ALCHEMY_FIREWORKER_ASHES"
+msgstr ""
+"{sect_name} iksir odasının arka kapısında ocakçı bir kalbur boz külü eledi "
+"de eledi, yeniden kaynatılabilecek bir tutam ilaç bile ziyan olsun "
+"istemiyordu."
+
+msgid "BACKGROUND_NPC_EVENT_APPRAISER_AVATAR_SELL_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} emanet dükkânından çıktıktan sonra eksper malı "
+"üç kez daha kandile tuttu, muhasebeciye ancak ondan sonra yazdırdı."
+
+msgid "BACKGROUND_NPC_EVENT_BLACK_MARKET_BROKER_HIDDEN_MAP"
+msgstr ""
+"{region_name} çarşısının arka sokağında bir karaborsacı yırtık bir deniz "
+"haritasını yeninin altına sıkıştırdı, haritadaki kayalığın otuz yılda bir "
+"göründüğünü söyledi, o kadar."
+
+msgid "BACKGROUND_NPC_EVENT_DOCK_LABORER_NIGHT_CARGO"
+msgstr ""
+"{region_name} kıyısında gece suyu yükselirken birkaç hamal sırılsıklam deniz"
+" canavarı postlarını tuz deposuna sürükledi, abaküs sesi dalgalara karıştı."
+
+msgid "BACKGROUND_NPC_EVENT_FERRYMAN_MOVE_REGION_ECHO"
+msgstr ""
+"{region_name} iskelesindeki gelgit kılavuzu suyun rengine baktı, "
+"{avatar_name}~i uyardı: bu aralar gece karşıya geçen azalmıştı."
+
+msgid "BACKGROUND_NPC_EVENT_GRAIN_KEEPER_GOVERN_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} şehrindeki işlerini bitirince ambar kâhyası "
+"deftere bir satır ekledi, kapıda bekleyenlerin uğultusu biraz dindi."
+
+msgid "BACKGROUND_NPC_EVENT_HEALER_HELP_PEOPLE_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} bölgesinden ayrıldıktan sonra hekim kalan kan "
+"durdurucu tozu aşevine yolladı, saçak altındaki birkaç göçmen usulca "
+"teşekkür etti."
+
+msgid "BACKGROUND_NPC_EVENT_HERB_VENDOR_AVATAR_BUY_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} çarşısında ruh malzemesi seçerken aktar çırağı "
+"tezgâhı sildi de sildi, acele ettirmeye bir türlü cesaret edemedi."
+
+msgid "BACKGROUND_NPC_EVENT_HERB_VENDOR_MARKET_ARGUMENT"
+msgstr ""
+"{region_name} çarşısında bir ilaç tüccarıyla bir otacı, bir demet otun kaç "
+"yıllık olduğu üstüne yarım gün çekişti. Çırak ustasını çağırıp mala "
+"baktırınca kalabalık yavaş yavaş dağıldı."
+
+msgid "BACKGROUND_NPC_EVENT_IMMORTAL_PARENT_WAITS"
+msgstr ""
+"{sect_name} kapısında ölümsüzlük arayan bir karı koca, çocuklarıyla birlikte"
+" gün batıya devrilene dek bekledi. Kapıdaki çocuk onlara su getirdi ama "
+"içeri haber götürmedi."
+
+msgid "BACKGROUND_NPC_EVENT_MARKET_REACTS_TO_YAO"
+msgstr ""
+"{avatar_name}, {region_name} pazarından geçerken birkaç satıcı sesini "
+"alçalttı, bir kadın çocuğunu arkasına çekti."
+
+msgid "BACKGROUND_NPC_EVENT_MEDICINE_ASSISTANT_AVATAR_INQUIRY"
+msgstr ""
+"{avatar_name}, {region_name} aktarında fiyat sorunca çırak sıradan otları "
+"hemen kenara itti, tezgâha yalnızca içinde hâlâ Qi olanları koydu."
+
+msgid "BACKGROUND_NPC_EVENT_MINE_SURVIVOR_WHISPERS"
+msgstr ""
+"{region_name} çayhanesinin yanında madenden sağ çıkan biri, geceleri dipten "
+"kaya duvarına vurma sesi geldiğini fısıldadı. Dinleyenlerden kimse karşılık "
+"vermedi."
+
+msgid "BACKGROUND_NPC_EVENT_MOUNTAIN_GUARD_AVATAR_WARNING"
+msgstr ""
+"{avatar_name}, {region_name} dağ geçidinden geçerken nöbetçi cesaretini "
+"toplayıp ileride geceleri tuhaf bir rüzgâr estiğini söyledi, sonra başını "
+"eğip kapının yanına çekildi."
+
+msgid "BACKGROUND_NPC_EVENT_MOUNTAIN_GUARD_WATCHES_CLOUD"
+msgstr ""
+"{region_name} dağ geçidindeki nöbetçi surda yeni bir yanık izi gördü. Başını"
+" kaldırıp sisin içine baktı ama gece defterine yazmadı."
+
+msgid "BACKGROUND_NPC_EVENT_PATROL_FEARS_EVIL_AVATAR"
+msgstr ""
+"{avatar_name}, {region_name} sokaklarından ayrıldıktan sonra devriye kuyunun"
+" başında uzun süre durdu, sonunda defterin o sayfasını kapatmakla yetindi."
+
+msgid "BACKGROUND_NPC_EVENT_PATROL_PLUNDER_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} bölgesinden ayrıldıktan sonra batı mahallesinin"
+" ağzında gece boyu kimse kandil yakmadı, devriye bile oradan parmak ucunda "
+"geçti."
+
+msgid "BACKGROUND_NPC_EVENT_PATROL_RUNNER_CITY_ORDER"
+msgstr ""
+"{region_name} sokağının başında devriye bir an durdu, iki yetişimci "
+"uzaklaşınca kalabalığa dağılmasını söyleyebildi."
+
+msgid "BACKGROUND_NPC_EVENT_SCRIPTURE_COPYIST_AVATAR_SILENCE"
+msgstr ""
+"{avatar_name}, {sect_name} kitaplığının yan odasından geçerken yazıcı "
+"kalemini hemen durdurdu, kumaş hışırtısı uzaklaşınca yeniden yazmaya "
+"başladı."
+
+msgid "BACKGROUND_NPC_EVENT_SCRIPTURE_COPYIST_WET_PAGES"
+msgstr ""
+"{sect_name} kitaplığının yan odasında yazıcı nemlenmiş eski sayfaları bambu "
+"hasırın üstüne serdi, çocuğa iç müritlere göstermemesini fısıldadı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_BUYER_MARKET_LIST"
+msgstr ""
+"{sect_name} satın almacısı dağın eteğindeki tezgâhta listeyi baştan saydı. "
+"Pirinci, kömürü ve ilaç kâselerini üç yığına ayırdı, yalnızca ruh "
+"malzemesinin fiyatına kaşını çattı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_ERRAND_MISSION_ECHO"
+msgstr ""
+"{avatar_name} tarikat görevini teslim edince dış avlu hizmetlisi alışveriş "
+"listesini yeniden katladı, belli etmeden derin bir nefes aldı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_FIELD_FARMER_AVATAR_PATH"
+msgstr ""
+"{avatar_name}, {sect_name} ot tarlasının yanındaki patikadan geçerken "
+"tarlacı çapasını bırakıp kenara çekildi, ayak sesleri uzaklaşınca yeniden "
+"eğilip ot yolmaya koyuldu."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_FIELD_FARMER_LEAF_SPOTS"
+msgstr ""
+"{sect_name} ot tarlasında tarlacı bir sıra ruh otunun uçlarının karardığını "
+"gördü, kovayı bırakıp hemen kâhyaya haber yolladı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_GATE_CHILD_AVATAR_QUESTION"
+msgstr ""
+"{avatar_name}, {sect_name} kapısından geçerken kapıdaki çocuk, dışarı bir "
+"haber iletilecek mi diye usulca sordu, sorar sormaz gözlerini taş "
+"basamaklara indirdi."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_GATE_CHILD_WAITING"
+msgstr ""
+"{sect_name} kapısında nöbetçi çocuk süpürgesini basamağa dayadı, ölümsüzlük "
+"aramaya gelen birkaç ailenin sabah sisinde yavaş yavaş dağılışını izledi."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_SERVANT_REACTS_TO_DISCIPLE"
+msgstr ""
+"{avatar_name} alışveriş için dağdan inerken dış avlu hizmetlisi basamakların"
+" kenarına çekildi, gölge geçip gidince pirinç çuvalını yeniden omuzladı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_TENANT_GRAIN_CART"
+msgstr ""
+"{sect_name} toprağını ekip biçen köylüler tahıl arabasını taş basamakların "
+"önünde durdurdu. Kâhya gelmemişti, arabaya yaslanıp bu yılın kirasını alçak "
+"sesle hesapladılar."
+
+msgid "BACKGROUND_NPC_EVENT_STORE_REACTS_TO_HIGH_REALM"
+msgstr ""
+"{avatar_name}, {region_name} aktarının önünde durunca dükkân sahibi çırağa "
+"sıradan otları hemen kaldırttı, tezgâha yalnızca yeşim kutularda saklanan "
+"ruh malzemelerini koydu."
+
+msgid "BACKGROUND_NPC_EVENT_STORYTELLER_RUMOR_TEAHOUSE"
+msgstr ""
+"{region_name} çayhanesinde meddah, Doğu Denizi'nde ölümsüzlere ait bir "
+"konağın ortaya çıktığını anlattı. Dinleyenler coştu, muhasebeci ise yalnızca"
+" fazladan satılan üç demlik çayı yazdı."
+
+msgid "BACKGROUND_NPC_EVENT_TEA_SHED_ELDER_AVATAR_PAUSE"
+msgstr ""
+"{avatar_name}, {region_name} çay ocağının önünde durunca ihtiyar, yarısına "
+"geldiği tarikat dedikodusunu yuttu, çay tazeleyip tazelemeyeceğini sordu."
+
+msgid "BACKGROUND_NPC_EVENT_TIDE_GUIDE_WARNS_TIDE"
+msgstr ""
+"{region_name} kıyısında dalga birden hızlandı. Gelgit kılavuzu birkaç kayığa"
+" açılmayı ertelemelerini söyledi, kaptan başını kaldırıp yalnızca bulutların"
+" rengine baktı."
+
+msgid "BACKGROUND_NPC_EVENT_YAMEN_CLERK_LATE_RECORDS"
+msgstr ""
+"{region_name} hükûmet konağında kâtip gece boyu dosyaları temize çekti. "
+"Yetişimcilerin geçtiği birkaç ifadeyi sessizce atladı, sayfanın köşesine "
+"küçük bir işaret koydu."
+
+msgid "BACKGROUND_NPC_EVENT_YAMEN_REACTS_TO_OFFICIAL"
+msgstr ""
+"{avatar_name}, {region_name} şehrine girince devriye uzaktan eğilip selam "
+"verdi, konak kâtibi birikmiş dosyaları gece boyu baştan temize çekti."
+
+msgid "BACKGROUND_NPC_EVENT_HUNTER_FOREST_SNARE"
+msgstr ""
+"{region_name} ormanının kıyısında avcı çiyle ıslanmış tuzağını topladı, "
+"toynak izlerinin yosunlu bir taşın önünde birden kesildiğini gördü."
+
+msgid "BACKGROUND_NPC_EVENT_HERB_GATHERER_MIST_BASKET"
+msgstr ""
+"{region_name} üzerinde sis daha dağılmamıştı. Otacı yarım sepet sıradan otu "
+"yol kenarına döktü, yalnızca hâlâ ruh ışığı taşıyan birkaç yaprağı sakladı."
+
+msgid "BACKGROUND_NPC_EVENT_FERRYMAN_RIVER_ROPE"
+msgstr ""
+"{region_name} iskelesinde su sesi birden alçaldı. Kayıkçı halatı yeniden "
+"bağladı, bekleyenlere bugün dönüşü sormamalarını söyledi."
+
+msgid "BACKGROUND_NPC_EVENT_CARAVAN_MERCHANT_ROADSIDE_ACCOUNT"
+msgstr ""
+"{region_name} yolunun kenarında uzak yol kervancısı canavar kemiğini, tuz "
+"çuvallarını ve ruh malzemesi kırıntılarını ayrı ayrı deftere geçirdi, "
+"abaküsün sesini kıstı."
+
+msgid "BACKGROUND_NPC_EVENT_POSTAL_COURIER_LATE_SEAL"
+msgstr ""
+"{region_name} menzilinde kandil hâlâ yanıyordu. Ulak, mührü çatlamış ivedi "
+"mektubu yenine soktu, şehir kapısının açılmasını bekledi."
+
+msgid "BACKGROUND_NPC_EVENT_INNKEEPER_ROOM_SCREEN"
+msgstr ""
+"{region_name} hanında hancı, en dipteki odanın paravanını sildirdi. "
+"Yetişimciler bu aralar ölümlü kokusundan şikâyetçi, dedi."
+
+msgid "BACKGROUND_NPC_EVENT_BLACKSMITH_SPARK_TALISMAN"
+msgstr ""
+"{region_name} demirci ocağından mavi beyaz kıvılcımlar sıçradı. Demirci "
+"çekici durdurup bir süre baktı, sonra örsün altına eski bir tılsım "
+"sıkıştırdı."
+
+msgid "BACKGROUND_NPC_EVENT_ARTIFACT_SHOPKEEPER_SEALED_SHELF"
+msgstr ""
+"{region_name} hazine dükkânının sahibi en üst raftaki mühürleri yeniledi, "
+"çırağa ölümlü müşterileri elletmemesini fısıldadı."
+
+msgid "BACKGROUND_NPC_EVENT_PAWNSHOP_CLERK_OLD_TOKEN"
+msgstr ""
+"{region_name} rehinci dükkânında tezgâhtar eski bir kutunun dibinde yarım "
+"bir yeşim levha buldu, üstündeki kırık deseni seçince defteri hemen kapattı."
+
+msgid "BACKGROUND_NPC_EVENT_TAX_COLLECTOR_DAWN_SCALES"
+msgstr ""
+"{region_name} sabah davulu yeni çalmıştı. Vergi memuru bakır terazisini "
+"şehir kapısına kurdu, önce pirinç çuvallarını, sonra gizlice bir kese ruh "
+"kumunu tarttı."
+
+msgid "BACKGROUND_NPC_EVENT_CONSTABLE_CASE_THREAD"
+msgstr ""
+"{region_name} zabiti masadaki kırmızı ipliklerin yerini değiştirdi, üstünde "
+"yetişimci adı yazan bütün tahtaların çevresinden dolaştırdı."
+
+msgid "BACKGROUND_NPC_EVENT_NIGHT_WATCHMAN_THIRD_WATCH"
+msgstr ""
+"{region_name} sokaklarında gece yarısı tokmağı vurduktan sonra bekçi köşe "
+"başında durdu. Kiremitlerin üstünde kumaş hışırtısı duydu ama başını "
+"kaldırmaya cesaret edemedi."
+
+msgid "BACKGROUND_NPC_EVENT_HOUSEHOLD_CLERK_RED_INK"
+msgstr ""
+"{region_name} nüfus kâtibi göçüp giden birkaç haneyi kırmızıyla çevirdi, "
+"yanlarına \"bir tarikata gitmiş olabilir\" diye not düştü."
+
+msgid "BACKGROUND_NPC_EVENT_NOTICE_CRIER_NEW_EDICT"
+msgstr ""
+"{region_name} tellalı sarayın yeni fermanını duvara astı. \"Tarikatlara "
+"adak\" sözüne gelince sesi kendiliğinden alçaldı."
+
+msgid "BACKGROUND_NPC_EVENT_IMPERIAL_COURIER_DUSTY_CASE"
+msgstr ""
+"{region_name} posta memuru evrak kutusunun tozunu silkti, yalnızca en ivedi "
+"mektubu konağa yolladı, gerisini eyerin ardında bağlı bıraktı."
+
+msgid "BACKGROUND_NPC_EVENT_PALACE_ATTENDANT_OUTER_RUMOR"
+msgstr ""
+"{region_name} çayhanesinin arka masasında bir saray hadımı, başkentte birkaç"
+" tütsü sehpasının değiştirildiğini söyledi, o kadar. Dinleyenler birer birer"
+" sustu."
+
+msgid "BACKGROUND_NPC_EVENT_CENSOR_RETAINER_QUIET_INQUIRY"
+msgstr ""
+"{region_name} sokağının sonunda müfettişin adamı, çaycıya bu ay geçen "
+"yetişimcileri sordu. Giderken geriye yalnızca soğuk bir bakır para bıraktı."
+
+msgid "BACKGROUND_NPC_EVENT_SHIPWRIGHT_KEEL_MARK"
+msgstr ""
+"{region_name} tersanesinde usta yeni omurganın üstünde incecik bir su "
+"çizgisi gördü, çırağına çiviyi çakmamasını söyledi."
+
+msgid "BACKGROUND_NPC_EVENT_SALT_STEWARD_WET_LEDGER"
+msgstr ""
+"{region_name} tuz deposunun kâhyası nem almış defteri açtı, birkaç gemi yükü"
+" tuzun eksiğini \"deniz zayiatı\" diye geçti."
+
+msgid "BACKGROUND_NPC_EVENT_FISHERMAN_RED_TIDE_NET"
+msgstr ""
+"{region_name} dış limanında balıkçı kızıla boyanmış ağını topladı. Dipte "
+"kalan parlak pulları eve götürmeye cesaret edemedi."
+
+msgid "BACKGROUND_NPC_EVENT_PEARL_DIVER_SHELL_WHISPER"
+msgstr ""
+"{region_name} inci avcısı boş bir kabuğu kulağına dayadı. İçinden, suyun "
+"ötesinde biri dua okuyormuş gibi bir ses gelince yüzü bembeyaz kesildi."
+
+msgid "BACKGROUND_NPC_EVENT_CHART_PEDDLER_HIDDEN_REEF"
+msgstr ""
+"{region_name} deniz haritacısı batık kayaların yerini bir kat daha koyulttu,"
+" fiyat soranaysa o su yolunu unutmasını söyledi."
+
+msgid "BACKGROUND_NPC_EVENT_PORT_TAX_COLLECTOR_CARGO_MARK"
+msgstr ""
+"{region_name} limanında vergi memuru sandığın köşesine kırmızı mührü bastı. "
+"Aralıktan ruh ışığı sızdığını görünce bir mühür daha vurdu."
+
+msgid "BACKGROUND_NPC_EVENT_SHIP_CAPTAIN_STORM_OATH"
+msgstr ""
+"{region_name} açıklarında kaptan denize içki döktü, bu gece o ters akıntının"
+" peşine düşmeyeceğine yemin etti. Tayfadan itiraz eden olmadı."
+
+msgid "BACKGROUND_NPC_EVENT_POST_STATION_MASTER_TIRED_HORSE"
+msgstr ""
+"{region_name} menzilinde menzilci atın terden ıslanmış yelesini okşadı, "
+"sıradaki yolun levhasını ters çevirdi, yarım saat daha beklenecek demekti "
+"bu."
+
+msgid "BACKGROUND_NPC_EVENT_MINE_FOREMAN_CRACKED_BEAM"
+msgstr ""
+"{region_name} maden kâhyası destek kirişinde yeni bir çatlak gördü. İşçileri"
+" yarım adım geri çekti, çatlağı da kendi eliyle çamurla sıvadı."
+
+msgid "BACKGROUND_NPC_EVENT_MINER_LAMP_CIRCLE"
+msgstr ""
+"{region_name} maden ağzında birkaç işçi sönmek üzere olan bir kandilin "
+"çevresinde oturuyordu. Aşağıda ne duyduklarını ilk söyleyen olmak "
+"istemediler."
+
+msgid "BACKGROUND_NPC_EVENT_ORE_APPRAISER_BLUE_VEIN"
+msgstr ""
+"{region_name} maden eksperi mavi damarlı bir cevherin ucunu kırdı. İçinde "
+"mavi bir ışık çakınca verdiği fiyatı hemen düşürdü."
+
+msgid "BACKGROUND_NPC_EVENT_MOUNTAIN_PEDDLER_PASS_PRICE"
+msgstr ""
+"{region_name} seyyar satıcısı kuru mantarla canavar kirişini iki yığın "
+"yaptı. İleride yetişimcilerin dövüştüğünü duyunca fiyata sessizce onda bir "
+"bindirdi."
+
+msgid "BACKGROUND_NPC_EVENT_GINSENG_GATHERER_OLD_ROOT"
+msgstr ""
+"{region_name} ginseng toplayıcısı topraktan yaşlı bir kök çıkardı. İnce "
+"kökleri küçük bir el gibi kıvrılınca yarısını hemen geri gömdü."
+
+msgid "BACKGROUND_NPC_EVENT_BEAST_KEEPER_RESTLESS_CAGES"
+msgstr ""
+"{sect_name} ruh canavarı bahçesinde bakıcı, birkaç yavrunun aynı anda "
+"inlediğini duydu, gece nöbeti tahtasından bir tane daha astı."
+
+msgid "BACKGROUND_NPC_EVENT_FORGE_ARTISAN_COLD_ANVIL"
+msgstr ""
+"{sect_name} hazine atölyesinde usta örsün durduk yere kırağı tuttuğunu "
+"gördü, yarım kalan kılıcı demir kutuya kaldırmak zorunda kaldı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_COOK_LATE_RICE"
+msgstr ""
+"{sect_name} aşevinde pilav kazanı bir türlü açılmadı. Aşçı tahta fişleri üç "
+"kez saydı, sonunda sahibi çıkmayan fazladan bir tabak olduğunu anladı."
+
+msgid "BACKGROUND_NPC_EVENT_SWEEPER_CHILD_FALLEN_TALISMAN"
+msgstr ""
+"{sect_name} basamaklarının dibinde süpürgeci çocuk yanık bir tılsımın "
+"köşesini buldu. Biraz düşündü, sonra süpürge sapının arasına sıkıştırdı."
+
+msgid "BACKGROUND_NPC_EVENT_VASSAL_STEWARD_GIFT_BOXES"
+msgstr ""
+"{sect_name} kapısında bağlı ailenin kâhyası hediye kutularını iki sıra "
+"hâlinde yeniden dizdi ama en pahalısını en öne koymaya bir türlü cesaret "
+"edemedi."
+
+msgid "BACKGROUND_NPC_EVENT_LETTER_SERVANT_RAIN_MESSAGE"
+msgstr ""
+"{sect_name} dağına yağmur bütün hızıyla iniyordu. Haberci sırılsıklam olmuş "
+"bambu boruyu kucağında tuttu, nöbetçi mürit başını sallayınca basamakları "
+"çıkabildi."
+
+msgid "BACKGROUND_NPC_EVENT_INNKEEPER_AVATAR_ROOM"
+msgstr ""
+"{avatar_name}, {region_name} hanında kalmaya gelince hancı yatağı kendi "
+"eliyle değiştirdi, yan odadaki ölümlü müşteriyi de sessizce alt kata aldı."
+
+msgid "BACKGROUND_NPC_EVENT_BLACKSMITH_AVATAR_WEAPON_GLANCE"
+msgstr ""
+"{avatar_name}, {region_name} demircisinin önünden geçerken demirci "
+"silahındaki ruh ışığını gördü, ocağın başındaki çırağı hemen yarım adım geri"
+" çekti."
+
+msgid "BACKGROUND_NPC_EVENT_ARTIFACT_SHOPKEEPER_AVATAR_BOW"
+msgstr ""
+"{avatar_name}, {region_name} hazine dükkânına girince sahibi tezgâhın "
+"arkasından çıkıp eğildi, en çenebaz çırak bile sustu."
+
+msgid "BACKGROUND_NPC_EVENT_TAX_COLLECTOR_AVATAR_SEAL"
+msgstr ""
+"{avatar_name}, {region_name} vergi kapısından geçerken memur makam mührüne "
+"bir göz attı, bakılacak mal defterini en alta sakladı."
+
+msgid "BACKGROUND_NPC_EVENT_CONSTABLE_AVATAR_EVIL_CASE"
+msgstr ""
+"{avatar_name}, {region_name} kayıt odasının önünden geçerken zabit mürekkebi"
+" kurumamış ifadeyi ters çevirdi, mürekkep eziyormuş gibi yaptı."
+
+msgid "BACKGROUND_NPC_EVENT_POSTAL_COURIER_AVATAR_ROAD"
+msgstr ""
+"{avatar_name}, {region_name} menzil yolundan geçerken ulak atını kenara "
+"çekti, toz yatışmadan yeniden eyere binmeye cesaret edemedi."
+
+msgid "BACKGROUND_NPC_EVENT_SHIP_CAPTAIN_AVATAR_BOARD"
+msgstr ""
+"{avatar_name}, {region_name} kayığına binince kaptan iskele tahtasını kendi "
+"eliyle aldı, tayfayı da yolcuya nereye gittiğini sormayın diye uyardı."
+
+msgid "BACKGROUND_NPC_EVENT_PEARL_DIVER_AVATAR_TIDE"
+msgstr ""
+"{avatar_name}, {region_name} kıyısında durunca inci avcısı hemen uzaklaştı, "
+"yeni çıkardığı kabuk sepetini kayanın ardına sakladı."
+
+msgid "BACKGROUND_NPC_EVENT_MINE_FOREMAN_AVATAR_TUNNEL"
+msgstr ""
+"{avatar_name}, {region_name} maden yoluna yaklaşınca kâhya işçileri duvar "
+"dibine çekti, öksürükler bile yutuldu."
+
+msgid "BACKGROUND_NPC_EVENT_MOUNTAIN_PEDDLER_AVATAR_GOODS"
+msgstr ""
+"{avatar_name}, {region_name} dağ malları tezgâhında durunca satıcı sıradan "
+"malları hemen arkaya itti, ortada Qi taşıyan birkaç ufak parça bıraktı."
+
+msgid "BACKGROUND_NPC_EVENT_BEAST_KEEPER_AVATAR_HUSH"
+msgstr ""
+"{avatar_name}, {sect_name} ruh canavarı ağılının önünden geçerken bakıcı "
+"hemen sus işareti yaptı, yavrular ürküp bağrışmasın istiyordu."
+
+msgid "BACKGROUND_NPC_EVENT_FORGE_ARTISAN_AVATAR_PAUSE"
+msgstr ""
+"{avatar_name}, {sect_name} hazine atölyesinin önünden geçerken usta çekici "
+"durdurdu, kor hâlindeki parçayı yavaşça soğuk pınara daldırdı."
+
+msgid "BACKGROUND_NPC_EVENT_SECT_COOK_AVATAR_EXTRA_BOWL"
+msgstr ""
+"{avatar_name}, {sect_name} aşevinin kapısından geçerken aşçı sessizce bir "
+"kâse daha ruh pirinci lapası doldurdu ama buyur etmeye cesaret edemedi."
+
+msgid "BACKGROUND_NPC_EVENT_SWEEPER_CHILD_AVATAR_BROOM"
+msgstr ""
+"{avatar_name}, {sect_name} basamaklarına ayak basınca süpürgeci çocuk "
+"süpürgesini göğsüne aldı, başını eğip ortadan yol verdi."
+
+msgid "BACKGROUND_NPC_EVENT_RELIEF_OFFICER_HELP_PEOPLE_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} halkına yardım ettikten sonra yardım memuru "
+"aşevi defterini baştan yazdı, en üst satırı bilerek boş bıraktı."
+
+msgid "BACKGROUND_NPC_EVENT_WEAPON_SHOPKEEPER_BUY_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} çarşısından silah aldıktan sonra dükkâncı kalan"
+" kılıçları yeniden düzgünce astı, yarım gün yüksek sesle müşteri çağırmadı."
+
+msgid "BACKGROUND_NPC_EVENT_PAWNSHOP_SELL_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} rehincisinden ayrıldıktan sonra tezgâhtar "
+"aldığı malı iç dolaba kilitledi, muhasebeciye de nereden geldiğini eksik "
+"yazdırdı."
+
+msgid "BACKGROUND_NPC_EVENT_BLACKSMITH_REFINE_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} bölgesinde silahını tavladıktan sonra demirci "
+"yerden birkaç soğuk kül tanesi aldı, parmak uçlarının uyuştuğunu gördü."
+
+msgid "BACKGROUND_NPC_EVENT_ARTIFACT_SHOPKEEPER_CAST_ECHO"
+msgstr ""
+"{avatar_name} büyü yapıp {region_name} bölgesinden ayrılınca hazine "
+"dükkânının sahibi perdeyi indirdi, dolaptaki küçük parçaları tek tek "
+"yokladı."
+
+msgid "BACKGROUND_NPC_EVENT_HUNTER_HUNT_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} bölgesinde avlandıktan sonra avcı kırık dalları"
+" birkaç adım izledi, sonunda eski tuzaklarının hepsini söktü."
+
+msgid "BACKGROUND_NPC_EVENT_HERB_GATHERER_HARVEST_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} bölgesinde ot topladıktan sonra otacı boşalan "
+"yerin kenarına çömelip uzun uzun saydı, yalnızca birkaç sıradan ot koparmaya"
+" cesaret etti."
+
+msgid "BACKGROUND_NPC_EVENT_MINER_MINE_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} maden damarından ayrıldıktan sonra işçiler yeni"
+" ortaya çıkan damarı bezle örttü, kâhyanın gelip bakmasını bekledi."
+
+msgid "BACKGROUND_NPC_EVENT_INNKEEPER_REST_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} hanında bir gece kaldıktan sonra hancı o odayı "
+"üç gün boş tuttu, her gün yalnızca tütsüsünü yeniledi."
+
+msgid "BACKGROUND_NPC_EVENT_POST_STATION_MOVE_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} menzilinden ayrıldıktan sonra menzilci sıradaki"
+" yolun levhasını sildi, gece yolculuğunun saatini sessizce değiştirdi."
+
+msgid "BACKGROUND_NPC_EVENT_BEAST_KEEPER_SECT_MISSION_ECHO"
+msgstr ""
+"{avatar_name} tarikat görevini bitirince ruh canavarı bahçesinin bakıcısı "
+"boş kafesi yeniden kilitledi, yavruları alçak sesle bir kez daha saydı."
+
+msgid "BACKGROUND_NPC_EVENT_FORGE_ARTISAN_SECT_MISSION_ECHO"
+msgstr ""
+"{avatar_name} tarikat görevini teslim edince hazine atölyesinin ustası artan"
+" parçaları tek bohça yaptı, üstüne \"yeniden bakılacak\" yazdı."
+
+msgid "BACKGROUND_NPC_EVENT_CENSOR_RETAINER_GOVERN_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} yönetim işlerini bitirince müfettişin adamı "
+"tuttuğu notları ikiye katladı, konağa yalnızca ilk yarısını verdi."
+
+msgid "BACKGROUND_NPC_EVENT_NIGHT_WATCHMAN_PLUNDER_ECHO"
+msgstr ""
+"{avatar_name}, {region_name} karanlık sokaklarından ayrıldıktan sonra bekçi "
+"tokmağını koltuğunun altına aldı, gece boyu bir daha \"her şey yolunda\" "
+"diye seslenmedi."
+
+msgid "BACKGROUND_NPC_ROLE_HERB_VENDOR"
+msgstr "İlaç Tüccarı"
+
+msgid "BACKGROUND_NPC_ROLE_STORYTELLER"
+msgstr "Çayhane Meddahı"
+
+msgid "BACKGROUND_NPC_ROLE_PATROL_RUNNER"
+msgstr "Devriye"
+
+msgid "BACKGROUND_NPC_ROLE_TIDE_GUIDE"
+msgstr "Gelgit Kılavuzu"
+
+msgid "BACKGROUND_NPC_ROLE_DOCK_LABORER"
+msgstr "Rıhtım Hamalı"
+
+msgid "BACKGROUND_NPC_ROLE_MOUNTAIN_GUARD"
+msgstr "Geçit Nöbetçisi"
+
+msgid "BACKGROUND_NPC_ROLE_MINE_SURVIVOR"
+msgstr "Madenden Sağ Çıkan"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_GATE_CHILD"
+msgstr "Kapıdaki Çocuk"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_ERRAND_SERVANT"
+msgstr "Dış Avlu Hizmetlisi"
+
+msgid "BACKGROUND_NPC_ROLE_YAMEN_CLERK"
+msgstr "Konak Kâtibi"
+
+msgid "BACKGROUND_NPC_ROLE_GRAIN_KEEPER"
+msgstr "Ambar Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_BLACK_MARKET_BROKER"
+msgstr "Karaborsacı"
+
+msgid "BACKGROUND_NPC_ROLE_APPRAISER"
+msgstr "Eksper"
+
+msgid "BACKGROUND_NPC_ROLE_MEDICINE_ASSISTANT"
+msgstr "Aktar Çırağı"
+
+msgid "BACKGROUND_NPC_ROLE_TEA_SHED_ELDER"
+msgstr "Çay Ocağındaki İhtiyar"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_FIELD_FARMER"
+msgstr "Ot Tarlacısı"
+
+msgid "BACKGROUND_NPC_ROLE_ALCHEMY_FIREWORKER"
+msgstr "İksir Odası Ocakçısı"
+
+msgid "BACKGROUND_NPC_ROLE_SCRIPTURE_COPYIST"
+msgstr "Kitaplık Yazıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_TENANT"
+msgstr "Tarikat Köylüsü"
+
+msgid "BACKGROUND_NPC_ROLE_IMMORTAL_SEEKING_PARENT"
+msgstr "Ölümsüzlük Arayan Aile"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_BUYER"
+msgstr "Tarikat Satın Almacısı"
+
+msgid "BACKGROUND_NPC_ROLE_HUNTER"
+msgstr "Avcı"
+
+msgid "BACKGROUND_NPC_ROLE_HERB_GATHERER"
+msgstr "Otacı"
+
+msgid "BACKGROUND_NPC_ROLE_FERRYMAN"
+msgstr "Kayıkçı"
+
+msgid "BACKGROUND_NPC_ROLE_CARAVAN_MERCHANT"
+msgstr "Uzak Yol Kervancısı"
+
+msgid "BACKGROUND_NPC_ROLE_POSTAL_COURIER"
+msgstr "Ulak"
+
+msgid "BACKGROUND_NPC_ROLE_INNKEEPER"
+msgstr "Hancı"
+
+msgid "BACKGROUND_NPC_ROLE_BLACKSMITH"
+msgstr "Demirci"
+
+msgid "BACKGROUND_NPC_ROLE_ARTIFACT_SHOPKEEPER"
+msgstr "Hazine Dükkânı Sahibi"
+
+msgid "BACKGROUND_NPC_ROLE_WEAPON_SHOPKEEPER"
+msgstr "Silahçı"
+
+msgid "BACKGROUND_NPC_ROLE_PAWNSHOP_CLERK"
+msgstr "Rehinci Tezgâhtarı"
+
+msgid "BACKGROUND_NPC_ROLE_TAX_COLLECTOR"
+msgstr "Vergi Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_CONSTABLE"
+msgstr "Zabit"
+
+msgid "BACKGROUND_NPC_ROLE_NIGHT_WATCHMAN"
+msgstr "Gece Bekçisi"
+
+msgid "BACKGROUND_NPC_ROLE_HOUSEHOLD_CLERK"
+msgstr "Nüfus Kâtibi"
+
+msgid "BACKGROUND_NPC_ROLE_NOTICE_CRIER"
+msgstr "Tellal"
+
+msgid "BACKGROUND_NPC_ROLE_RELIEF_OFFICER"
+msgstr "Yardım Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_GOVERNMENT_GATEKEEPER"
+msgstr "Konak Kapıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_IMPERIAL_COURIER"
+msgstr "Posta Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_PALACE_ATTENDANT"
+msgstr "Saray Hadımı"
+
+msgid "BACKGROUND_NPC_ROLE_CENSOR_RETAINER"
+msgstr "Müfettişin Adamı"
+
+msgid "BACKGROUND_NPC_ROLE_SHIPWRIGHT"
+msgstr "Tersane Ustası"
+
+msgid "BACKGROUND_NPC_ROLE_SALT_STEWARD"
+msgstr "Tuz Deposu Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_FISHERMAN"
+msgstr "Balıkçı"
+
+msgid "BACKGROUND_NPC_ROLE_PEARL_DIVER"
+msgstr "İnci Avcısı"
+
+msgid "BACKGROUND_NPC_ROLE_CHART_PEDDLER"
+msgstr "Deniz Haritacısı"
+
+msgid "BACKGROUND_NPC_ROLE_PORT_TAX_COLLECTOR"
+msgstr "Liman Vergi Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_SHIP_CAPTAIN"
+msgstr "Kaptan"
+
+msgid "BACKGROUND_NPC_ROLE_POST_STATION_MASTER"
+msgstr "Menzilci"
+
+msgid "BACKGROUND_NPC_ROLE_MINE_FOREMAN"
+msgstr "Maden Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_MINER"
+msgstr "Maden İşçisi"
+
+msgid "BACKGROUND_NPC_ROLE_ORE_APPRAISER"
+msgstr "Maden Eksperi"
+
+msgid "BACKGROUND_NPC_ROLE_MOUNTAIN_PEDDLER"
+msgstr "Dağ Malları Satıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_GINSENG_GATHERER"
+msgstr "Ginseng Toplayıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_LUMBERJACK"
+msgstr "Oduncu"
+
+msgid "BACKGROUND_NPC_ROLE_BEAST_KEEPER"
+msgstr "Ruh Canavarı Bakıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_FORGE_ARTISAN"
+msgstr "Hazine Atölyesi Ustası"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_COOK"
+msgstr "Tarikat Aşçısı"
+
+msgid "BACKGROUND_NPC_ROLE_SWEEPER_CHILD"
+msgstr "Süpürgeci Çocuk"
+
+msgid "BACKGROUND_NPC_ROLE_VASSAL_STEWARD"
+msgstr "Bağlı Ailenin Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_LETTER_SERVANT"
+msgstr "Haberci"
+
+#. celestial_phenomenon.csv: 天地灵气井喷复苏，修为进境一日千里，万物...
+msgid "CELESTIAL_PHENOMENON_10_DESC"
+msgstr ""
+"Göğün ve yerin Qi'si fışkırıp canlandı, yetişim bir günde bin fersah yol "
+"alıyor. Her şey filizlenirken var gücüyle ilerlemenin zamanıdır"
+
+#. celestial_phenomenon.csv: 灵气复苏
+msgid "CELESTIAL_PHENOMENON_10_NAME"
+msgstr "Qi'nin Canlanışı"
+
+#. celestial_phenomenon.csv: 灵气枯竭末法将至，修炼如逆水行舟，宜节约...
+msgid "CELESTIAL_PHENOMENON_11_DESC"
+msgstr ""
+"Qi kuruyor, Dharma'nın son çağı yaklaşıyor. Yetişim akıntıya karşı kürek "
+"çekmek gibi, kaynakları tutumlu kullanıp Dao yüreğini sağlamlaştırmak gerek"
+
+#. celestial_phenomenon.csv: 灵气枯竭
+msgid "CELESTIAL_PHENOMENON_11_NAME"
+msgstr "Qi'nin Tükenişi"
+
+#. celestial_phenomenon.csv: 魔气滔天邪道大昌，魔修如鱼得水，正道修士...
+msgid "CELESTIAL_PHENOMENON_12_DESC"
+msgstr ""
+"Şeytani Qi göğü sardı, kötü yol yükseliyor. Şeytani yetişimciler suyunu "
+"bulan balık gibi, Doğru Yol'dakiler ise çekilip sessizce güç toplamalı"
+
+#. celestial_phenomenon.csv: 魔道兴盛
+msgid "CELESTIAL_PHENOMENON_12_NAME"
+msgstr "Kötü Yolun Yükselişi"
+
+#. celestial_phenomenon.csv: 浩然正气镇压邪祟，正道修士如有神助，魔修...
+msgid "CELESTIAL_PHENOMENON_13_DESC"
+msgstr ""
+"Yüce doğruluk Qi'si kötülüğü bastırıyor. Doğru Yol'dakilerin sanki arkasında"
+" tanrılar var, şeytani yetişimciler ise başını eğip ortalıkta görünmemeli"
+
+#. celestial_phenomenon.csv: 正气浩然
+msgid "CELESTIAL_PHENOMENON_13_NAME"
+msgstr "Yüce Doğruluk"
+
+#. celestial_phenomenon.csv: 神兵有灵百兵齐鸣，兵器熟练度提升极快，宜...
+msgid "CELESTIAL_PHENOMENON_14_DESC"
+msgstr ""
+"İlahi silahlar ruhlandı, yüz silah birden çınlıyor. Silah ustalığı çok hızlı"
+" artıyor, çok çalışıp ağzını bilemenin zamanıdır"
+
+#. celestial_phenomenon.csv: 神兵出世
+msgid "CELESTIAL_PHENOMENON_14_NAME"
+msgstr "İlahi Silahın Doğuşu"
+
+#. celestial_phenomenon.csv: 阴阳交泰天地和合，彼此互补进境神速，最宜...
+msgid "CELESTIAL_PHENOMENON_15_DESC"
+msgstr ""
+"Yin ile Yang kavuştu, gök ile yer uyum içinde. Birbirini tamamlayanlar hızla"
+" ilerliyor, bir Dao eşi bulup çift yetişimin tadına varmak için en iyi "
+"zamandır"
+
+#. celestial_phenomenon.csv: 阴阳交泰
+msgid "CELESTIAL_PHENOMENON_15_NAME"
+msgstr "Yin ile Yang'ın Kavuşması"
+
+#. celestial_phenomenon.csv: 血光冲天杀意难抑，虽杀伐之力大增但机缘断...
+msgid "CELESTIAL_PHENOMENON_16_DESC"
+msgstr ""
+"Kan ışığı göğe yükseldi, öldürme isteği dizginlenemiyor. Dövüş gücü çok "
+"arttı ama fırsatların kapısı kapandı, saldıran taraf olup Dao'yu kılıçla "
+"kanıtlamanın zamanıdır"
+
+#. celestial_phenomenon.csv: 杀劫降临
+msgid "CELESTIAL_PHENOMENON_16_NAME"
+msgstr "Kıyım Felaketi"
+
+#. celestial_phenomenon.csv: 天下太平万物安宁，虽苦修进境缓慢但机缘频...
+msgid "CELESTIAL_PHENOMENON_17_DESC"
+msgstr ""
+"Dünya barış içinde, her şey dingin. Çileli yetişim yavaş ilerliyor ama "
+"fırsatlar sık çıkıyor, dünyayı gezip kısmet aramanın zamanıdır"
+
+#. celestial_phenomenon.csv: 太平盛世
+msgid "CELESTIAL_PHENOMENON_17_NAME"
+msgstr "Barış Çağı"
+
+#. celestial_phenomenon.csv: 天命眷顾气运所钟，天选之人万事皆顺，常人...
+msgid "CELESTIAL_PHENOMENON_18_DESC"
+msgstr ""
+"Kader birini kayırdı, şans onda toplandı. Seçilenin her işi yolunda gidiyor,"
+" sıradan insanlar ise bakıp imrenmekle kalıyor, zorla olmaz"
+
+#. celestial_phenomenon.csv: 气运加身
+msgid "CELESTIAL_PHENOMENON_18_NAME"
+msgstr "Şansla Sarılmak"
+
+#. celestial_phenomenon.csv: 血月高悬人心躁动，战力虽强但静修困难，宜...
+msgid "CELESTIAL_PHENOMENON_19_DESC"
+msgstr ""
+"Kan ayı tepede, gönüller huzursuz. Dövüş gücü yüksek ama dingin yetişim zor,"
+" savaşı savaşla besleyip kaynak yağmalamanın zamanıdır"
+
+#. celestial_phenomenon.csv: 血月当空
+msgid "CELESTIAL_PHENOMENON_19_NAME"
+msgstr "Gökte Kan Ayı"
+
+#. celestial_phenomenon.csv: 天地灵气充沛，修士修行速度大增，修行欲望...
+msgid "CELESTIAL_PHENOMENON_1_DESC"
+msgstr "Göğün ve yerin Qi'si bol. Yetişim çok hızlandı, yetişim isteği arttı"
+
+#. celestial_phenomenon.csv: 紫气东来
+msgid "CELESTIAL_PHENOMENON_1_NAME"
+msgstr "Doğudan Gelen Mor Qi"
+
+#. celestial_phenomenon.csv: 天门大开大道显现，感悟修行皆如有神助，正...
+msgid "CELESTIAL_PHENOMENON_20_DESC"
+msgstr ""
+"Göğün kapısı ardına dek açıldı, Büyük Dao göründü. Kavrayışta da yetişimde "
+"de sanki tanrılar yardım ediyor, âlem zorlayıp ölümsüzlüğe yükselmenin "
+"zamanıdır"
+
+#. celestial_phenomenon.csv: 飞升之门
+msgid "CELESTIAL_PHENOMENON_20_NAME"
+msgstr "Yükseliş Kapısı"
+
+#. celestial_phenomenon.csv: 天地法则清晰可触，瓶颈如纸一捅即破，万勿...
+msgid "CELESTIAL_PHENOMENON_21_DESC"
+msgstr ""
+"Göğün ve yerin yasaları elle tutulacak kadar açık, darboğazlar kâğıt gibi "
+"bir dokunuşta yırtılıyor. Göğün verdiği bu atılım fırsatını kaçırma"
+
+#. celestial_phenomenon.csv: 法则显化
+msgid "CELESTIAL_PHENOMENON_21_NAME"
+msgstr "Yasaların Belirişi"
+
+#. celestial_phenomenon.csv: 时空错乱异象频生，险地亦藏无上机缘，宜富...
+msgid "CELESTIAL_PHENOMENON_22_DESC"
+msgstr ""
+"Zaman ve mekân karıştı, garip görüntüler art arda beliriyor. Tehlikeli "
+"yerlerde bile eşsiz fırsatlar saklı, bilinmeyeni araştırıp serveti tehlikede"
+" aramanın zamanıdır"
+
+#. celestial_phenomenon.csv: 时空乱流
+msgid "CELESTIAL_PHENOMENON_22_NAME"
+msgstr "Zaman ve Mekân Kargaşası"
+
+#. celestial_phenomenon.csv: 金煞充盈天地肃杀，修士更大可能嗜血而相互...
+msgid "CELESTIAL_PHENOMENON_2_DESC"
+msgstr ""
+"Metal'in uğursuzluğu her yanı sardı, gök ile yer buz kesti. Yetişimciler "
+"kana susayıp birbirine saldırmaya daha yatkın"
+
+#. celestial_phenomenon.csv: 金煞之年
+msgid "CELESTIAL_PHENOMENON_2_NAME"
+msgstr "Metal Uğursuzluğu Yılı"
+
+#. celestial_phenomenon.csv: 木德滋养生机盎然，采集收获倍增且伤势恢复...
+msgid "CELESTIAL_PHENOMENON_3_DESC"
+msgstr ""
+"Ağaç'ın bereketi her yana can verdi. Toplanan ürün katlanıyor, yaralar çok "
+"hızlı kapanıyor, dört bir yanda doğa hazineleri aramanın zamanıdır"
+
+#. celestial_phenomenon.csv: 木灵盛世
+msgid "CELESTIAL_PHENOMENON_3_NAME"
+msgstr "Ağaç Ruhunun Çağı"
+
+#. celestial_phenomenon.csv: 水行流转通达无碍，修炼效率与速度双重提升...
+msgid "CELESTIAL_PHENOMENON_4_DESC"
+msgstr ""
+"Su önünde engel kalmadan akıyor. Yetişimin verimi de hızı da arttı, inzivaya"
+" çekilip çalışmak için tam zamanıdır"
+
+#. celestial_phenomenon.csv: 水德之纪
+msgid "CELESTIAL_PHENOMENON_4_NAME"
+msgstr "Su Bereketi Çağı"
+
+#. celestial_phenomenon.csv: 天火燃烧劫数降临，战力暴涨但寿元流逝，当...
+msgid "CELESTIAL_PHENOMENON_5_DESC"
+msgstr ""
+"Göğün ateşi yanıyor, felaket indi. Dövüş gücü fırladı ama ömür akıp gidiyor,"
+" işi çabuk bitirip göğe karşı canını ortaya koymanın zamanıdır"
+
+#. celestial_phenomenon.csv: 火劫时代
+msgid "CELESTIAL_PHENOMENON_5_NAME"
+msgstr "Ateş Felaketi Çağı"
+
+#. celestial_phenomenon.csv: 土德厚重载物无疆，身躯坚韧血气充盈，可无...
+msgid "CELESTIAL_PHENOMENON_6_DESC"
+msgstr ""
+"Toprak kalın ve cömert, her şeyi taşıyor. Bedenler dayanıklı, kan gür, güçlü"
+" düşmanla korkmadan yüz yüze çarpışılabilir"
+
+#. celestial_phenomenon.csv: 土厚之世
+msgid "CELESTIAL_PHENOMENON_6_NAME"
+msgstr "Kalın Toprak Çağı"
+
+#. celestial_phenomenon.csv: 五行失序天地大乱，常规修炼事倍功半，然瓶...
+msgid "CELESTIAL_PHENOMENON_7_DESC"
+msgstr ""
+"Beş element düzenini yitirdi, gök ile yer birbirine girdi. Alışılmış yetişim"
+" çok emek ister, az verir ama darboğazlar gevşedi, atılım denemenin "
+"zamanıdır"
+
+#. celestial_phenomenon.csv: 五行逆乱
+msgid "CELESTIAL_PHENOMENON_7_NAME"
+msgstr "Beş Elementin Kargaşası"
+
+#. celestial_phenomenon.csv: 天道显化损有余而补不足，高阶修士进境受阻...
+msgid "CELESTIAL_PHENOMENON_8_DESC"
+msgstr ""
+"Göksel Dao göründü, fazlası olandan alıp eksiği olana veriyor. Üst "
+"âlemdekiler yavaşladı, alt âlemdekiler fırsatı değerlendirip arayı kapatmalı"
+
+#. celestial_phenomenon.csv: 天道均衡
+msgid "CELESTIAL_PHENOMENON_8_NAME"
+msgstr "Göksel Dao'nun Dengesi"
+
+#. celestial_phenomenon.csv: 劫数降临戾气弥漫，虽战力激增但福缘浅薄，...
+msgid "CELESTIAL_PHENOMENON_9_DESC"
+msgstr ""
+"Felaket iniyor, düşmanlık her yanı sardı. Dövüş gücü fırladı ama talih ince,"
+" ince buzda yürür gibi dikkatli davranmak gerek"
+
+#. celestial_phenomenon.csv: 劫数将至
+msgid "CELESTIAL_PHENOMENON_9_NAME"
+msgstr "Yaklaşan Felaket"
+
+msgid "CITY_REGION_301_DESC"
+msgstr ""
+"Kalabalık, canlı bir büyük şehir, tüccarlar burada toplanır. Göğün ve yerin "
+"değerli malzemelerini alıp satmak ve kısmet aramak için önemli bir yerdir."
+
+msgid "CITY_REGION_301_NAME"
+msgstr "Mavi Bulut Kenti"
+
+msgid "CITY_REGION_302_DESC"
+msgstr ""
+"Çöldeki vahada küçük bir ticaret şehri. Kervanların ardı arkası kesilmez. "
+"Yetişimcilerin erzak alıp görüştüğü önemli bir duraktır."
+
+msgid "CITY_REGION_302_NAME"
+msgstr "Kum Eyaleti Kenti"
+
+msgid "CITY_REGION_303_DESC"
+msgstr ""
+"Ormanın derinlerinde bir yetişimci kasabası. Ünlü başkentler kadar canlı "
+"değildir ama pek çok yetişimci burada yaşar. Yetişim ve hazine dövmek için "
+"birebirdir."
+
+msgid "CITY_REGION_303_NAME"
+msgstr "Zümrüt Orman Kenti"
+
+msgid "CITY_REGION_304_DESC"
+msgstr ""
+"Büyük ırmağın denize döküldüğü yerde kurulu, gelişmiş bir büyük şehir. Bütün"
+" sular burada denize kavuşur, su taşımacılığı canlıdır. Su yolundaki "
+"yetişimcilerin toplandığı değerli bir yerdir."
+
+msgid "CITY_REGION_304_NAME"
+msgstr "Engin Dalga Kenti"
+
+msgid "CITY_REGION_305_DESC"
+msgstr ""
+"Bitmeyen dağların tepesinde küçük bir dağ şehri. Yıl boyu bulut ve sis "
+"içindedir, Qi'si tertemizdir. Çile çeken yetişimcilerin göğün Dao'sunu "
+"kavraması için eşsiz bir yerdir."
+
+msgid "CITY_REGION_305_NAME"
+msgstr "Ay Kucaklayan Kent"
+
+#. cultivate_region.csv: 青峰山脉深处的金行洞府，金精气凝，刀剑鸣...
+msgid "CULTIVATE_REGION_201_DESC"
+msgstr ""
+"Yeşil Doruk Sıradağları'nın derinindeki Metal mağarası. Metal özü Qi'si "
+"burada yoğunlaşır, kılıç ve bıçak tınısı hiç kesilmez. Metal "
+"yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 太白金府
+msgid "CULTIVATE_REGION_201_NAME"
+msgstr "Taibai Altın Konağı"
+
+#. cultivate_region.csv: 青云林海中的木行洞府，生机盎然，灵药遍地...
+msgid "CULTIVATE_REGION_202_DESC"
+msgstr ""
+"Mavi Bulut Ormanı'ndaki Ağaç mağarası. Yaşam gücüyle dolup taşar, her "
+"yanında ruh otları vardır. Ağaç yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 青木洞天
+msgid "CULTIVATE_REGION_202_NAME"
+msgstr "Yeşil Ağaç Mağarası"
+
+#. cultivate_region.csv: 无边碧海深处的水行洞府，碧波万里，水精凝...
+msgid "CULTIVATE_REGION_203_DESC"
+msgstr ""
+"Uçsuz Mavi Deniz'in derinindeki Su mağarası. Mavi dalgalar on bin li uzanır,"
+" su özü ruhu yoğunlaştırır. Su yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 玄水秘境
+msgid "CULTIVATE_REGION_203_NAME"
+msgstr "Kara Su Gizli Diyarı"
+
+#. cultivate_region.csv: 炎狱火山旁的火行洞府，烈焰冲天，真火精纯...
+msgid "CULTIVATE_REGION_204_DESC"
+msgstr ""
+"Alev Zindanı Yanardağı'nın yanındaki Ateş mağarası. Alevler göğe yükselir, "
+"gerçek ateşi arıdır. Ateş yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 离火洞府
+msgid "CULTIVATE_REGION_204_NAME"
+msgstr "Li Ateşi Mağarası"
+
+#. cultivate_region.csv: 青峰山脉的土行洞府，厚德载物，山岳共鸣，...
+msgid "CULTIVATE_REGION_205_DESC"
+msgstr ""
+"Yeşil Doruk Sıradağları'ndaki Toprak mağarası. Kalın toprak her şeyi taşır, "
+"dağlar onunla birlikte tınlar. Toprak yetişimcilerinin en yüce kutsal "
+"yeridir."
+
+#. cultivate_region.csv: 厚土玄宫
+msgid "CULTIVATE_REGION_205_NAME"
+msgstr "Kalın Toprak Gizemli Sarayı"
+
+#. cultivate_region.csv: 雨林深处的上古遗迹，古藤缠绕，木行灵气与...
+msgid "CULTIVATE_REGION_206_DESC"
+msgstr ""
+"Yağmur ormanının derininde eski çağdan kalma harabeler. Yaşlı sarmaşıklar "
+"her yanı sarar, Ağaç ve Metal Qi'si birbirine karışır. İçinde eski teknikler"
+" ve ruh ilacı tarifleri saklıdır."
+
+#. cultivate_region.csv: 古越遗迹
+msgid "CULTIVATE_REGION_206_NAME"
+msgstr "Eski Yue Harabeleri"
+
+#. cultivate_region.csv: 沉没在海中的远古文明遗迹，水行灵气浓郁，...
+msgid "CULTIVATE_REGION_207_DESC"
+msgstr ""
+"Denize batmış çok eski bir uygarlığın harabeleri. Su Qi'si yoğundur, sular "
+"yükselip çekilirken arada bir hazineler ortaya çıkar."
+
+#. cultivate_region.csv: 沧海遗迹
+msgid "CULTIVATE_REGION_207_NAME"
+msgstr "Engin Deniz Harabeleri"
+
+#. dynasty.csv: DYNASTY_QIN_NAME
+msgid "DYNASTY_QIN_NAME"
+msgstr "Qin"
+
+#. dynasty.csv: DYNASTY_QIN_DESC
+msgid "DYNASTY_QIN_DESC"
+msgstr ""
+"Yasayı yüceltir, orduya önem verir. Saray disiplini sıkıdır, ölümlülerin "
+"düzeni demir gibidir."
+
+#. dynasty.csv: DYNASTY_JIN_NAME
+msgid "DYNASTY_JIN_NAME"
+msgstr "Jin"
+
+#. dynasty.csv: DYNASTY_JIN_DESC
+msgid "DYNASTY_JIN_DESC"
+msgstr ""
+"Soylu aileler katı bir sıraya dizilir, okumuşlar soylu sohbetlere dalar. "
+"Sarayda da halk arasında da görgüye ve ahlak öğretisine değer verilir."
+
+#. dynasty.csv: DYNASTY_SONG_NAME
+msgid "DYNASTY_SONG_NAME"
+msgstr "Song"
+
+#. dynasty.csv: DYNASTY_SONG_DESC
+msgid "DYNASTY_SONG_DESC"
+msgstr ""
+"Kalemi kılıçtan üstün tutar. Yasaları ve kuralları ayrıntılıdır, halk "
+"arasında özel akademiler gelişir."
+
+#. dynasty.csv: DYNASTY_LIANG_NAME
+msgid "DYNASTY_LIANG_NAME"
+msgstr "Liang"
+
+#. dynasty.csv: DYNASTY_LIANG_DESC
+msgid "DYNASTY_LIANG_DESC"
+msgstr ""
+"Saray zarif, okumuşların havası gösterişlidir. Her görüşe yer açar, ince "
+"hesabı da boldur."
+
+#. dynasty.csv: DYNASTY_CHU_NAME
+msgid "DYNASTY_CHU_NAME"
+msgstr "Chu"
+
+#. dynasty.csv: DYNASTY_CHU_DESC
+msgid "DYNASTY_CHU_DESC"
+msgstr ""
+"Toprağı geniş, töreleri çeşit çeşittir. Şaman havası hâlâ sürer, sınır "
+"boylarında yerel güçler baş kaldırır."
+
+#. dynasty.csv: DYNASTY_QI_NAME
+msgid "DYNASTY_QI_NAME"
+msgstr "Qi"
+
+#. dynasty.csv: DYNASTY_QI_DESC
+msgid "DYNASTY_QI_DESC"
+msgstr ""
+"Zanaatı ve ticareti zengindir, kıyıları dünyaya açıktır. Saray gelir "
+"toplamayı ve kaynak dağıtmayı iyi bilir."
+
+#. dynasty.csv: DYNASTY_YAN_NAME
+msgid "DYNASTY_YAN_NAME"
+msgstr "Yan"
+
+#. dynasty.csv: DYNASTY_YAN_DESC
+msgid "DYNASTY_YAN_DESC"
+msgstr ""
+"Kuzey toprakları çetin ve soğuktur. Savaşçılığa değer verir, sınırı bekler. "
+"Sarayın tavrı ağırbaşlı ve kararlıdır."
+
+#. dynasty.csv: DYNASTY_ZHAO_NAME
+msgid "DYNASTY_ZHAO_NAME"
+msgstr "Zhao"
+
+#. dynasty.csv: DYNASTY_ZHAO_DESC
+msgid "DYNASTY_ZHAO_DESC"
+msgstr ""
+"At binmek ve ok atmak töredir. Orduyla yönetim eşit ağırlıktadır, sınır "
+"kasabası havası her yerde hissedilir."
+
+#. dynasty.csv: DYNASTY_WEI_NAME
+msgid "DYNASTY_WEI_NAME"
+msgstr "Wei"
+
+#. dynasty.csv: DYNASTY_WEI_DESC
+msgid "DYNASTY_WEI_DESC"
+msgstr ""
+"Yasaları açık ve sıkıdır, hükümdarın gücü yüksektir. Memurlar işini hızlı "
+"görür."
+
+#. dynasty.csv: DYNASTY_HAN_NAME
+msgid "DYNASTY_HAN_NAME"
+msgstr "Han"
+
+#. dynasty.csv: DYNASTY_HAN_DESC
+msgid "DYNASTY_HAN_DESC"
+msgstr ""
+"Gücünü pek göstermez ama iş görmeye ve halka en yakın yerdeki yönetime önem "
+"verir."
+
+#. dynasty.csv: DYNASTY_WU_NAME
+msgid "DYNASTY_WU_NAME"
+msgstr "Wu"
+
+#. dynasty.csv: DYNASTY_WU_DESC
+msgid "DYNASTY_WU_DESC"
+msgstr ""
+"Su yolları her yanı ağ gibi örer, tüccarlar sık gelip gider. Saray kayık ve "
+"gemilerden iyi yararlanır."
+
+#. dynasty.csv: DYNASTY_YUE_NAME
+msgid "DYNASTY_YUE_NAME"
+msgstr "Yue"
+
+#. dynasty.csv: DYNASTY_YUE_DESC
+msgid "DYNASTY_YUE_DESC"
+msgstr ""
+"Dağları ve bataklıkları sık ve derindir, halkı dayanıklıdır. Saray önce iyi "
+"savunur, sonra vurur."
+
+#. elixir.csv: 凝聚灵气，辅助练气期修士突破瓶颈的丹药（...
+msgid "ELIXIR_3001_DESC"
+msgstr ""
+"Qi'yi toplar, Qi Arıtma âlemindeki yetişimcinin darboğazı aşmasına yardım "
+"eder (etkisi 5 yıl sürer)."
+
+#. elixir.csv: 练气破境丹
+msgid "ELIXIR_3001_NAME"
+msgstr "Qi Arıtma Atılım İksiri"
+
+#. elixir.csv: 蕴含筑基真意，辅助筑基期修士突破瓶颈的灵...
+msgid "ELIXIR_3002_DESC"
+msgstr ""
+"Temel Kurma'nın gerçek özünü taşır, bu âlemdeki yetişimcinin darboğazı "
+"aşmasına yardım eder (etkisi 5 yıl sürer)."
+
+#. elixir.csv: 筑基破境丹
+msgid "ELIXIR_3002_NAME"
+msgstr "Temel Kurma Atılım İksiri"
+
+#. elixir.csv: 凝结金丹之气，辅助金丹期修士碎丹成婴（药...
+msgid "ELIXIR_3003_DESC"
+msgstr ""
+"Altın Çekirdek Qi'sini yoğunlaştırır, bu âlemdeki yetişimcinin çekirdeğini "
+"kırıp Yeni Doğan Ruh'u oluşturmasına yardım eder (etkisi 5 yıl sürer)."
+
+#. elixir.csv: 金丹破境丹
+msgid "ELIXIR_3003_NAME"
+msgstr "Altın Çekirdek Atılım İksiri"
+
+#. elixir.csv: 采用凡间珍草炼制，略微延缓衰老（限服一颗...
+msgid "ELIXIR_3005_DESC"
+msgstr ""
+"Ölümlü dünyanın değerli otlarından yapılır, yaşlanmayı biraz geciktirir "
+"(yalnızca bir tane içilir)."
+
+#. elixir.csv: 练气长生丹
+msgid "ELIXIR_3005_NAME"
+msgstr "Qi Arıtma Uzun Ömür İksiri"
+
+#. elixir.csv: 取天地灵草炼制，可延寿十载（限服一颗）。...
+msgid "ELIXIR_3006_DESC"
+msgstr ""
+"Göğün ve yerin ruh otlarından yapılır, ömrü on yıl uzatır (yalnızca bir tane"
+" içilir)."
+
+#. elixir.csv: 筑基长生丹
+msgid "ELIXIR_3006_NAME"
+msgstr "Temel Kurma Uzun Ömür İksiri"
+
+#. elixir.csv: 夺天地造化，凡人服之立毙，金丹修士服之延...
+msgid "ELIXIR_3007_DESC"
+msgstr ""
+"Göğün ve yerin yaratma gücünü alır. Ölümlü içerse o anda ölür, Altın "
+"Çekirdek yetişimcisinin ömrünü otuz yıl uzatır (yalnızca bir tane içilir)."
+
+#. elixir.csv: 金丹长生丹
+msgid "ELIXIR_3007_NAME"
+msgstr "Altın Çekirdek Uzun Ömür İksiri"
+
+#. elixir.csv: 蕴含一丝长生之气，元婴老怪以此续命（限服...
+msgid "ELIXIR_3008_DESC"
+msgstr ""
+"Bir tutam ölümsüzlük Qi'si taşır, Yeni Doğan Ruh âleminin yaşlı kurtları "
+"ömürlerini bununla uzatır (yalnızca bir tane içilir)."
+
+#. elixir.csv: 元婴长生丹
+msgid "ELIXIR_3008_NAME"
+msgstr "Yeni Doğan Ruh Uzun Ömür İksiri"
+
+#. elixir.csv: 燃烧精血换取短暂爆发。3年内战力提升，但...
+msgid "ELIXIR_3009_DESC"
+msgstr ""
+"Öz kanı yakıp kısa bir güç patlaması verir. 3 yıl boyunca dövüş gücü artar, "
+"ama Qi damarları zarar gördüğü için 10 yıl boyunca düşer."
+
+#. elixir.csv: 练气燃血丹
+msgid "ELIXIR_3009_NAME"
+msgstr "Qi Arıtma Kan Yakma İksiri"
+
+#. elixir.csv: 激发潜能的猛药。3年内战力大增，但10年...
+msgid "ELIXIR_3010_DESC"
+msgstr ""
+"Gizli gücü uyandıran sert bir ilaç. 3 yıl boyunca dövüş gücü çok artar, ama "
+"10 yıl boyunca güçsüzlük bırakır."
+
+#. elixir.csv: 筑基燃血丹
+msgid "ELIXIR_3010_NAME"
+msgstr "Temel Kurma Kan Yakma İksiri"
+
+#. elixir.csv: 金丹修士拼命时的选择。3年内战力暴涨，但...
+msgid "ELIXIR_3011_DESC"
+msgstr ""
+"Altın Çekirdek yetişimcisinin canını ortaya koyduğu an. 3 yıl boyunca dövüş "
+"gücü fırlar, ama 10 yıl boyunca ağır yaralı bırakır."
+
+#. elixir.csv: 金丹燃血丹
+msgid "ELIXIR_3011_NAME"
+msgstr "Altın Çekirdek Kan Yakma İksiri"
+
+#. elixir.csv: 燃烧元婴本源。3年内获得毁天灭地的力量，...
+msgid "ELIXIR_3012_DESC"
+msgstr ""
+"Yeni Doğan Ruh'un özünü yakar. 3 yıl boyunca yeri göğü yıkacak güç verir, "
+"ama 10 yıl boyunca neredeyse işe yaramaz hale getirir."
+
+#. elixir.csv: 元婴燃血丹
+msgid "ELIXIR_3012_NAME"
+msgstr "Yeni Doğan Ruh Kan Yakma İksiri"
+
+#. elixir.csv: 普通的疗伤丹药，可恢复练气期修士的伤势（...
+msgid "ELIXIR_3013_DESC"
+msgstr ""
+"Sıradan yara iksiri, Qi Arıtma âlemindeki yetişimcinin yaralarını "
+"iyileştirir (5 yıl sürer)."
+
+#. elixir.csv: 练气回春丹
+msgid "ELIXIR_3013_NAME"
+msgstr "Qi Arıtma Şifa İksiri"
+
+#. elixir.csv: 药力温和醇厚，能快速愈合筑基期修士的肉身...
+msgid "ELIXIR_3014_DESC"
+msgstr ""
+"Etkisi yumuşak ve doludur, Temel Kurma âlemindeki yetişimcinin beden "
+"yaralarını hızla kapatır (5 yıl sürer)."
+
+#. elixir.csv: 筑基回春丹
+msgid "ELIXIR_3014_NAME"
+msgstr "Temel Kurma Şifa İksiri"
+
+#. elixir.csv: 蕴含生机之力，疗伤圣药（持续5年）。...
+msgid "ELIXIR_3015_DESC"
+msgstr "Yaşam gücü taşır, yaraların en üstün ilacıdır (5 yıl sürer)."
+
+#. elixir.csv: 金丹回春丹
+msgid "ELIXIR_3015_NAME"
+msgstr "Altın Çekirdek Şifa İksiri"
+
+#. elixir.csv: 蕴含造化生机，肉身修复极快（持续5年）。...
+msgid "ELIXIR_3016_DESC"
+msgstr ""
+"Yaratılışın yaşam gücünü taşır, bedeni çok hızlı onarır (5 yıl sürer)."
+
+#. elixir.csv: 元婴回春丹
+msgid "ELIXIR_3016_NAME"
+msgstr "Yeni Doğan Ruh Şifa İksiri"
+
+msgid "ELIXIR_3017_DESC"
+msgstr ""
+"Çiçek çiyinden ve ruh otundan yapılır, yüzün rengini ve görünüşü biraz "
+"güzelleştirir (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3017_NAME"
+msgstr "Qi Arıtma Güzellik İksiri"
+
+msgid "ELIXIR_3018_DESC"
+msgstr ""
+"Etkisi daha dengelidir, bedeni ve canlılığı uzun süre besleyip güzelliği öne"
+" çıkarır (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3018_NAME"
+msgstr "Temel Kurma Güzellik İksiri"
+
+msgid "ELIXIR_3019_DESC"
+msgstr ""
+"Altın Çekirdek Qi'si katılmıştır. Güzelliği en parlak halinde uzun süre "
+"tutar, yıllar kolay kolay aşındıramaz (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3019_NAME"
+msgstr "Altın Çekirdek Güzellik İksiri"
+
+msgid "ELIXIR_3020_DESC"
+msgstr ""
+"Yaratılışın Qi'sini taşır, içenin güzelliği en parlak anında donup kalmış "
+"gibi olur (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3020_NAME"
+msgstr "Yeni Doğan Ruh Güzellik İksiri"
+
+#. hidden_domain.csv: 万年前人族大能与炎魔皇同归于尽之地，至今...
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_FIRE_DESC"
+msgstr ""
+"On bin yıl önce insan soyundan büyük bir güçle Alev İblisi İmparatoru'nun "
+"birlikte can verdiği yer. Yer damarları bugün bile sönmeyen yeraltı ateşi "
+"fışkırtır, göğü kan kızılına boyar. Yanık toprağın altında sayısız kırık "
+"kılıç ve mızrak gömülüdür, gece yarısı savaş ruhları kükreyip o günkü kıyımı"
+" yeniden yaşar. Burada pişmek isteyen, yüreği kemiren ateş zehrine her an "
+"katlanmak zorundadır, azgın ateş gücüyle küle dönme tehlikesi de vardır. Ama"
+" eski çağın savaş niyetini kavramak burada çok kolaydır. Kısmeti bol olan, "
+"lavın derinlerinde eski yetişimcilerden kalma hazine parçaları bile "
+"bulabilir ya da Büyük Dao'nun yasasından bir kırıntı görebilir."
+
+#. hidden_domain.csv: 陨仙焚谷
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_FIRE_NAME"
+msgstr "Ölümsüz Düşen Yanık Vadi"
+
+#. hidden_domain.csv: 漂浮于九天罡风层之上的宏伟宫殿群，非有大...
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_PALACE_DESC"
+msgstr ""
+"Dokuz göğün sert rüzgâr katmanının üstünde yüzen görkemli saraylar. "
+"Çevresindeki, bedeni parçalayan mekân yarıklarını ancak iradesi çok güçlü "
+"olan aşabilir. İçerisi eski çağ yasakları ve üst üste binen yanıltma "
+"düzenleriyle doludur. Tek bir yanlış adım bedenle ruhun birlikte yok olması,"
+" sonsuza dek boşluğa düşmek demektir. Kitaplık yıllar içinde çökmüştür ama "
+"boşluğun azgın akıntılarında savrulan altın kitapların ve yeşim ciltlerin "
+"her sayfasında, yetişim dünyasını kana bulayacak eşsiz sanatlar yazılıdır. O"
+" çok eski baskıya ancak Altın Çekirdek'in doruğundaki yetişimciler güç bela "
+"dayanıp ölümsüzlük sırrından bir iz görebilir."
+
+#. hidden_domain.csv: 九天虚空殿
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_PALACE_NAME"
+msgstr "Dokuz Göğün Boşluk Sarayı"
+
+#. hidden_domain.csv: 此乃上古丹宗“青帝苑”崩碎后遗落的一角碎...
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_WOOD_DESC"
+msgstr ""
+"Eski çağın iksir tarikatı \"Yeşil İmparator Bahçesi\" parçalanınca geriye "
+"kalan bir köşe. Yıl boyu yedi renkli, çok zehirli bir buğuyla kaplıdır. "
+"İçerideki yasalar kırık olduğu için ruh bitkileri çılgınca büyür, biçim "
+"değiştirmiş yao sarmaşıkları ve insan yiyen çiçekler gölgelerde fırsat "
+"kollar. Söylentiye göre dıştaki \"Ölü Sessizlik Ormanı\"nı aşıp merkezde "
+"hâlâ kurumamış \"Yi Ağacı Ruh Pınarı\"nı bulan için sıradan ot bile "
+"ölümsüzlük ilacına döner, iliğini yıkayıp kemiğini yenilemek işten değildir."
+" Ama on bin yıl ilaç posasıyla beslenip çoktan çarpılmış bekçi yao "
+"canavarlarına karşı da her an tetikte olmak gerekir. Taze kana hastalıklı "
+"bir açlıkları vardır."
+
+#. hidden_domain.csv: 万木残界
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_WOOD_NAME"
+msgstr "On Bin Ağacın Kırık Diyarı"
+
+#. lode.csv: 蕴含玄铁的普通矿脉，常见于浅层地表...
+msgid "LODE_1_DESC"
+msgstr "Kara demir taşıyan sıradan damar, çoğu zaman yüzeye yakın bulunur"
+
+#. lode.csv: 玄铁矿脉
+msgid "LODE_1_NAME"
+msgstr "Kara Demir Damarı"
+
+#. lode.csv: 深埋地下的赤铜矿脉，周围往往伴生火热之气...
+msgid "LODE_2_DESC"
+msgstr ""
+"Yerin derinine gömülü kızıl bakır damarı, çevresinde çoğu zaman sıcak bir Qi"
+" olur"
+
+#. lode.csv: 赤铜矿脉
+msgid "LODE_2_NAME"
+msgstr "Kızıl Bakır Damarı"
+
+#. lode.csv: 极其罕见的秘银富集地，银光闪烁，灵气逼人...
+msgid "LODE_3_DESC"
+msgstr "Çok ender rastlanan mithril yatağı. Gümüş gibi parlar, Qi'si göz alır"
+
+#. lode.csv: 秘银矿床
+msgid "LODE_3_NAME"
+msgstr "Mithril Yatağı"
+
+#. lode.csv: 位于绝壁深处的庚金矿脉，开采极为困难，但...
+msgid "LODE_4_DESC"
+msgstr ""
+"Sarp uçurumun derinindeki Geng metali damarı. Çıkarması çok zordur ama "
+"değeri şehirlere bedeldir"
+
+#. lode.csv: 庚金矿洞
+msgid "LODE_4_NAME"
+msgstr "Geng Metali Ocağı"
+
+msgid "condition_has_spirit_animal"
+msgstr "Ruh canavarı varken"
+
+msgid "condition_level_ge_30"
+msgstr "Seviye 30'a ulaşınca"
+
+msgid "condition_realm_early"
+msgstr "Qi Arıtma ya da Temel Kurma'dayken"
+
+# Celestial Phenomenon
+msgid "condition_realm_high"
+msgstr "Ruh Dönüşümü'nde ve üstündeyken"
+
+msgid "condition_realm_late"
+msgstr "Altın Çekirdek ya da Yeni Doğan Ruh'tayken"
+
+msgid "condition_realm_low"
+msgstr "Ruh Dönüşümü'nün altındayken"
+
+# Personas
+msgid "condition_unarmed"
+msgstr "Silahsızken"
+
+# Weapons
+msgid "effect_god_slaying_spear_desc"
+msgstr "Mızrak yatkınlığına göre dövüş gücünü artırır"
+
+# Auxiliary
+msgid "effect_ten_thousand_souls_banner_desc"
+msgstr ""
+"Şehirdeki ölümlüleri yutarak ruh biriktirir. Ruh sayısına göre dövüş gücünü "
+"kademe kademe artırır, en fazla +8"
+
+#. material.csv: 普通的黑色铁矿，质地坚硬，适合打造练气期...
+msgid "MATERIAL_101_DESC"
+msgstr ""
+"Sıradan kara demir cevheri. Serttir, Qi Arıtma kademesinde hazine dövmeye "
+"uygundur"
+
+#. material.csv: 玄铁
+msgid "MATERIAL_101_NAME"
+msgstr "Kara Demir"
+
+#. material.csv: 通体赤红的铜矿，蕴含火灵之力，是筑基期炼...
+msgid "MATERIAL_102_DESC"
+msgstr ""
+"Baştan aşağı kızıl bakır cevheri. Ateş gücü taşır, Temel Kurma kademesinde "
+"hazine dövmenin alışılmış malzemesidir"
+
+#. material.csv: 赤精铜
+msgid "MATERIAL_102_NAME"
+msgstr "Kızıl Öz Bakır"
+
+#. material.csv: 银白色的稀有金属，延展性极佳且能传导灵力...
+msgid "MATERIAL_103_DESC"
+msgstr ""
+"Gümüş renkli ender metal. Çok iyi işlenir, ruh gücünü iletir, Altın Çekirdek"
+" kademesindeki hazinelere uygundur"
+
+#. material.csv: 秘银
+msgid "MATERIAL_103_NAME"
+msgstr "Mithril"
+
+#. material.csv: 锐气逼人的金色矿石，坚不可摧，乃是元婴期...
+msgid "MATERIAL_104_DESC"
+msgstr ""
+"Keskinliği yüze vuran altın renkli cevher. Kırılmaz, Yeni Doğan Ruh "
+"kademesinde kişinin can hazinesini dövmek için en üstün malzemedir"
+
+#. material.csv: 庚金
+msgid "MATERIAL_104_NAME"
+msgstr "Geng Metali"
+
+#. material.csv: 奇草提炼的精华，具有神奇的治愈效果...
+msgid "MATERIAL_10_DESC"
+msgstr "Tuhaf ottan süzülen öz, şaşırtıcı bir şifa gücü vardır"
+
+#. material.csv: 奇草精华
+msgid "MATERIAL_10_NAME"
+msgstr "Tuhaf Ot Özü"
+
+#. material.csv: 灵木的珍贵木心，蕴含浓郁灵力，是制作法器...
+msgid "MATERIAL_11_DESC"
+msgstr ""
+"Ruh ağacının değerli yüreği. Yoğun ruh gücü taşır, hazine yapımının ana "
+"malzemesidir"
+
+#. material.csv: 灵木心
+msgid "MATERIAL_11_NAME"
+msgstr "Ruh Ağacı Yüreği"
+
+#. material.csv: 沙漠仙人掌的灵药刻刺，能解百毒，制成针剂...
+msgid "MATERIAL_12_DESC"
+msgstr ""
+"Çöl kaktüsünün ruh ilacı taşıyan dikeni. Yüz çeşit zehri söker, iğne "
+"yapılınca etkisi belirgindir"
+
+#. material.csv: 仙人掌刺
+msgid "MATERIAL_12_NAME"
+msgstr "Kaktüs Dikeni"
+
+#. material.csv: 寒霜雪莲的洁白花瓣，蕴含极寒之气，是寒性...
+msgid "MATERIAL_13_DESC"
+msgstr ""
+"Kırağı Kar Nilüferi'nin ak yaprağı. Dondurucu bir Qi taşır, soğuk nitelikli "
+"ilaçlar için en iyi seçimdir"
+
+#. material.csv: 雪莲花瓣
+msgid "MATERIAL_13_NAME"
+msgstr "Kar Nilüferi Yaprağı"
+
+#. material.csv: 水灵芝的蓝色孢子，能增强水行修炼者的灵力...
+msgid "MATERIAL_14_DESC"
+msgstr ""
+"Su Lingzhisi'nin mavi sporu, Su yetişimcisinin ruh gücü akışını artırır"
+
+#. material.csv: 灵芝孢子
+msgid "MATERIAL_14_NAME"
+msgstr "Lingzhi Sporu"
+
+#. material.csv: 雪绒花的纯白花蕊，具有安神镇静功效，是冥...
+msgid "MATERIAL_15_DESC"
+msgstr ""
+"Edelvaysın bembeyaz çiçek özü. Sinirleri yatıştırır, meditasyona yardımcı "
+"olması için biçilmiş kaftandır"
+
+#. material.csv: 雪绒花蕊
+msgid "MATERIAL_15_NAME"
+msgstr "Edelvays Çiçek Özü"
+
+#. material.csv: 千年古松的珍贵松脂，晶莹如琥珀，蕴含浓郁...
+msgid "MATERIAL_16_DESC"
+msgstr ""
+"Bin Yıllık Çam'ın değerli reçinesi. Kehribar gibi parlar, yoğun ruh gücü "
+"taşır, üst düzey hazine dövmenin ender malzemesidir"
+
+#. material.csv: 古松松脂
+msgid "MATERIAL_16_NAME"
+msgstr "Kadim Çam Reçinesi"
+
+#. material.csv: 五谷灵稻提炼的精华，能快速强化体质，是体...
+msgid "MATERIAL_17_DESC"
+msgstr ""
+"Beş Tahıl Ruh Pirinci'nden süzülen öz. Bedeni hızla güçlendirir, beden "
+"yetişimi iksirlerinin ana maddesidir"
+
+#. material.csv: 灵稻精华
+msgid "MATERIAL_17_NAME"
+msgstr "Ruh Pirinci Özü"
+
+#. material.csv: 撼地神牛的独角，蕴含厚重的大地之力，是炼...
+msgid "MATERIAL_18_DESC"
+msgstr ""
+"Yer Sarsan Tanrısal Boğa'nın tek boynuzu. Toprağın ağır gücünü taşır, ağır "
+"hazine ve savunma dizilim diski yapımında en üstün malzemedir"
+
+#. material.csv: 神牛角
+msgid "MATERIAL_18_NAME"
+msgstr "Tanrısal Boğa Boynuzu"
+
+#. material.csv: 九曲清音竹中最精华的一节，敲击时能发出安...
+msgid "MATERIAL_19_DESC"
+msgstr ""
+"Dokuz Kıvrımlı Berrak Sesli Bambu'nun en özlü boğumu. Vurulunca gönlü "
+"dinginleştiren berrak bir ses verir, sesle vuran hazineler için eşsiz "
+"malzemedir"
+
+#. material.csv: 清音竹节
+msgid "MATERIAL_19_NAME"
+msgstr "Berrak Sesli Bambu Boğumu"
+
+#. material.csv: 灵性充沛的兔子细毛，质地柔软温暖，适合编...
+msgid "MATERIAL_1_DESC"
+msgstr ""
+"Ruh gücü dolu tavşanın ince tüyü. Yumuşak ve sıcaktır, soğuktan koruyan "
+"giysi dokumaya uygundur"
+
+#. material.csv: 灵兔毛
+msgid "MATERIAL_1_NAME"
+msgstr "Ruh Tavşanı Tüyü"
+
+#. material.csv: 冰魄骨蛇的内丹所在，虽为极寒之物，但吞服...
+msgid "MATERIAL_20_DESC"
+msgstr ""
+"Buz Ruhlu Kemik Yılan'ın iç çekirdeğinin durduğu yer. Buz gibidir ama yutan "
+"yetişimcinin soğuk Qi'ye yatkınlığını çok artırır, soğuk tekniklere çalışan "
+"için paha biçilmezdir"
+
+#. material.csv: 冰魄蛇胆
+msgid "MATERIAL_20_NAME"
+msgstr "Buz Ruhlu Yılan Ödü"
+
+#. material.csv: 叶面上天生带有星辰纹路的草叶，蕴含纯净的...
+msgid "MATERIAL_21_DESC"
+msgstr ""
+"Üstünde doğuştan yıldız çizgileri olan yaprak. Arı yıldız gücü taşır, yıldız"
+" nitelikli iksirlerin ana malzemesidir"
+
+#. material.csv: 星纹叶
+msgid "MATERIAL_21_NAME"
+msgstr "Yıldız Çizgili Yaprak"
+
+#. material.csv: 涅盘赤果的果核，即便果肉枯萎，核心仍锁有...
+msgid "MATERIAL_22_DESC"
+msgstr ""
+"Nirvana Kızıl Meyvesi'nin çekirdeği. Meyvenin eti kurusa da özünde sönmeyen "
+"bir tutam yaşam saklıdır, uzun ömür iksirinin ve en üstün yara ilacının "
+"anahtarıdır"
+
+#. material.csv: 赤果核
+msgid "MATERIAL_22_NAME"
+msgstr "Kızıl Meyve Çekirdeği"
+
+#. material.csv: 凶猛魔狼的锋利狼牙，蕴含魔力，是锻造利器...
+msgid "MATERIAL_2_DESC"
+msgstr ""
+"Azgın iblis kurdunun keskin dişi. İblis kudreti taşır, keskin silah dövmek "
+"için değerli malzemedir"
+
+#. material.csv: 魔狼牙
+msgid "MATERIAL_2_NAME"
+msgstr "İblis Kurdu Dişi"
+
+#. material.csv: 青云鹿的羼玉之角，蕴含清灵之气，是炼丹的...
+msgid "MATERIAL_3_DESC"
+msgstr ""
+"Mavi Bulut Geyiği'nin yeşimi andıran boynuzu. Berrak bir ruh Qi'si taşır, "
+"simyada üstün nitelikli ilaç malzemesidir"
+
+#. material.csv: 青云鹿角
+msgid "MATERIAL_3_NAME"
+msgstr "Mavi Bulut Geyiği Boynuzu"
+
+#. material.csv: 暗影豹的锋利爪子，轻盈而德，能增强武器的...
+msgid "MATERIAL_4_DESC"
+msgstr ""
+"Gölge Parsı'nın keskin pençesi. Hafif ve çeviktir, silahı daha atik kılar"
+
+#. material.csv: 暗影豹爪
+msgid "MATERIAL_4_NAME"
+msgstr "Gölge Parsı Pençesi"
+
+#. material.csv: 碧海龙龟的古老甲片，坚不可摧，蕴含海洋灵...
+msgid "MATERIAL_5_DESC"
+msgstr ""
+"Mavi Deniz Ejderha Kaplumbağası'nın kadim kabuk parçası. Kırılmaz, denizin "
+"ruh gücünü taşır, en üstün zırh malzemesidir"
+
+#. material.csv: 龙龟甲片
+msgid "MATERIAL_5_NAME"
+msgstr "Ejderha Kaplumbağası Kabuğu"
+
+#. material.csv: 石甲山熊的珍贵熊胆，能增强体质和力量，是...
+msgid "MATERIAL_6_DESC"
+msgstr ""
+"Taş Zırhlı Dağ Ayısı'nın değerli ödü. Bedeni ve gücü artırır, beden "
+"yetişimcisi için değerli bir ilaçtır"
+
+#. material.csv: 山熊胆
+msgid "MATERIAL_6_NAME"
+msgstr "Dağ Ayısı Ödü"
+
+#. material.csv: 风速马的飘逸鬃毛，轻如风羽，能用于炼制速...
+msgid "MATERIAL_7_DESC"
+msgstr ""
+"Yel Atı'nın savrulan yelesi. Rüzgârdaki tüy kadar hafiftir, hız "
+"hazinelerinin yapımında kullanılır"
+
+#. material.csv: 风速马鬃
+msgid "MATERIAL_7_NAME"
+msgstr "Yel Atı Yelesi"
+
+#. material.csv: 熔岩蜥蜴的赤红鳞片，耐高温且蕴含火系灵力...
+msgid "MATERIAL_8_DESC"
+msgstr ""
+"Lav Kertenkelesi'nin kızıl pulu. Yüksek ısıya dayanır, Ateş ruh gücü taşır, "
+"Ateş hazinelerinin ana malzemesidir"
+
+#. material.csv: 熔岩鳞片
+msgid "MATERIAL_8_NAME"
+msgstr "Lav Pulu"
+
+#. material.csv: 毒瘴蛙的毒素囊袋，内含剧毒，是炼制毒类丹...
+msgid "MATERIAL_9_DESC"
+msgstr ""
+"Zehirli Sis Kurbağası'nın zehir kesesi. Öldürücü zehir taşır, zehirli "
+"iksirlerin ender malzemesidir"
+
+#. material.csv: 毒瘴囊
+msgid "MATERIAL_9_NAME"
+msgstr "Zehirli Sis Kesesi"
+
+#. normal_region.csv: 位于大陆中部，地势平坦，灵气平和。是初学...
+msgid "NORMAL_REGION_101_DESC"
+msgstr ""
+"Kıtanın ortasındadır, yer düz, Qi dingindir. Yetişime yeni başlayanların "
+"temel atması ve tarikat kurmak için birebirdir."
+
+#. normal_region.csv: 平原地带
+msgid "NORMAL_REGION_101_NAME"
+msgstr "Ova Bölgesi"
+
+#. normal_region.csv: 位于大陆极西，茫茫大漠，黄沙漫天。此地气...
+msgid "NORMAL_REGION_102_DESC"
+msgstr ""
+"Kıtanın en batısındadır, uçsuz bucaksız çölde sarı kum göğü kaplar. Hava "
+"kurudur, geceyle gündüz arasında büyük ısı farkı vardır. Çöl kervanlarının "
+"mutlaka geçtiği yoldur."
+
+#. normal_region.csv: 西域流沙
+msgid "NORMAL_REGION_102_NAME"
+msgstr "Batı Kumları"
+
+#. normal_region.csv: 位于大陆西南，古木参天，藤蔓缠绕。此地森...
+msgid "NORMAL_REGION_103_DESC"
+msgstr ""
+"Kıtanın güneybatısındadır, yaşlı ağaçlar göğe uzanır, sarmaşıklar birbirine "
+"dolanır. Orman sık, yabani hayvan boldur. Şifalı ot toplamak ve avlanmak "
+"için tehlikeli bir yerdir."
+
+#. normal_region.csv: 南疆蛮荒
+msgid "NORMAL_REGION_103_NAME"
+msgstr "Güney Yabanı"
+
+#. normal_region.csv: 位于大陆极北，千里冰封，万年不化。此地严...
+msgid "NORMAL_REGION_104_DESC"
+msgstr ""
+"Kıtanın en kuzeyindedir, bin li boyunca buz tutmuş, on bin yıldır "
+"erimemiştir. Soğuk kemiğe işler, kar ve fırtına birbirine karışır. Burada "
+"ancak en dayanıklı maceracılar sağ kalır."
+
+#. normal_region.csv: 极北冰原
+msgid "NORMAL_REGION_104_NAME"
+msgstr "En Kuzey Buz Ovası"
+
+#. normal_region.csv: 位于大陆极东，浩瀚无垠，波涛汹涌。此地风...
+msgid "NORMAL_REGION_105_DESC"
+msgstr ""
+"Kıtanın en doğusundadır, ucu bucağı görünmez, dalgaları azgındır. Rüzgârı ve"
+" dalgası tehlikeli, gizli kayalıkları çoktur. Deniz tüccarlarıyla "
+"balıkçıların kendini sınadığı denizdir."
+
+#. normal_region.csv: 无边碧海
+msgid "NORMAL_REGION_105_NAME"
+msgstr "Uçsuz Mavi Deniz"
+
+#. normal_region.csv: 横贯大陆东西，一江春水向东流，奔腾不息入...
+msgid "NORMAL_REGION_106_DESC"
+msgstr ""
+"Kıtayı doğudan batıya boydan boya geçer. Bahar suyu doğuya akar, hiç "
+"durmadan Doğu Denizi'ne dökülür. Akıntısı hızlıdır, önemli bir ulaşım "
+"yoludur."
+
+#. normal_region.csv: 天河奔流
+msgid "NORMAL_REGION_106_NAME"
+msgstr "Gök Nehri Akıntısı"
+
+#. normal_region.csv: 位于大陆东部，连绵起伏，直插云霄。此地山...
+msgid "NORMAL_REGION_107_DESC"
+msgstr ""
+"Kıtanın doğusundadır, inişli çıkışlı uzayıp bulutlara saplanır. Dağlar "
+"sarptır, tuhaf kayalar ve garip mağaralarla doludur. Hazine arayan "
+"kâşiflerin en çok uğradığı yerdir."
+
+#. normal_region.csv: 青峰山脉
+msgid "NORMAL_REGION_107_NAME"
+msgstr "Yeşil Doruk Sıradağları"
+
+#. normal_region.csv: 位于大陆西北，雪峰皑皑，寒风刺骨。此地终...
+msgid "NORMAL_REGION_108_DESC"
+msgstr ""
+"Kıtanın kuzeybatısındadır, zirveleri bembeyaz, rüzgârı kemiğe işler. Yıl "
+"boyu karla kaplıdır, dağ yolları engebelidir. Tırmanıcılar için en büyük "
+"sınavdır."
+
+#. normal_region.csv: 万丈雪峰
+msgid "NORMAL_REGION_108_NAME"
+msgstr "On Bin Zhang Kar Zirvesi"
+
+#. normal_region.csv: 位于大陆西部，芳草萋萋，一望无际。此地水...
+msgid "NORMAL_REGION_109_DESC"
+msgstr ""
+"Kıtanın batısındadır, gür otlar göz alabildiğine uzanır. Suyu ve otu boldur,"
+" sığır ve koyun sürüleri dolaşır. Göçebelerin doğal otlağıdır."
+
+#. normal_region.csv: 碧野千里
+msgid "NORMAL_REGION_109_NAME"
+msgstr "Bin Li Yeşil Kır"
+
+#. normal_region.csv: 位于大陆中部，古树参天，绿意盎然。此地森...
+msgid "NORMAL_REGION_110_DESC"
+msgstr ""
+"Kıtanın ortasındadır, yaşlı ağaçlar göğe uzanır, her yer yemyeşildir. Orman "
+"geniş, ürünü boldur. Oduncularla avcıların başlıca çalışma yeridir."
+
+#. normal_region.csv: 青云林海
+msgid "NORMAL_REGION_110_NAME"
+msgstr "Mavi Bulut Ormanı"
+
+#. normal_region.csv: 位于大陆东北，烈焰冲天，岩浆奔流。此地火...
+msgid "NORMAL_REGION_111_DESC"
+msgstr ""
+"Kıtanın kuzeydoğusundadır, alevler göğe yükselir, lavlar akar. Yanardağ "
+"etkindir, yer ısısı boldur. Demircilerin dövme işi için biçilmiş kaftandır "
+"ama son derece tehlikelidir."
+
+#. normal_region.csv: 炎狱火山
+msgid "NORMAL_REGION_111_NAME"
+msgstr "Alev Zindanı Yanardağı"
+
+#. normal_region.csv: 位于大陆东部，土地肥沃，五谷丰登。此地土...
+msgid "NORMAL_REGION_112_DESC"
+msgstr ""
+"Kıtanın doğusundadır, toprağı verimli, hasadı boldur. Toprak derin, yağmur "
+"yeterlidir. Çiftçiler için altın değerinde bir yerdir."
+
+#. normal_region.csv: 沃土良田
+msgid "NORMAL_REGION_112_NAME"
+msgstr "Bereketli Tarlalar"
+
+#. normal_region.csv: 位于大陆正南，终年被五色瘴气笼罩，毒虫遍...
+msgid "NORMAL_REGION_113_DESC"
+msgstr ""
+"Kıtanın tam güneyindedir, yıl boyu beş renkli zehirli buğuyla kaplıdır, "
+"zehirli böcekler her yerdedir. Ölümlü biri girdi mi kemiğe döner. Yalnızca "
+"zehir sanatı çalışanlar burayı eşsiz bir cennet sayar."
+
+#. normal_region.csv: 幽冥毒泽
+msgid "NORMAL_REGION_113_NAME"
+msgstr "Yeraltı Zehir Bataklığı"
+
+#. normal_region.csv: 位于大陆南部，苍茫群山连绵不绝，乃是妖族...
+msgid "NORMAL_REGION_114_DESC"
+msgstr ""
+"Kıtanın güneyindedir, uçsuz bucaksız dağlar bitmeden uzanır. Yaoların ata "
+"toprağıdır. Dağlar sarp, yollar zorludur."
+
+#. normal_region.csv: 十万大山
+msgid "NORMAL_REGION_114_NAME"
+msgstr "Yüz Bin Dağ"
+
+#. normal_region.csv: 位于大陆中北，紫竹成林，灵气清冽。风过林...
+msgid "NORMAL_REGION_115_DESC"
+msgstr ""
+"Kıtanın orta kuzeyindedir, mor bambular orman olmuştur, Qi serin ve durudur."
+" Ağaçların arasından geçen rüzgâr ölümsüzlerin musikisi gibidir. Burada "
+"sessizce yetişen, kalp iblislerini yıkayıp göğün ve yerin doğal Dao'sunu "
+"kavrayabilir."
+
+#. normal_region.csv: 紫竹幽境
+msgid "NORMAL_REGION_115_NAME"
+msgstr "Mor Bambu Koruluğu"
+
+#. normal_region.csv: 位于大陆东北，寸草不生，冻土千尺。此地生...
+msgid "NORMAL_REGION_116_DESC"
+msgstr ""
+"Kıtanın kuzeydoğusundadır, tek bir ot bitmez, toprak bin chi derine kadar "
+"donmuştur. Burada yaşam tükenmiştir ama en saf yin soğuğunun Qi'si vardır, "
+"arada bir on bin yıllık kara buz ortaya çıkar."
+
+#. normal_region.csv: 凛霜荒原
+msgid "NORMAL_REGION_116_NAME"
+msgstr "Keskin Kırağı Bozkırı"
+
+#. normal_region.csv: 位于大陆西南，飞沙走石，狂风如刀。传说曾...
+msgid "NORMAL_REGION_117_DESC"
+msgstr ""
+"Kıtanın güneybatısındadır, kum ve taş savrulur, rüzgâr bıçak gibidir. Bir "
+"zamanlar buraya yıldızların düştüğü anlatılır. Azgın yıldız gücü ve gökten "
+"gelen demir bugün hâlâ durur."
+
+#. normal_region.csv: 碎星戈壁
+msgid "NORMAL_REGION_117_NAME"
+msgstr "Kırık Yıldız Çölü"
+
+#. normal_region.csv: 位于极东海外，孤悬海外，云雾缭绕。岛上灵...
+msgid "NORMAL_REGION_118_DESC"
+msgstr ""
+"En doğudaki denizin ötesinde tek başına durur, bulut ve sisle çevrilidir. "
+"Adada ruh pınarları fışkırır, tuhaf çiçekler ve otlar her yanı kaplar, Qi "
+"yoğunluğu anakaradan kat kat fazladır. Deniz aşırı başıboş yetişimcilerin "
+"özlediği yerdir."
+
+#. normal_region.csv: 蓬莱遗岛
+msgid "NORMAL_REGION_118_NAME"
+msgstr "Penglai Unutulmuş Adası"
+
+msgid "OPPORTUNITY_BOON_LUCK_TITLE"
+msgstr "Göğün Lütfu"
+
+msgid "OPPORTUNITY_BOON_LUCK_DESC"
+msgstr "Göğün sırrından bir iplik kaderini yıkadı, şansı biraz arttı."
+
+msgid "OPPORTUNITY_BOON_LIFESPAN_TITLE"
+msgstr "Ömür Uzatan Esin"
+
+msgid "OPPORTUNITY_BOON_LIFESPAN_DESC"
+msgstr "Ruhsal esin bedenine girdi, ömrü biraz uzadı."
+
+msgid "OPPORTUNITY_BOON_CULTIVATION_TITLE"
+msgstr "Dao'nun Yankısı"
+
+msgid "OPPORTUNITY_BOON_CULTIVATION_DESC"
+msgstr "Zihni duruldu, birkaç yıl boyunca yetişime daha kolay dalacak."
+
+msgid "OPPORTUNITY_BOON_BODY_TITLE"
+msgstr "Ruhsal Tavlama"
+
+msgid "OPPORTUNITY_BOON_BODY_DESC"
+msgstr ""
+"Ruhsal güç bedenini tavladı, birkaç yıl boyunca dövüş gücü biraz arttı."
+
+msgid "ORTHODOXY_BUDDHISM_DESC"
+msgstr ""
+"Bütün canlıları kurtarmak ister, meditasyonla gelen ani aydınlanmayla âlem "
+"atlar"
+
+# Buddhism
+msgid "ORTHODOXY_BUDDHISM_NAME"
+msgstr "Budizm"
+
+msgid "ORTHODOXY_CONFUCIANISM_DESC"
+msgstr "Dünyaya yol gösterir, yüce Qi'yi besler, âlemi böyle yükselir"
+
+# Confucianism
+msgid "ORTHODOXY_CONFUCIANISM_NAME"
+msgstr "Konfüçyüsçülük"
+
+msgid "ORTHODOXY_DAO_DESC"
+msgstr "Göksel Dao'ya uyar, Qi solur, yetişimle âlemini yükseltir"
+
+# Dao (Daoism)
+msgid "ORTHODOXY_DAO_NAME"
+msgstr "Daoculuk"
+
+msgid "ORTHODOXY_SANXIU_DESC"
+msgstr "Göğü ve yeri usta bilir, Dao'yu doğanın akışında bulur"
+
+# Nature (Sanxiu)
+msgid "ORTHODOXY_SANXIU_NAME"
+msgstr "Doğa Yolu"
+
+msgid "ORTHODOXY_WU_DESC"
+msgstr ""
+"Dao'ya dövüşle varır, bedenini ve kemiğini döver. Yavaş ilerler ama temeli "
+"sağlamdır, darboğazı su içer gibi aşar."
+
+# Martial (Wu)
+msgid "ORTHODOXY_WU_NAME"
+msgstr "Dövüş Yolu"
+
+msgid "Orthodoxy [{name}]"
+msgstr "Öğreti [{name}]"
+
+#. persona.csv: 沉迷玩乐，不思进取。...
+msgid "PERSONA_1001_DESC"
+msgstr "Oyuna eğlenceye dalmıştır, ilerlemeyi dert etmez."
+
+#. persona.csv: 贪玩
+msgid "PERSONA_1001_NAME"
+msgstr "Oyunbaz"
+
+#. persona.csv: 嗜书如命。...
+msgid "PERSONA_1002_DESC"
+msgstr "Kitapları canı gibi sever."
+
+#. persona.csv: 书痴
+msgid "PERSONA_1002_NAME"
+msgstr "Kitap Kurdu"
+
+#. persona.csv: 宁可三日无食，不可一日无茶。...
+msgid "PERSONA_1003_DESC"
+msgstr "Üç gün aç kalır da bir gün çaysız kalamaz."
+
+#. persona.csv: 茶痴
+msgid "PERSONA_1003_NAME"
+msgstr "Çay Tutkunu"
+
+#. persona.csv: 善抚琴。...
+msgid "PERSONA_1004_DESC"
+msgstr "Guqin çalmakta ustadır."
+
+#. persona.csv: 琴师
+msgid "PERSONA_1004_NAME"
+msgstr "Guqin Ustası"
+
+#. persona.csv: 读万卷书不如行万里路。...
+msgid "PERSONA_1005_DESC"
+msgstr "On bin kitap okumak, on bin li yol gitmenin yerini tutmaz."
+
+#. persona.csv: 游历者
+msgid "PERSONA_1005_NAME"
+msgstr "Gezgin"
+
+#. persona.csv: 善弈者长生。...
+msgid "PERSONA_1006_DESC"
+msgstr "İyi go oynayan uzun yaşar."
+
+#. persona.csv: 棋痴
+msgid "PERSONA_1006_NAME"
+msgstr "Go Tutkunu"
+
+#. persona.csv: 你总是会珍惜自己的生命，不会轻易冒险。...
+msgid "PERSONA_10_DESC"
+msgstr ""
+"Canının kıymetini her zaman bilirsin, kolay kolay tehlikeye atılmazsın."
+
+#. persona.csv: 惜命
+msgid "PERSONA_10_NAME"
+msgstr "Canına Düşkün"
+
+#. persona.csv: 你重视同伴与和谐，乐于助人。...
+msgid "PERSONA_11_DESC"
+msgstr "Yoldaşlarına ve uyuma değer verirsin, yardım etmeyi seversin."
+
+#. persona.csv: 友爱
+msgid "PERSONA_11_NAME"
+msgstr "Dost Canlısı"
+
+#. persona.csv: 你绝不轻易放下仇怨，为了复仇愿意付出代价...
+msgid "PERSONA_12_DESC"
+msgstr ""
+"Kinini kolay kolay bırakmazsın, öç almak için bedel ödemeye ve yıllarca "
+"beklemeye hazırsın."
+
+#. persona.csv: 复仇
+msgid "PERSONA_12_NAME"
+msgstr "Kindar"
+
+#. persona.csv: 你喜欢独处，避免与人深交。...
+msgid "PERSONA_13_DESC"
+msgstr "Yalnız kalmayı seversin, kimseyle fazla yakınlaşmazsın."
+
+#. persona.csv: 孤僻
+msgid "PERSONA_13_NAME"
+msgstr "Yabani"
+
+#. persona.csv: 你情感克制，对外界冷静疏离。...
+msgid "PERSONA_14_DESC"
+msgstr "Duygularını tutarsın, dünyaya soğukkanlı ve uzaksın."
+
+#. persona.csv: 淡漠
+msgid "PERSONA_14_NAME"
+msgstr "Kayıtsız"
+
+#. persona.csv: 你直面冲突，偏好以力量与对抗解决问题。...
+msgid "PERSONA_15_DESC"
+msgstr ""
+"Çatışmanın üstüne gidersin, sorunları güçle ve kavgayla çözmeyi yeğlersin."
+
+#. persona.csv: 好斗
+msgid "PERSONA_15_NAME"
+msgstr "Kavgacı"
+
+#. persona.csv: 你行事冲动、少考虑后果，常凭直觉立刻行动...
+msgid "PERSONA_16_DESC"
+msgstr ""
+"Düşünmeden atılırsın, sonucunu pek hesaplamazsın, çoğu zaman içgüdüyle hemen"
+" harekete geçersin."
+
+#. persona.csv: 鲁莽
+msgid "PERSONA_16_NAME"
+msgstr "Gözü Kara"
+
+#. persona.csv: 你谨小慎微，容易畏惧风险。...
+msgid "PERSONA_17_DESC"
+msgstr "Her adımda tedirginsin, tehlikeden kolayca ürkersin."
+
+#. persona.csv: 胆小
+msgid "PERSONA_17_NAME"
+msgstr "Korkak"
+
+#. persona.csv: 你行事强势，不讲道理，习惯以自己的利益为...
+msgid "PERSONA_18_DESC"
+msgstr ""
+"Baskın davranırsın, söz dinlemezsin, önce kendi çıkarını gözetmeye "
+"alışmışsın."
+
+#. persona.csv: 霸道
+msgid "PERSONA_18_NAME"
+msgstr "Zorba"
+
+#. persona.csv: 你将绝大多数时间用于修炼，厌恶享乐。...
+msgid "PERSONA_19_DESC"
+msgstr ""
+"Zamanının neredeyse tamamını yetişime harcarsın, keyif çatmaktan "
+"hoşlanmazsın."
+
+#. persona.csv: 修行痴迷
+msgid "PERSONA_19_NAME"
+msgstr "Yetişim Düşkünü"
+
+#. persona.csv: 你总是会用逻辑来思考问题，做事会谋定而后...
+msgid "PERSONA_1_DESC"
+msgstr "Her meseleyi mantıkla tartarsın, planını kurmadan harekete geçmezsin."
+
+#. persona.csv: 理性
+msgid "PERSONA_1_NAME"
+msgstr "Mantıklı"
+
+#. persona.csv: 你更享受独处与自我思考，倾向回避不必要的...
+msgid "PERSONA_20_DESC"
+msgstr ""
+"Yalnız kalıp kendi içine dönmekten daha çok hoşlanırsın, gereksiz "
+"görüşmelerden kaçınırsın."
+
+#. persona.csv: 内向
+msgid "PERSONA_20_NAME"
+msgstr "İçe Dönük"
+
+#. persona.csv: 你乐于与人交流，主动结识伙伴。...
+msgid "PERSONA_21_DESC"
+msgstr ""
+"İnsanlarla konuşmayı seversin, arkadaş edinmek için ilk adımı sen atarsın."
+
+#. persona.csv: 外向
+msgid "PERSONA_21_NAME"
+msgstr "Dışa Dönük"
+
+#. persona.csv: 你在对话中倾向以讽刺、嘲弄、挖苦的方式表...
+msgid "PERSONA_22_DESC"
+msgstr "Konuşurken iğnelemeye, alaya ve laf sokmaya yatkınsın."
+
+#. persona.csv: 刻薄
+msgid "PERSONA_22_NAME"
+msgstr "Sivri Dilli"
+
+#. persona.csv: 你待人友好、积极回应，倾向用鼓励与赞美拉...
+msgid "PERSONA_23_DESC"
+msgstr ""
+"İnsanlara sıcak davranır, can kulağıyla karşılık verirsin. Araya mesafe "
+"girmesin diye yüreklendirir, översin."
+
+#. persona.csv: 热情
+msgid "PERSONA_23_NAME"
+msgstr "Sıcakkanlı"
+
+#. persona.csv: 你对邪恶深恶痛绝，对正义的理想抱有近乎偏...
+msgid "PERSONA_24_DESC"
+msgstr ""
+"Kötülükten tiksinirsin, adalet ülküsünün peşinden neredeyse saplantıyla "
+"gidersin."
+
+#. persona.csv: 极端正义
+msgid "PERSONA_24_NAME"
+msgstr "Aşırı Adil"
+
+#. persona.csv: 你推崇权力与恐惧，为达目的不择手段。...
+msgid "PERSONA_25_DESC"
+msgstr ""
+"Güce ve korkuya inanırsın, amacına ulaşmak için her yolu mübah sayarsın."
+
+#. persona.csv: 极端邪恶
+msgid "PERSONA_25_NAME"
+msgstr "Aşırı Kötücül"
+
+#. persona.csv: 你对待和他人结为道侣或者双修比较随意...
+msgid "PERSONA_26_DESC"
+msgstr "Biriyle Dao eşi olmaya ya da çift yetişime rahat bakarsın."
+
+#. persona.csv: 开放
+msgid "PERSONA_26_NAME"
+msgstr "Serbest"
+
+#. persona.csv: 你对待和他人结为道侣或者双修比较谨慎...
+msgid "PERSONA_27_DESC"
+msgstr "Biriyle Dao eşi olmaya ya da çift yetişime çekinerek yaklaşırsın."
+
+#. persona.csv: 腼腆
+msgid "PERSONA_27_NAME"
+msgstr "Utangaç"
+
+#. persona.csv: 你对异性中外貌出众者格外友善。...
+msgid "PERSONA_28_DESC"
+msgstr ""
+"Karşı cinsten güzel ya da yakışıklı olanlara ayrı bir yakınlık gösterirsin."
+
+#. persona.csv: 舔狗
+msgid "PERSONA_28_NAME"
+msgstr "Yılışık"
+
+#. persona.csv: 你对远超于你的人容易产生敌意。...
+msgid "PERSONA_29_DESC"
+msgstr "Senden çok ileride olanlara kolayca düşmanlık beslersin."
+
+#. persona.csv: 嫉妒
+msgid "PERSONA_29_NAME"
+msgstr "Kıskanç"
+
+#. persona.csv: 目标飘忽不定，不会长期坚持一个目标。...
+msgid "PERSONA_2_DESC"
+msgstr "Hedeflerin sürekli değişir, hiçbirinin peşinden uzun süre gitmezsin."
+
+#. persona.csv: 无常
+msgid "PERSONA_2_NAME"
+msgstr "Kararsız"
+
+#. persona.csv: 你来自现代社会，怀念现代社会的一切。...
+msgid "PERSONA_30_DESC"
+msgstr "Modern dünyadan geldin, oradaki her şeyi özlüyorsun."
+
+#. persona.csv: 穿越者
+msgid "PERSONA_30_NAME"
+msgstr "Başka Dünyadan Gelen"
+
+#. persona.csv: 天生气运加身，更易遇到奇遇。...
+msgid "PERSONA_31_DESC"
+msgstr "Talih doğuştan yanındadır, beklenmedik fırsatlara daha kolay rastlar."
+
+#. persona.csv: 气运之子
+msgid "PERSONA_31_NAME"
+msgstr "Talihin Çocuğu"
+
+#. persona.csv: 以剑入道，剑即是命。你认为剑道至上。...
+msgid "PERSONA_32_DESC"
+msgstr ""
+"Dao'ya kılıçla girdin, kılıç senin canındır. Kılıç yolunu her şeyin üstünde "
+"tutarsın."
+
+#. persona.csv: 剑痴
+msgid "PERSONA_32_NAME"
+msgstr "Kılıç Tutkunu"
+
+#. persona.csv: 深藏不露，行事谨慎，善于算计。...
+msgid "PERSONA_33_DESC"
+msgstr "Kendini belli etmez, temkinli davranır, hesap kitap yapmakta ustadır."
+
+#. persona.csv: 心机深沉
+msgid "PERSONA_33_NAME"
+msgstr "İçten Pazarlıklı"
+
+#. persona.csv: 重承诺守信义，对认定的人绝不背叛。...
+msgid "PERSONA_34_DESC"
+msgstr "Verdiği sözü tutar, vefalıdır, bağlandığı kişiye asla ihanet etmez."
+
+#. persona.csv: 忠诚
+msgid "PERSONA_34_NAME"
+msgstr "Sadık"
+
+#. persona.csv: 行事果决狠辣，不留后患，斩草必除根。...
+msgid "PERSONA_35_DESC"
+msgstr ""
+"Kararlı ve acımasızdır, arkasında dert bırakmaz, otu kesti mi kökünü de "
+"söker."
+
+#. persona.csv: 狠辣
+msgid "PERSONA_35_NAME"
+msgstr "Acımasız"
+
+#. persona.csv: 经历过一世，对未来有模糊预知。...
+msgid "PERSONA_36_DESC"
+msgstr "Bir ömrü yaşayıp geri dönmüştür, geleceği bulanık da olsa sezer."
+
+#. persona.csv: 重生者
+msgid "PERSONA_36_NAME"
+msgstr "Yeniden Doğan"
+
+#. persona.csv: 对任何人都保持怀疑，不轻易信任。...
+msgid "PERSONA_37_DESC"
+msgstr "Herkesten kuşkulanır, kolay kolay güvenmez."
+
+#. persona.csv: 疑心重
+msgid "PERSONA_37_NAME"
+msgstr "Kuşkucu"
+
+#. persona.csv: 专注肉身淬炼，体魄强健，近战无敌。...
+msgid "PERSONA_38_DESC"
+msgstr ""
+"Kendini bedenini dövmeye vermiştir. Gövdesi güçlü ve diridir, yakın dövüşte "
+"eşi yoktur."
+
+#. persona.csv: 体修
+msgid "PERSONA_38_NAME"
+msgstr "Beden Yetişimcisi"
+
+#. persona.csv: 精通丹道，对灵药敏感。...
+msgid "PERSONA_39_DESC"
+msgstr "Simya yolunda ustadır, ruh otlarını hemen sezer."
+
+#. persona.csv: 炼丹师
+msgid "PERSONA_39_NAME"
+msgstr "Simyacı"
+
+#. persona.csv: 你总是会拖延，不想努力，更热衷于享受人生...
+msgid "PERSONA_3_DESC"
+msgstr ""
+"Her işi ertelersin, çabalamak istemezsin, hayatın tadını çıkarmaya daha "
+"meraklısın."
+
+#. persona.csv: 怠惰
+msgid "PERSONA_3_NAME"
+msgstr "Tembel"
+
+#. persona.csv: 天生福运，逢凶化吉。...
+msgid "PERSONA_40_DESC"
+msgstr "Doğuştan şanslıdır, belayı hayra çevirir."
+
+#. persona.csv: 福缘深厚
+msgid "PERSONA_40_NAME"
+msgstr "Kısmeti Bol"
+
+#. persona.csv: 对剑道有着深厚的兴趣和独特的天赋。...
+msgid "PERSONA_41_DESC"
+msgstr "Kılıç yoluna derin bir ilgisi ve kendine has bir yeteneği vardır."
+
+#. persona.csv: 剑修
+msgid "PERSONA_41_NAME"
+msgstr "Kılıç Yetişimcisi"
+
+#. persona.csv: 专精刀法，对刀道有着独特的理解。...
+msgid "PERSONA_42_DESC"
+msgstr "Pala tekniklerinde uzmanlaşmıştır, pala yolunu kendine göre kavrar."
+
+#. persona.csv: 刀修
+msgid "PERSONA_42_NAME"
+msgstr "Pala Yetişimcisi"
+
+#. persona.csv: 精通枪法，百兵之王在手。...
+msgid "PERSONA_43_DESC"
+msgstr "Mızrak tekniklerinde ustadır, silahların kralı onun elindedir."
+
+#. persona.csv: 枪修
+msgid "PERSONA_43_NAME"
+msgstr "Mızrak Yetişimcisi"
+
+#. persona.csv: 棍棒在手，天下我有。...
+msgid "PERSONA_44_DESC"
+msgstr "Sopa elindeyse dünya onundur."
+
+#. persona.csv: 棍修
+msgid "PERSONA_44_NAME"
+msgstr "Sopa Yetişimcisi"
+
+#. persona.csv: 精通音律之道，琴笛在手，可攻可守。...
+msgid "PERSONA_45_DESC"
+msgstr ""
+"Müzik yolunda ustadır. Guqin ya da flüt elindeyken hem saldırır hem savunur."
+
+#. persona.csv: 音律大师
+msgid "PERSONA_45_NAME"
+msgstr "Müzik Üstadı"
+
+#. persona.csv: 擅长使用暗器，出手诡秘莫测。...
+msgid "PERSONA_46_DESC"
+msgstr "Gizli silah kullanmakta ustadır, eli nereden çıkar belli olmaz."
+
+#. persona.csv: 暗器高手
+msgid "PERSONA_46_NAME"
+msgstr "Gizli Silah Uzmanı"
+
+#. persona.csv: 精通扇法，举手投足间尽显风流。...
+msgid "PERSONA_47_DESC"
+msgstr "Yelpaze tekniklerinde ustadır, her hareketinden zarafet akar."
+
+#. persona.csv: 扇修
+msgid "PERSONA_47_NAME"
+msgstr "Yelpaze Yetişimcisi"
+
+#. persona.csv: 精通鞭法，软兵器在手，刚柔并济。...
+msgid "PERSONA_48_DESC"
+msgstr ""
+"Kırbaç tekniklerinde ustadır. Elindeki yumuşak silahla sertliği ve esnekliği"
+" birleştirir."
+
+#. persona.csv: 鞭修
+msgid "PERSONA_48_NAME"
+msgstr "Kırbaç Yetişimcisi"
+
+#. persona.csv: 以刀入道，刀即是命。你认为刀法至上。...
+msgid "PERSONA_49_DESC"
+msgstr ""
+"Dao'ya palayla girdin, pala senin canındır. Palayı her silahın üstünde "
+"tutarsın."
+
+#. persona.csv: 刀痴
+msgid "PERSONA_49_NAME"
+msgstr "Pala Tutkunu"
+
+#. persona.csv: 你总是会冒险，喜欢刺激，总想放手一搏。...
+msgid "PERSONA_4_DESC"
+msgstr ""
+"Hep tehlikeye atılırsın, heyecanı seversin, varını yoğunu ortaya koymak "
+"istersin."
+
+#. persona.csv: 冒险
+msgid "PERSONA_4_NAME"
+msgstr "Maceracı"
+
+#. persona.csv: 以枪入道，枪即是命。你认为枪法至上。...
+msgid "PERSONA_50_DESC"
+msgstr ""
+"Dao'ya mızrakla girdin, mızrak senin canındır. Mızrağı her silahın üstünde "
+"tutarsın."
+
+#. persona.csv: 枪痴
+msgid "PERSONA_50_NAME"
+msgstr "Mızrak Tutkunu"
+
+#. persona.csv: 以棍入道，棍即是命。棍法通神。...
+msgid "PERSONA_51_DESC"
+msgstr ""
+"Dao'ya sopayla girdin, sopa senin canındır. Sopa kullanışın tanrıları bile "
+"şaşırtır."
+
+#. persona.csv: 棍圣
+msgid "PERSONA_51_NAME"
+msgstr "Sopa Ermişi"
+
+#. persona.csv: 以扇入道，扇即是命。你认为扇法至上。...
+msgid "PERSONA_52_DESC"
+msgstr ""
+"Dao'ya yelpazeyle girdin, yelpaze senin canındır. Yelpazeyi her silahın "
+"üstünde tutarsın."
+
+#. persona.csv: 扇痴
+msgid "PERSONA_52_NAME"
+msgstr "Yelpaze Tutkunu"
+
+#. persona.csv: 以鞭入道，鞭即是命。你认为鞭法至上。...
+msgid "PERSONA_53_DESC"
+msgstr ""
+"Dao'ya kırbaçla girdin, kırbaç senin canındır. Kırbacı her silahın üstünde "
+"tutarsın."
+
+#. persona.csv: 鞭痴
+msgid "PERSONA_53_NAME"
+msgstr "Kırbaç Tutkunu"
+
+#. persona.csv: 暗器之道登峰造极，杀人于无形。...
+msgid "PERSONA_54_DESC"
+msgstr "Gizli silah yolunun doruğuna varmıştır, kimse görmeden öldürür."
+
+#. persona.csv: 刺客宗师
+msgid "PERSONA_54_NAME"
+msgstr "Suikast Üstadı"
+
+#. persona.csv: 你对美色有着强烈的渴求。...
+msgid "PERSONA_55_DESC"
+msgstr "Güzelliğe karşı güçlü bir açlık duyarsın."
+
+#. persona.csv: 好色
+msgid "PERSONA_55_NAME"
+msgstr "Şehvet Düşkünü"
+
+#. persona.csv: 你清心寡欲，对男女之事毫无兴趣。...
+msgid "PERSONA_56_DESC"
+msgstr ""
+"Gönlün duru, isteklerin azdır. Kadın erkek işlerine hiç ilgi duymazsın."
+
+#. persona.csv: 无欲
+msgid "PERSONA_56_NAME"
+msgstr "Arzusuz"
+
+#. persona.csv: 你对未知的世界充满好奇。...
+msgid "PERSONA_57_DESC"
+msgstr "Bilinmeyen dünyaya büyük bir merak duyarsın."
+
+#. persona.csv: 探险家
+msgid "PERSONA_57_NAME"
+msgstr "Kâşif"
+
+#. persona.csv: 你极度排斥长途跋涉，更喜欢待在熟悉的区域...
+msgid "PERSONA_58_DESC"
+msgstr "Uzun yollardan nefret edersin, bildiğin yerde kalmayı yeğlersin."
+
+#. persona.csv: 死宅
+msgid "PERSONA_58_NAME"
+msgstr "Ev Kuşu"
+
+#. persona.csv: 天生霉运缠身。...
+msgid "PERSONA_59_DESC"
+msgstr "Doğuştan uğursuzdur, bela peşini bırakmaz."
+
+#. persona.csv: 扫把星
+msgid "PERSONA_59_NAME"
+msgstr "Uğursuz"
+
+#. persona.csv: 你总是会随机应变，性子到哪里了就是哪里，...
+msgid "PERSONA_5_DESC"
+msgstr ""
+"Duruma göre davranırsın, gönlün nereye eserse oraya gidersin, belli bir "
+"kuralın yoktur."
+
+#. persona.csv: 随性
+msgid "PERSONA_5_NAME"
+msgstr "Gönlünce"
+
+#. persona.csv: 早年修行多舛；但若能坚持至金丹元婴，便可...
+msgid "PERSONA_60_DESC"
+msgstr ""
+"Yetişiminin ilk yılları terslikle geçer, ama Altın Çekirdek ya da Yeni Doğan"
+" Ruh âlemine kadar dayanırsa talihi açılır."
+
+#. persona.csv: 大器晚成
+msgid "PERSONA_60_NAME"
+msgstr "Geç Açan"
+
+#. persona.csv: 精通炼器之道，对材料敏锐。...
+msgid "PERSONA_61_DESC"
+msgstr "Hazine dövme yolunda ustadır, malzemeden iyi anlar."
+
+#. persona.csv: 炼器师
+msgid "PERSONA_61_NAME"
+msgstr "Hazine Dövücü"
+
+#. persona.csv: 你的情绪波动很大。...
+msgid "PERSONA_62_DESC"
+msgstr "Duyguların çok inip çıkar."
+
+#. persona.csv: 情绪化
+msgid "PERSONA_62_NAME"
+msgstr "Duygusal"
+
+#. persona.csv: 擅长勘探挖掘，对矿脉有着独特的直觉。...
+msgid "PERSONA_63_DESC"
+msgstr ""
+"Aramakta ve kazmakta ustadır, maden damarlarını kendine has bir sezgiyle "
+"bulur."
+
+#. persona.csv: 矿工
+msgid "PERSONA_63_NAME"
+msgstr "Madenci"
+
+#. persona.csv: 你躲避风险和风头，尽力不担上任何风险。...
+msgid "PERSONA_64_DESC"
+msgstr ""
+"Tehlikeden de göze batmaktan da kaçarsın, hiçbir riski üstlenmemek için "
+"elinden geleni yaparsın."
+
+#. persona.csv: 苟
+msgid "PERSONA_64_NAME"
+msgstr "Göze Batmayan"
+
+#. persona.csv: 心胸狭窄，见不得别人比自己好。...
+msgid "PERSONA_65_DESC"
+msgstr "Yüreğin dardır, başkasının senden iyi olmasına katlanamazsın."
+
+#. persona.csv: 妒忌
+msgid "PERSONA_65_NAME"
+msgstr "Çekemeyen"
+
+#. persona.csv: 你重视家庭和血缘关系，以家族利益为重。...
+msgid "PERSONA_66_DESC"
+msgstr ""
+"Aileye ve kan bağına önem verirsin, ailenin çıkarını her şeyin önüne "
+"koyarsın."
+
+#. persona.csv: 重亲情
+msgid "PERSONA_66_NAME"
+msgstr "Ailesine Bağlı"
+
+#. persona.csv: 你重视朋友义气，为朋友可以两肋插刀。...
+msgid "PERSONA_67_DESC"
+msgstr "Dostluğun hakkını verirsin, dostun için kendini ateşe atarsın."
+
+#. persona.csv: 重义气
+msgid "PERSONA_67_NAME"
+msgstr "Dostuna Vefalı"
+
+#. persona.csv: 你习惯独来独往，不轻易与人深交。...
+msgid "PERSONA_68_DESC"
+msgstr "Tek başına gezmeye alışmışsın, kimseyle kolay kolay yakınlaşmazsın."
+
+#. persona.csv: 孤身一人
+msgid "PERSONA_68_NAME"
+msgstr "Yapayalnız"
+
+#. persona.csv: 你对爱情专一，一旦认定便不会改变。...
+msgid "PERSONA_69_DESC"
+msgstr "Aşkta tek kişiye bağlanırsın, bir kez gönül verdin mi değişmezsin."
+
+#. persona.csv: 专情
+msgid "PERSONA_69_NAME"
+msgstr "Aşkına Sadık"
+
+#. persona.csv: 你对灵石和财富有着强烈的渴望。...
+msgid "PERSONA_6_DESC"
+msgstr "Ruh taşına ve servete büyük bir açlık duyarsın."
+
+#. persona.csv: 贪财
+msgid "PERSONA_6_NAME"
+msgstr "Açgözlü"
+
+#. persona.csv: 你容易动情，对美好的感情充满向往。...
+msgid "PERSONA_70_DESC"
+msgstr "Kolay gönül verirsin, güzel duyguların özlemiyle dolusun."
+
+#. persona.csv: 多情
+msgid "PERSONA_70_NAME"
+msgstr "Sevdalı"
+
+#. persona.csv: 你对感情淡漠，不会轻易动心。...
+msgid "PERSONA_71_DESC"
+msgstr "Sevgiye karşı soğuksun, kolay kolay gönül vermezsin."
+
+#. persona.csv: 薄情
+msgid "PERSONA_71_NAME"
+msgstr "Soğuk Gönüllü"
+
+#. persona.csv: 喜欢在山林中寻找各种奇花异草和灵药，对植...
+msgid "PERSONA_7_DESC"
+msgstr ""
+"Dağda ormanda türlü türlü çiçek, ot ve ruh bitkisi aramayı sever. Bitkilere "
+"ilgisi derin, sezgisi keskindir."
+
+#. persona.csv: 采集者
+msgid "PERSONA_7_NAME"
+msgstr "Toplayıcı"
+
+#. persona.csv: 享受在野外追踪猎物的刺激感，对各种动物的...
+msgid "PERSONA_8_DESC"
+msgstr ""
+"Yabanda av izi sürmenin heyecanını sever, her hayvanın huyunu avucunun içi "
+"gibi bilir."
+
+#. persona.csv: 猎人
+msgid "PERSONA_8_NAME"
+msgstr "Avcı"
+
+#. persona.csv: 你总是会深思熟虑，思考问题比较有哲理。...
+msgid "PERSONA_9_DESC"
+msgstr ""
+"Her zaman derin derin düşünürsün, meselelere bir filozof gibi bakarsın."
+
+#. persona.csv: 沉思
+msgid "PERSONA_9_NAME"
+msgstr "Düşünceli"
+
+msgid "PERSONA_1007_DESC"
+msgstr ""
+"Aşağı tabakadan geliyorsun, ruh bitkisi yetiştirmekten iyi anlarsın. "
+"Tarladan daha çok ruh taşı kazanırsın."
+
+msgid "PERSONA_1007_NAME"
+msgstr "Ruh Çiftçisi"
+
+msgid "PERSONA_1008_DESC"
+msgstr ""
+"Fani dünyadan uzak durursun, iktidar kavgalarına ve saray işlerine karışmayı"
+" sevmezsin."
+
+msgid "PERSONA_1008_NAME"
+msgstr "El Etek Çekmiş"
+
+msgid "PERSONA_1009_DESC"
+msgstr ""
+"Dağda bayırda tek başına yetişmeye alışmışsın, en sevmediğin şey sarayla iş "
+"görmektir."
+
+msgid "PERSONA_1009_NAME"
+msgstr "Dağ Münzevisi"
+
+msgid "PERSONA_1010_DESC"
+msgstr ""
+"Fani dünyaya karışmaya razısın, kendini ve adını dünya işlerinde bilersin."
+
+msgid "PERSONA_1010_NAME"
+msgstr "Dünyaya Karışan"
+
+msgid "PERSONA_1011_DESC"
+msgstr ""
+"Töreye ve düzene saygı duyarsın, yazıyla eğitmekten ve devlet işiyle dünyayı"
+" düzeltmekten hoşlanırsın."
+
+msgid "PERSONA_1011_NAME"
+msgstr "Töreye Bağlı"
+
+msgid "PERSONA_1012_DESC"
+msgstr ""
+"Görünüşüne önem verirsin, derli toplu görünmek için kendine özen "
+"gösterirsin."
+
+msgid "PERSONA_1012_NAME"
+msgstr "Süsüne Düşkün"
+
+msgid "PERSONA_1013_DESC"
+msgstr ""
+"Görünüşünü çok önemsersin, \"daha güzel olmayı\" neredeyse saplantı haline "
+"getirmişsin."
+
+msgid "PERSONA_1013_NAME"
+msgstr "Kendine Hayran"
+
+msgid "PERSONA_1014_DESC"
+msgstr ""
+"Gücünü saklayıp zayıf görünmeye alışmışsın. Başkaları gücünü ve ne kadar "
+"tehlikeli olduğunu sık sık yanlış ölçer, bazen seni ezmeye kalkar ve rezil "
+"olurlar."
+
+msgid "PERSONA_1014_NAME"
+msgstr "Kuzu Postunda Kurt"
+
+msgid "PERSONA_1015_DESC"
+msgstr ""
+"Başka ırklardan yetişimcilere doğal bir merak ve yakınlık duyarsın, köken "
+"farkını aşıp bağ kurmaya isteklisin."
+
+msgid "PERSONA_1015_NAME"
+msgstr "Başka Irklara Dost"
+
+msgid "PERSONA_1016_DESC"
+msgstr ""
+"Kendi ırkından olmayan yetişimcileri içgüdüyle itersin, onlara gerçekten "
+"güvenmekte zorlanırsın."
+
+msgid "PERSONA_1016_NAME"
+msgstr "Başka Irklara Düşman"
+
+msgid "PERSONA_1019_DESC"
+msgstr ""
+"Dizilimlerin yapısını bilir, dizilim diskiyle bölgenin Qi'sini yönlendirir."
+
+msgid "PERSONA_1019_NAME"
+msgstr "Dizilim Ustası"
+
+msgid "PERSONA_1020_DESC"
+msgstr ""
+"Dizilim yolunda doğuştan ustadır, dizilim kurarken yer damarlarını ve Qi'yi "
+"daha verimli çeker."
+
+msgid "PERSONA_1020_NAME"
+msgstr "Dizilim Ölümsüzü"
+
+msgid "PERSONA_1017_DESC"
+msgstr ""
+"Böceklerden ve zehir sanatından anlar, Dao'ya Gu ile girmekte ustadır."
+
+msgid "PERSONA_1017_NAME"
+msgstr "Gu Ustası"
+
+msgid "PERSONA_1018_DESC"
+msgstr "On bin Gu'ya doğuştan yakındır, bir düşünceyle böceklere söz geçirir."
+
+msgid "PERSONA_1018_NAME"
+msgstr "Gu Ölümsüzü"
+
+#. plant.csv: 顽强生长在戈壁岩缝中的奇异植物，叶片坚硬...
+msgid "PLANT_10_DESC"
+msgstr ""
+"Gobi'nin kaya yarıklarında inatla büyüyen tuhaf bitki. Yaprakları kılıç gibi"
+" serttir, geceleri yıldız ışığını çekip yutar"
+
+#. plant.csv: 聚星草
+msgid "PLANT_10_NAME"
+msgstr "Yıldız Toplayan Ot"
+
+#. plant.csv: 生长在蓬莱岛灵泉之眼的伴生神树上，三百年...
+msgid "PLANT_11_DESC"
+msgstr ""
+"Penglai Adası'nda, ruh pınarının gözünde yükselen tanrısal ağaçta yetişir. "
+"Üç yüz yılda bir çiçek açar, üç yüz yılda bir meyve verir, içinde büyük bir "
+"yaşam gücü taşır"
+
+#. plant.csv: 涅盘赤果
+msgid "PLANT_11_NAME"
+msgstr "Nirvana Kızıl Meyvesi"
+
+#. plant.csv: 生长在灵气充沛之地的奇异草药，叶片呈淡蓝...
+msgid "PLANT_1_DESC"
+msgstr ""
+"Qi'nin bol olduğu yerde yetişen tuhaf ot. Yaprakları açık mavidir, şaşırtıcı"
+" bir şifa gücü vardır"
+
+#. plant.csv: 奇草
+msgid "PLANT_1_NAME"
+msgstr "Tuhaf Ot"
+
+#. plant.csv: 千年古树吸收天地灵气而成，木质坚硬且蕴含...
+msgid "PLANT_2_DESC"
+msgstr ""
+"Göğün ve yerin Qi'sini emen bin yıllık ağaçtan oluşur. Odunu serttir, yoğun "
+"ruh gücü taşır"
+
+#. plant.csv: 灵木
+msgid "PLANT_2_NAME"
+msgstr "Ruh Ağacı"
+
+#. plant.csv: 生长于西域流沙的神奇植物，能储存大量灵气...
+msgid "PLANT_3_DESC"
+msgstr ""
+"Batı Kumları'nda yetişen şaşırtıcı bitki. Bol Qi ve su saklar, dikenlerinde "
+"ruh ilacı vardır"
+
+#. plant.csv: 沙漠仙人掌
+msgid "PLANT_3_NAME"
+msgstr "Çöl Kaktüsü"
+
+#. plant.csv: 极北冰原的珍贵灵药，花瓣洁白如雪，蕴含极...
+msgid "PLANT_4_DESC"
+msgstr ""
+"En Kuzey Buz Ovası'nın değerli ruh otu. Yaprakları kar gibi aktır, dondurucu"
+" bir Qi taşır, ateşi düşürür ve zehri söker"
+
+#. plant.csv: 寒霜雪莲
+msgid "PLANT_4_NAME"
+msgstr "Kırağı Kar Nilüferi"
+
+#. plant.csv: 生长于天河河底的水系灵药，呈半透明蓝色，...
+msgid "PLANT_5_DESC"
+msgstr ""
+"Gök Nehri'nin dibinde yetişen Su ruh otu. Yarı saydam mavidir, yetişimcinin "
+"Su ruh gücünü artırır"
+
+#. plant.csv: 水灵芝
+msgid "PLANT_5_NAME"
+msgstr "Su Lingzhisi"
+
+#. plant.csv: 万丈雪峰的高山植物，花瓣细小洁白，能抗严...
+msgid "PLANT_6_DESC"
+msgstr ""
+"On Bin Zhang Kar Zirvesi'nin dağ çiçeği. Yaprakları küçük ve aktır, ağır "
+"soğuğa dayanır, sinirleri yatıştırır"
+
+#. plant.csv: 雪绒花
+msgid "PLANT_6_NAME"
+msgstr "Edelvays"
+
+#. plant.csv: 青云林海中的古老巨树，树龄超过千年，树脂...
+msgid "PLANT_7_DESC"
+msgstr ""
+"Mavi Bulut Ormanı'ndaki dev ağaç. Yaşı bini geçmiştir, reçinesi bol ruh gücü"
+" taşır"
+
+#. plant.csv: 千年古松
+msgid "PLANT_7_NAME"
+msgstr "Bin Yıllık Çam"
+
+#. plant.csv: 沃土良田中培育的灵性稻谷，粒粒饱满灵气，...
+msgid "PLANT_8_DESC"
+msgstr ""
+"Bereketli Tarlalar'da yetiştirilen ruh pirinci. Her tanesi Qi doludur, "
+"yetişimcinin bedenini güçlendirir"
+
+#. plant.csv: 五谷灵稻
+msgid "PLANT_8_NAME"
+msgstr "Beş Tahıl Ruh Pirinci"
+
+#. plant.csv: 紫竹林中的变异异种，竹身九曲，内空外坚。...
+msgid "PLANT_9_DESC"
+msgstr ""
+"Mor Bambu Koruluğu'nda değişime uğramış ayrıksı bir tür. Gövdesi dokuz kez "
+"kıvrılır, içi boş dışı serttir. Rüzgâr esince dokuz ayrı berrak ses verir, "
+"sesi ruha işler, iç şeytanları yıkayıp götürür"
+
+#. plant.csv: 九曲清音竹
+msgid "PLANT_9_NAME"
+msgstr "Dokuz Kıvrımlı Berrak Sesli Bambu"
+
+msgid "RACE_HUMAN_NAME"
+msgstr "İnsan"
+
+msgid "RACE_HUMAN_DESC"
+msgstr "Sıradan bir insansın"
+
+msgid "RACE_HUMAN_BEHAVIOR_DESC"
+msgstr ""
+"İnsanları yao içgüdüsü bağlamaz, davranışlarını en çok huyları, hedefleri, "
+"tarikatları, tarafları ve içinde bulundukları durum belirler."
+
+msgid "RACE_FOX_NAME"
+msgstr "Tilki"
+
+msgid "RACE_FOX_DESC"
+msgstr ""
+"Tilkiler doğuştan zekidir, insanın yüzünden içini okur, çoğu güzeldir. "
+"Kısmete ve insan ilişkilerine doğal bir yatkınlıkları olduğuna inanılır."
+
+msgid "RACE_FOX_BEHAVIOR_DESC"
+msgstr ""
+"Tilkilerin davranışında önce insanın içini okumak, ağız yoklamak, kârlı "
+"alışveriş ve fırsat koklamak görünmeli. Sıradan huy yalnızca yöntemi "
+"değiştirir, tilkiyi dobra dobra konuşan, ilişki kurmaya uğraşmayan sıradan "
+"bir yetişimci yapamaz."
+
+msgid "RACE_WOLF_NAME"
+msgstr "Kurt"
+
+msgid "RACE_WOLF_DESC"
+msgstr ""
+"Kurtların soyu güçlüdür. Hayatta kalmaya, ava ve dövüşe önem verirler. "
+"İçgüdüleri keskin, hareketleri hızlıdır, yetişimlerini çoğu zaman kanlı "
+"dövüşlerde bilerler."
+
+msgid "RACE_WOLF_BEHAVIOR_DESC"
+msgstr ""
+"Kurtların davranışında önce hayatta kalmak, av, dövüş, toprak ve güç tartmak"
+" görünmeli. Sıradan huy yalnızca saldırma biçimini değiştirir, kurdu uzun "
+"uzun oturup söyleşen ya da her kavgadan kaçan biri yapamaz."
+
+msgid "RACE_BIRD_NAME"
+msgstr "Kuş"
+
+msgid "RACE_BIRD_DESC"
+msgstr ""
+"Kuşların algısı geniş, hareketi hafiftir. Doğuştan uzaklara özlem duyarlar, "
+"gözcülükte, kaçmakta ve bilinmeyeni keşfetmekte ustadırlar."
+
+msgid "RACE_BIRD_BEHAVIOR_DESC"
+msgstr ""
+"Kuşların davranışında önce göç, gözcülük, uzak yolculuk, gözlem ve "
+"tehlikeden kaçış görünmeli. Sıradan huy yalnızca yolu ve hızı etkiler, kuşu "
+"durduk yere bir yere hapsedemez, ufkunu genişletmekten vazgeçiremez."
+
+msgid "RACE_SNAKE_NAME"
+msgstr "Yılan"
+
+msgid "RACE_SNAKE_DESC"
+msgstr ""
+"Yılanların soluğu zor sezilir, sabırlı davranırlar. Gizlenmede ve ani "
+"saldırıda ustadırlar. İnsan yetişimciler çoğu zaman onlardan çekinir ama "
+"karanlık ve tehlikeli yerlere daha kolay uyum sağlarlar."
+
+msgid "RACE_SNAKE_BEHAVIOR_DESC"
+msgstr ""
+"Yılanların davranışında önce pusu, sabır, yoklama, dolaylı yol ve ani "
+"saldırı görünmeli. Sıradan huy yalnızca ne kadar acımasız olduklarını "
+"değiştirir, yılanı göğüs göğüse çarpışan, gürültülü patırtılı biri yapamaz."
+
+msgid "RACE_TURTLE_NAME"
+msgstr "Kaplumbağa"
+
+msgid "RACE_TURTLE_DESC"
+msgstr ""
+"Kaplumbağaların ömrü uzun, bedeni sağlamdır. Yavaş ve tedbirli davranırlar. "
+"En iyi bildikleri savunmak, yara sarmak ve uzun inzivadır."
+
+msgid "RACE_TURTLE_BEHAVIOR_DESC"
+msgstr ""
+"Kaplumbağaların davranışında önce yavaşlık, savunma, yara sarma, dinlenme ve"
+" inziva görünmeli. Tehlikeden kaçmak, atılım, tarikat görevi, açık bir hedef"
+" ya da kaynak ihtiyacı yoksa sık sık yer değiştirmemeli, kendiliğinden kavga"
+" çıkarmamalı. Sıradan huy bu korunma içgüdüsünün önüne geçemez."
+
+#. random_minor_event.csv: 心境偏移
+msgid "minor_event_cause_1"
+msgstr "Ruh hâlinin kayması"
+
+#. random_minor_event.csv: 莫名执念
+msgid "minor_event_cause_2"
+msgstr "Nedensiz bir takıntı"
+
+#. random_minor_event.csv: 与修真装备、武器、功法的日常互动
+msgid "minor_event_cause_3"
+msgstr "Ekipman, silah ya da teknikle geçen gündelik bir an"
+
+#. random_minor_event.csv: 对所在环境的感叹
+msgid "minor_event_cause_4"
+msgstr "Bulunulan yere dair bir iç çekiş"
+
+#. random_minor_event.csv: 宗门事务
+msgid "minor_event_cause_5"
+msgstr "Tarikat işleri"
+
+#. random_minor_event.csv: 修仙日常
+msgid "minor_event_cause_6"
+msgstr "Yetişimin gündelik hâli"
+
+#. random_minor_event.csv: 啼笑皆非的小插曲
+msgid "minor_event_cause_7"
+msgstr "Güldüren, bir yandan da utandıran ufak bir olay"
+
+#. random_minor_event.csv: 微观社交摩擦(互相打量/戒备/嘲讽)
+msgid "minor_event_cause_8"
+msgstr ""
+"Kişiler arası küçük sürtüşme (birbirini süzme, tetikte durma, iğneleme)"
+
+#. random_minor_event.csv: 非对称互动(听到八卦/被人背后议论)
+msgid "minor_event_cause_9"
+msgstr "Tek taraflı etkileşim (dedikodu duyma, arkasından konuşulma)"
+
+#. random_minor_event.csv: 关系网的日常投影(道侣传音/师徒考校/死仇互瞪)
+msgid "minor_event_cause_10"
+msgstr ""
+"İlişkilerin gündelik yansıması (Dao eşinden sesli ileti, ustanın çırağını "
+"sınaması, can düşmanıyla bakışma)"
+
+#. random_minor_event.csv: 日常对话
+msgid "minor_event_cause_11"
+msgstr "Gündelik konuşma"
+
+#. random_minor_event.csv: 好感暗生
+msgid "minor_event_cause_12"
+msgstr "Gizlice filizlenen yakınlık"
+
+#. random_minor_event.csv: 修行时一念游移的内在波动
+msgid "minor_event_desc_inner_mood_shift"
+msgstr "Yetişim sırasında aklın bir an kaymasıyla gelen iç dalgalanma"
+
+#. random_minor_event.csv: 心底忽然浮起的一缕执念
+msgid "minor_event_desc_inner_obsession"
+msgstr "İçte birden beliren bir takıntı"
+
+#. random_minor_event.csv: 围绕功法法宝兵器的日常修炼片段
+msgid "minor_event_desc_daily_practice"
+msgstr "Teknik, hazine ya da silah etrafında geçen gündelik bir çalışma anı"
+
+#. random_minor_event.csv: 对眼前山川气象的一瞬感触
+msgid "minor_event_desc_environment_response"
+msgstr "Göz önündeki dağların, suların ve havanın bir an uyandırdığı duygu"
+
+#. random_minor_event.csv: 宗门生活中的寻常差事
+msgid "minor_event_desc_sect_errand"
+msgstr "Tarikat hayatından sıradan bir iş"
+
+#. random_minor_event.csv: 略显窘迫却无伤大雅的小插曲
+msgid "minor_event_desc_comic_incident"
+msgstr "Biraz mahcup eden ama zararı olmayan ufak bir olay"
+
+#. random_minor_event.csv: 路过时短暂发生的一次照面互动
+msgid "minor_event_desc_passing_interaction"
+msgstr "Yoldan geçerken kısa süren bir karşılaşma"
+
+#. random_minor_event.csv: 一方留意另一方却未必说破的片刻
+msgid "minor_event_desc_asymmetric_attention"
+msgstr "Birinin ötekini fark edip belki de dile getirmediği bir an"
+
+#. random_minor_event.csv: 不动声色却略带好感的一次接触
+msgid "minor_event_desc_subtle_goodwill"
+msgstr "Belli edilmeden, hafif bir yakınlıkla geçen bir temas"
+
+#. random_minor_event.csv: 语气眼神或态度上的轻微摩擦
+msgid "minor_event_desc_social_friction"
+msgstr "Ses tonunda, bakışta ya da tavırda hafif bir sürtüşme"
+
+#. random_minor_event.csv: 围绕零碎资源与机会的短暂争抢
+msgid "minor_event_desc_resource_competition"
+msgstr "Ufak tefek kaynak ve fırsatlar için kısa süren bir kapışma"
+
+#. random_minor_event.csv: 顺手帮衬彼此的一次小小照应
+msgid "minor_event_desc_small_mutual_help"
+msgstr "Eli değmişken birbirine yapılan küçük bir yardım"
+
+#. root.csv: 资质通天；五行皆通，修行全面...
+msgid "ROOT_10_DESC"
+msgstr ""
+"Yeteneği göğe ulaşır, beş elementin hepsine yatkındır, her yönden yetişir"
+
+#. root.csv: 天灵根
+msgid "ROOT_10_NAME"
+msgstr "Göksel Ruhsal Kök"
+
+#. root.csv: 刚强果断；攻击力强，适合剑修...
+msgid "ROOT_1_DESC"
+msgstr "Sert ve kararlı. Saldırı gücü yüksektir, kılıç yetişimine uygundur"
+
+#. root.csv: 金灵根
+msgid "ROOT_1_NAME"
+msgstr "Metal Ruhsal Kök"
+
+#. root.csv: 仁厚坚韧；擅恢复、毒术与木属性法术...
+msgid "ROOT_2_DESC"
+msgstr ""
+"Yufka yürekli ve dayanıklı. İyileştirmede, zehirde ve Ağaç büyülerinde "
+"iyidir"
+
+#. root.csv: 木灵根
+msgid "ROOT_2_NAME"
+msgstr "Ağaç Ruhsal Kök"
+
+#. root.csv: 智慧圆融；身法轻盈，善辅助与隐匿...
+msgid "ROOT_3_DESC"
+msgstr ""
+"Bilge ve uyumlu. Hafif hareket eder, desteklemede ve gizlenmede iyidir"
+
+#. root.csv: 水灵根
+msgid "ROOT_3_NAME"
+msgstr "Su Ruhsal Kök"
+
+#. root.csv: 激情暴烈；高爆发攻术，火系功法...
+msgid "ROOT_4_DESC"
+msgstr ""
+"Tutkulu ve öfkeli. Ani ve yıkıcı saldırılara, Ateş tekniklerine yatkındır"
+
+#. root.csv: 火灵根
+msgid "ROOT_4_NAME"
+msgstr "Ateş Ruhsal Kök"
+
+#. root.csv: 稳重踏实；防御高，体修或傀儡术...
+msgid "ROOT_5_DESC"
+msgstr ""
+"Ağırbaşlı ve sağlam. Savunması yüksektir, beden yetişimine ya da kukla "
+"sanatına uygundur"
+
+#. root.csv: 土灵根
+msgid "ROOT_5_NAME"
+msgstr "Toprak Ruhsal Kök"
+
+#. root.csv: 爆发性极强；战斗系顶尖...
+msgid "ROOT_6_DESC"
+msgstr "Patlayıcı gücü çok yüksektir, dövüşte en üst sıradadır"
+
+#. root.csv: 雷灵根
+msgid "ROOT_6_NAME"
+msgstr "Yıldırım Ruhsal Kök"
+
+#. root.csv: 控制力强；持久性好...
+msgid "ROOT_7_DESC"
+msgstr "Rakibi iyi denetler, uzun süre dayanır"
+
+#. root.csv: 冰灵根
+msgid "ROOT_7_NAME"
+msgstr "Buz Ruhsal Kök"
+
+#. root.csv: 身法卓绝；难以捉摸...
+msgid "ROOT_8_DESC"
+msgstr "Hareketi eşsizdir, yakalanması zordur"
+
+#. root.csv: 风灵根
+msgid "ROOT_8_NAME"
+msgstr "Rüzgâr Ruhsal Kök"
+
+#. root.csv: 隐匿系；擅幻术与诡道...
+msgid "ROOT_9_DESC"
+msgstr "Gizlenmeye dayanır, yanılsamada ve hilede iyidir"
+
+#. root.csv: 暗灵根
+msgid "ROOT_9_NAME"
+msgstr "Karanlık Ruhsal Kök"
+
+#. sect.csv: SECT_10_DESC
+msgid "SECT_10_DESC"
+msgstr ""
+"Ruh Çalan Ses Tarikatı, Yankı Vadisi'ne yerleşmiştir. Guqin kuleleri, davul "
+"kürsüleri, ses deneme koridorları ve ruh çalan dizilim alanları dağın yamacı"
+" boyunca açılır. Vadi rüzgârı bir esti mi en ince tel sesi bile büyüyüp can "
+"alan bir silaha döner. Tarikat yanıltan ses, öldüren ses ve ruh yatıştıran "
+"ses diye üç kola ayrılır. Müritler yalnızca musiki ve sanat öğrenmez, ritmi,"
+" nefesi, duygu yönlendirmeyi ve ruha hâkim olmayı da öğrenir. Burası "
+"dışarıdan zarif görünür ama havası son derece tehlikelidir. Pek çok kişi "
+"bütün gün gülüşlerle ve qin sesiyle birbirinin içini yoklar. O yüzden bu "
+"tarikatta en korkuncu öfke değil, yumuşacık inen o ezgidir."
+
+#. sect.csv: SECT_10_NAME
+msgid "SECT_10_NAME"
+msgstr "Ruh Çalan Ses Tarikatı"
+
+#. sect.csv: SECT_10_RULE_DESC
+msgid "SECT_10_RULE_DESC"
+msgstr ""
+"Dış düşman büyülenebilir. Kendini kaybedip tarikat kardeşinin ruhunu çalmak "
+"ve tarikatın temelini sarsmak yasaktır. Bu yüzden tarikatın adını lekeleyip "
+"kendine çekidüzen vermeyen, dağ kapısından kovulur."
+
+#. sect.csv: SECT_11_DESC
+msgid "SECT_11_DESC"
+msgstr ""
+"Gök Hesabı Dizilim Tarikatı, Yitik İz Göğü'nde kuruludur. Tek bir dorukta "
+"sayısız katlanmış mekân saklıdır. Gök Hesabı Kürsüsü, On Bin Dizilim "
+"Koridoru, dizilim deneme vadisi ve yer damarı kuyuları iç içe geçer. Dizilim"
+" çizimlerini bilmeyen mürit kendi evinin yolunu bile şaşırabilir. Tarikat "
+"kabaca gök hesabı, yer damarı, aletli dizilim ve savunma kollarına ayrılır. "
+"Müritler dizilim çizimi hesaplamakta ustadır, ayrıca dizilim diskiyle ruh "
+"toprağında, tarikatta, madende, ilaç bahçesinde ve canavar bölgesinde yer "
+"damarını geçici olarak çekip ruh toplama, dağ koruma, şifa ve zihin açıklığı"
+" gibi dizilimler kurabilirler. Küçük bir dizilim kurmaktan bir diyarın "
+"dağını ırmağını değiştirmeye kadar her işte kesinlik ve düzen ararlar. "
+"Yapıya ve kurala tutkun olanları en çok burası çeker. İnsan ilişkilerini de "
+"birer değişken gibi hesaplayan soğuk dizilim ustaları en kolay burada "
+"yetişir."
+
+#. sect.csv: SECT_11_NAME
+msgid "SECT_11_NAME"
+msgstr "Gök Hesabı Dizilim Tarikatı"
+
+#. sect.csv: SECT_11_RULE_DESC
+msgid "SECT_11_RULE_DESC"
+msgstr ""
+"Dizilimle ölümlü şehirlerin başına bela açmak ve tarikat kardeşine zarar "
+"vermek yasaktır. Kötü yola düşüp hâlâ ayılmayan, tarikattan kovulur."
+
+#. sect.csv: SECT_12_DESC
+msgid "SECT_12_DESC"
+msgstr ""
+"Sönmez Işık Sarayı, en kuzeyin bitmeyen gecesindeki Kutup Işığı Göğü'ndedir."
+" Sönmez Işık Salonu, kutsal ateş sunağı, ilik yıkama havuzu ve parlak zırh "
+"talim alanı yıl boyu kutup ışığıyla aydınlanır. Buz ile ateş yan yana durur,"
+" bütün saray şehrine mucizeyi andıran bir ağırbaşlılık verir. Saraydaki "
+"yetişimcilerin çoğu beden tavlama, can koruma ve uzun ömür yollarını tutar. "
+"Yumruğa ve silaha da şifalı banyolara, gizli sanatlara ve yaşamın özünü "
+"kavramaya da önem verirler. Burada ışık, dayanıklılık ve süreklilik "
+"yüceltilir. Müritlerin sorumluluk duygusu ve öz denetimi çoğunlukla çok "
+"güçlüdür ama kendilerini sönmek bilmeyen bir kandile de çevirebilir, her "
+"şeyi sessizce tek başlarına yüklenmeye alışırlar."
+
+#. sect.csv: SECT_12_NAME
+msgid "SECT_12_NAME"
+msgstr "Sönmez Işık Sarayı"
+
+#. sect.csv: SECT_12_RULE_DESC
+msgid "SECT_12_RULE_DESC"
+msgstr ""
+"Beden tavlamak için halka zarar vermek ve ışığın doğru yolunu lekelemek "
+"yasaktır. Kötü yetişimci olup defalarca uyarıldığı hâlde değişmeyen, "
+"saraydan kovulur."
+
+#. sect.csv: SECT_13_DESC
+msgid "SECT_13_DESC"
+msgstr ""
+"Yüce Erdem Akademisi, Bilgeler Ormanı'nda kuruludur. Ders salonu, Yasa "
+"Salonu, dikilitaş ormanındaki kitaplık ve yüreğe soru soran taş yol "
+"ağaçların arasına dağılır. Sabah çanı çalmadan okuma sesleri yükselir, gelip"
+" geçen müritlerin çoğunun üstü başı düzgün, sözü ölçülüdür. Akademide klasik"
+" metinler, hukuk, yönetim ve edebiyat kolları vardır. Burada yalnızca okuyup"
+" Qi beslenmez, siyaset konuşulur, akıl yürütülür, insan kendini eğitir, "
+"öğrenci yetiştirir. Pek çok büyük âlim ömrü boyunca sözüyle yaptığını bir "
+"kılmaya çalışır. En çok dik duruşa, onura ve ustadan öğrenciye geçen "
+"geleneğe değer verilir. O yüzden dünyayı dert edinen erdemli insanlar da "
+"yetişir, bildiğinden şaşmayan, kolay kolay boyun eğmeyen inatçılar da."
+
+#. sect.csv: SECT_13_NAME
+msgid "SECT_13_NAME"
+msgstr "Yüce Erdem Akademisi"
+
+#. sect.csv: SECT_13_RULE_DESC
+msgid "SECT_13_RULE_DESC"
+msgstr ""
+"Ustayı aldatmak, halka zarar vermek ve iblis yoluna girmek yasaktır. Kanıtı "
+"kesin olup pişmanlık duymayan, akademiden kovulur."
+
+#. sect.csv: SECT_14_DESC
+msgid "SECT_14_DESC"
+msgstr ""
+"Rakşasa Kan Tarikatı, Asura Kan Havuzu'nun üstüne çöreklenmiştir. Kan ırmağı"
+" sunağı, savaş başarısı salonu, kemik arıtma mağarası ve öz çalma kürsüsü "
+"gece gündüz durmadan işler. Havada yıl boyu kan sisi, ilaç ve pas kokusu "
+"asılıdır. Tarikat kabaca kan savaşı, kurban yetişimi, yağma ve beden tavlama"
+" kollarına ayrılır. Kaynak dağıtımı çoğunlukla doğrudan savaş sonucuna, "
+"sunulan adağa ve kişinin korkutucu ününe bakar. Güçlü hızla yükselir, zayıf "
+"hızla yutulur. Burada gücün en çıplak düzeni yüceltilir. Müritlerin çoğu dik"
+" başlı ve acımasızdır, bundan da yalnızca güce inanan, boş söze inanmayan "
+"zalim bir dürüstlük doğar."
+
+#. sect.csv: SECT_14_NAME
+msgid "SECT_14_NAME"
+msgstr "Rakşasa Kan Tarikatı"
+
+#. sect.csv: SECT_14_RULE_DESC
+msgid "SECT_14_RULE_DESC"
+msgstr ""
+"Kapışmak ve yağmalamak serbesttir. Kan Tarikatı'na ihanet etmek, ganimeti "
+"kendine saklamak ve kötü sanatlarla tarikata zarar vermek yasaktır. Bu ağır "
+"yasağı çiğneyen kovulur."
+
+#. sect.csv: SECT_1_DESC
+msgid "SECT_1_DESC"
+msgstr ""
+"Yüce Gök Kılıç Tarikatı, Bulut Kesen Doruklar'da kurulu. Dağ kapısı, kılıç "
+"köşkleri ve kılıç sınama kürsüleri kat kat yükselir, yıl boyu sert rüzgârlar"
+" uğuldar, yukarı çıktıkça kılıç yetişimcisinin iradesi daha çok sınanır. "
+"Tarikatta kılıç sürme, yıldırım kılıcı ve kılıç besleme kolları yan yana "
+"durur. Müritler sabah akşam uçuruma tırmanıp kılıca danışır, kavradıklarını "
+"kılıç dikilitaşlarının önünde sınar. Burada keskinlik ve saflık yüceltilir, "
+"ün de kişinin kavrayışı da önemsenir. Tek dövüşle adını duyuran dâhiler de "
+"çok çıkar, takıntısına hapsolmuş mağrur yalnızlar da."
+
+#. sect.csv: SECT_1_NAME
+msgid "SECT_1_NAME"
+msgstr "Yüce Gök Kılıç Tarikatı"
+
+#. sect.csv: SECT_1_RULE_DESC
+msgid "SECT_1_RULE_DESC"
+msgstr ""
+"Kötülerle iş birliği yapmak ve ölümlülere kıymak yasaktır. Kötü yola sapıp "
+"defalarca uyarıldığı hâlde düzelmeyen, dağ kapısından kovulur."
+
+#. sect.csv: SECT_2_DESC
+msgid "SECT_2_DESC"
+msgstr ""
+"On Bin Canavar İblis Dağı, Yüz Bin Dağ'ın bağrında gizlidir. Doksan dokuz "
+"katlı mağaralarında düşük kademe ruh canavarlarından azılı yao krallarına "
+"kadar koca bir sürü tutulur. Ahırlar, kanlı yem meydanları ve ruh sözleşmesi"
+" sunakları gün boyu susmaz. Müritler çoğunlukla canavar sürme, canavar "
+"yetiştirme ve kan arıtma diye üç yola ayrılır. Yao canavarlarını yoldaş "
+"bilen de vardır, harcanacak güç sayan da. Dağın havası ilkel ve serttir. "
+"Burada canavarlara güçle boyun eğdirmek ve o hayvanlıktan kendi hayatta "
+"kalma yasasını çıkarmak öğretilir."
+
+#. sect.csv: SECT_2_NAME
+msgid "SECT_2_NAME"
+msgstr "On Bin Canavar İblis Dağı"
+
+#. sect.csv: SECT_2_RULE_DESC
+msgid "SECT_2_RULE_DESC"
+msgstr ""
+"Çekişmek ve öldürmek serbesttir. Dağ kapısına ihanet etmek, dış düşmanla "
+"gizlice anlaşmak ve tarikat kardeşine diş geçirmek yasaktır. Bu büyük yasağı"
+" çiğneyen kovulur."
+
+#. sect.csv: SECT_3_DESC
+msgid "SECT_3_DESC"
+msgstr ""
+"Dalga Dinleyen Köşk, Sessiz Deniz Yarı'nın dik kayalıklarında durur. Buz ruh"
+" yeşiminden yapılmış köşklerine gelgit ve yıldız ışığı vurur. Buranın en "
+"değerli şeyi silahlar değil, Deniz Seyir Yeşimi, gelgit seyir kürsüsü ve "
+"kehanet yıldız haritasıdır. Müritler yıldız okumayı, dalga dinlemeyi, fal "
+"bakmayı öğrenir. Az konuşur, az kıpırdar ama rüzgârın yönünden, dalganın "
+"sesinden, insan yüreğinin en ince yerinden değişimi sezerler. Hava soğuk ve "
+"mesafelidir, herkes dünyaya bir sis perdesinin ardından bakıyor gibidir. Bu "
+"yüzden dünyadan el çekmiş bilgeler de çıkar, göğün sırrına fazla kapılıp "
+"saplantıya düşenler de."
+
+#. sect.csv: SECT_3_NAME
+msgid "SECT_3_NAME"
+msgstr "Dalga Dinleyen Köşk"
+
+#. sect.csv: SECT_3_RULE_DESC
+msgid "SECT_3_RULE_DESC"
+msgstr ""
+"Kişisel çıkar için köşkün kehanetlerini karıştırmak ve tarikatın gök "
+"sırlarını satmak yasaktır. Suçu çok ağır olan kovulur."
+
+#. sect.csv: SECT_4_DESC
+msgid "SECT_4_DESC"
+msgstr ""
+"Dokuz Karanlık Sarı Pınar Yolu, Ölü Sessizlik Denizi'nin adalarına "
+"yerleşmiştir. Dağ kapıları arasında Ruh Çağırma Salonu, Ruh Geçiren Köprü, "
+"Ceset Bastırma Mahzeni ve hayalet fenerli uzun koridorlar uzanır. Deniz sisi"
+" yıl boyu dağılmaz, gelip gitmek yaşamla ölümün arasındaki yarıkta yürümek "
+"gibidir. Tarikatta ruh arıtma, ölüleri karşıya geçirme ve yin sanatları "
+"kolları vardır. Müritler ölü ruhları, ceset kuklaları ve yeraltı ırmağının "
+"Qi'siyle bir arada yetişir, yaşam ve ölüm döngüsünü sıradan insanlardan "
+"başka türlü anlar. Düzen sıkı, hava ürperticidir. Müritlerin çoğu sessiz ve "
+"ölçülüdür. Tam da bu yüzden, her şeyi ödenecek bir bedel olarak gören buz "
+"gibi insanlar kolayca yetişir."
+
+#. sect.csv: SECT_4_NAME
+msgid "SECT_4_NAME"
+msgstr "Dokuz Karanlık Sarı Pınar Yolu"
+
+#. sect.csv: SECT_4_RULE_DESC
+msgid "SECT_4_RULE_DESC"
+msgstr ""
+"Yin sanatları çalışılabilir. Ustanın emrine karşı gelmek ve izinsiz ruh "
+"çekip tarikat kardeşine zarar vermek yasaktır. Bu ağır yasağı çiğneyen "
+"kovulur."
+
+#. sect.csv: SECT_5_DESC
+msgid "SECT_5_DESC"
+msgstr ""
+"Bin Düzenek Tarikatı, Bin Düzenek Vadisi'nin derinlerine gizlenmiştir. "
+"Dışarıdan bakınca yapılar ince işli ve gösterişlidir ama içerisi düzenekli "
+"koridorlar, kukla atölyeleri, zehirli alet depoları, gizli geçit ve odalarla"
+" doludur. Her tuğlanın, her kiremidin ardında ölüm saklı olabilir. Müritler "
+"kabaca düzenek ustası, kukla ustası, zehir ustası, gu ustası ve gizlice "
+"sızan casus diye ayrılır. Hem yapmayı hem pusu kurmayı bilmeleri, böcekler, "
+"zehirli aletler ve gizli yollarla sessizce sağ kalmayı öğrenmeleri gerekir. "
+"Gu ustaları sanatlarını gu araçlarıyla uygular, zihne çöken, kan emen, özü "
+"kemiren ve kalbi bulandıran gularla rakibi karanlıktan etkiler. Tutarsa "
+"etkisi uzun süre kesilmez, tutmazsa izi ortaya çıkabilir. Burada verim, "
+"gizlilik ve sonuç önemlidir, iş birliği çoğunlukla ortak çıkara dayanır. O "
+"yüzden hesap adamı dâhiler en kolay burada yetişir, herkesin birbirini "
+"yokladığı karışık ilişkiler de en çok burada görülür."
+
+#. sect.csv: SECT_5_NAME
+msgid "SECT_5_NAME"
+msgstr "Bin Düzenek Tarikatı"
+
+#. sect.csv: SECT_5_RULE_DESC
+msgid "SECT_5_RULE_DESC"
+msgstr ""
+"Gizli düzenek çizimlerini sızdırmak ve tarikattan birine izinsiz suikast "
+"düzenlemek yasaktır. Doğru yolla gizlice anlaşıp tarikata sırtını dönen "
+"kovulur."
+
+#. sect.csv: SECT_6_DESC
+msgid "SECT_6_DESC"
+msgstr ""
+"Sarhoş Düş Köşkü, kalabalık bir çarşının içindeki gizli mağarada "
+"kurulmuştur. Kokulu köşkler, su kıyısı çardakları, musiki evleri ve hayal "
+"havuzları birbirine bağlanır. Gündüz şarkı ve dans kesilmez, gece fenerler "
+"akşam kızıllığı gibi yanar. Dışarıdan bakınca insan dünyasının en gösterişli"
+" eğlence yeridir. Buradaki yetişim yalnızca çift yetişime dayanmaz. Koku "
+"sanatına, musikiye, dansa, pazarlığa ve insanın yüzünü okumaya da önem "
+"verilir, müritler çoğunlukla cazibe, musiki ve istihbaratı bir arada "
+"yürütür. Dünya arzularını yetişim azığına çevirmeyi en iyi burası bilir, "
+"insan ilişkilerinin sıcağını soğuğunu da en iyi burası anlar. Bu yüzden "
+"müritler kıvrak zekâlı, her şeyi gören biri olarak da yaşayabilir, gerçekle "
+"sahte duygu arasında gittikçe batabilir de."
+
+#. sect.csv: SECT_6_NAME
+msgid "SECT_6_NAME"
+msgstr "Sarhoş Düş Köşkü"
+
+#. sect.csv: SECT_6_RULE_DESC
+msgid "SECT_6_RULE_DESC"
+msgstr ""
+"Dünya zevklerine dalmak serbesttir. Özünü emerek can almak, ustayı aldatıp "
+"ataları hiçe saymak yasaktır. Bu ağır yasağı çiğneyen kovulur."
+
+#. sect.csv: SECT_7_DESC
+msgid "SECT_7_DESC"
+msgstr ""
+"Sumeru Zen Tapınağı, Fırtına Denizi'ndeki Kurtuluş Adası'nda durur. "
+"Merkezinde Elmas Kule vardır, İblis Bastırma Salonu, çan dinleme kürsüsü, "
+"çile uçurumu ve şifalı hamamlar dört yana dizilir. Çan çalmaya başlayınca "
+"bütün ada görünmez bir Buda ışığıyla yatışmış gibi olur. Tapınakta "
+"meditasyon, dövüş ve koruyuculuk diye üç yol vardır. Müritler hem kutsal "
+"metin okur hem beden tavlar, sık sık denizdeki kötü yaoları bastırmaya ve "
+"darda kalanları karşılamaya gönderilir. Dışarısı ağırbaşlı ve ciddidir ama "
+"içi katı değildir. Keşişlerin çoğu dünyaya karışıp insanlara yardım etme "
+"niyeti taşır. O yüzden tapınakta merhamet de vardır, sert bir güç de."
+
+#. sect.csv: SECT_7_NAME
+msgid "SECT_7_NAME"
+msgstr "Sumeru Zen Tapınağı"
+
+#. sect.csv: SECT_7_RULE_DESC
+msgid "SECT_7_RULE_DESC"
+msgstr ""
+"Ölümlüleri gelişigüzel öldürmek, kötü ruhlarla iş birliği yapmak ve tarikat "
+"kardeşine zarar vermek kesinlikle yasaktır. Suçu ağır olup pişman olmayan "
+"kovulur."
+
+#. sect.csv: SECT_8_DESC
+msgid "SECT_8_DESC"
+msgstr ""
+"Gölge İblisi Salonu, Karanlık Gölge Bataklığı'nın derinlerinde pusuya "
+"yatmıştır. Ağaçların tepesinde gizli kuleler, çamurun altında gizli yollar "
+"vardır. Gölge zindanları, gizlenme alanları, zehirli buğu havuzları ve "
+"istihbarat noktaları iç içe geçer, dışarıdan biri buranın gerçek sınırlarını"
+" kolay kolay çözemez. Müritler çoğunlukla suikast, kaçış, iz sürme ve ceset "
+"toplayıp ortalığı temizleme kollarına ayrılır. Kapıdan girdikleri günden "
+"itibaren gizlenmeyi, iz bırakmamayı ve çıkışsız yerden kurtulmayı "
+"öğrenirler. Burada fazladan sıcaklık yoktur, herkes gözlemeye ve "
+"kuşkulanmaya alışkındır. Yine de bundan, yalnızca ölümle yaşamın kıyısında "
+"görünen sessiz bir uyum doğmuştur."
+
+#. sect.csv: SECT_8_NAME
+msgid "SECT_8_NAME"
+msgstr "Gölge İblisi Salonu"
+
+#. sect.csv: SECT_8_RULE_DESC
+msgid "SECT_8_RULE_DESC"
+msgstr ""
+"Suikasta izin vardır. Salonu sırtından bıçaklamak ve gizli yerleri ele "
+"vermek yasaktır. Doğru yola geçip tarikat kardeşlerini satan kovulur."
+
+#. sect.csv: SECT_9_DESC
+msgid "SECT_9_DESC"
+msgstr ""
+"On Bin Hazine Ölümsüzler Birliği, Bol Hazine Yüzen Adaları'nın üstüne "
+"kurulmuştur. Müzayede salonu, Bin Ocak Kulesi, bulut gemisi limanı, ana "
+"hazine ve türlü ticarethane birbirine açılır. Uçan gemiler gece gündüz "
+"durmaz, tarikat hiç kapanmayan bir ölümsüzler şehrine benzer. Birliğin "
+"yetişimcileri hem yetişim hem ticaret yapar. Alet dövme, hazine eksperliği, "
+"gemicilik, muhasebe ve dış ticaret kolları vardır. Pek çok mürit küçük "
+"yaştan değer biçmeyi, pazarlık etmeyi, sözleşme yapmayı ve ticaret yolunu "
+"ayakta tutmayı öğrenir. Burada en çok dolaşıma ve verime önem verilir, "
+"kaynağın nasıl güce döndüğünü herkes bilir. O yüzden hava sıradan "
+"tarikatlardan çok daha gerçekçidir, düzene ve güvenilirliğe de daha çok özen"
+" gösterilir."
+
+#. sect.csv: SECT_9_NAME
+msgid "SECT_9_NAME"
+msgstr "On Bin Hazine Ölümsüzler Birliği"
+
+#. sect.csv: SECT_9_RULE_DESC
+msgid "SECT_9_RULE_DESC"
+msgstr ""
+"Kâr peşinde koşmak serbesttir. Tarikat hazinesini zimmete geçirmek ve "
+"düşmanla anlaşıp birliği satmak yasaktır. Suçu ağır olan kovulur."
+
+#. sect_region.csv: SECT_REGION_401_DESC
+msgid "SECT_REGION_401_DESC"
+msgstr ""
+"Bulut Kesen Doruklar bulut denizine saplanır, doruklar çoğunlukla demir "
+"zincirler ve bulut köprüleriyle birbirine bağlanır. Dağ yolu sarp ve "
+"tehlikelidir, daha yukarı ancak kılıç niyetini gerçekten sabit tutabilen "
+"çıkar. Yarı yolda kılıç sınama kürsüsü, kılıç yıkama havuzu ve üstü kılıç "
+"iziyle dolu dik kayalıklar görünür. Doruğa yaklaştıkça rüzgârın sesi "
+"keskinleşir, arada bir uçurumların arasından yıldırım geçer. Bütün dağ, "
+"kınından çıkıp geri girmemiş eski bir kılıca benzer. Soğuk, sarp ve diktir, "
+"havasında bile bir keskinlik vardır."
+
+#. sect_region.csv: SECT_REGION_401_NAME
+msgid "SECT_REGION_401_NAME"
+msgstr "Bulut Kesen Doruk"
+
+#. sect_region.csv: SECT_REGION_402_DESC
+msgid "SECT_REGION_402_DESC"
+msgstr ""
+"On Bin Canavar İni dağların bağrında gizlidir. Dışını zehirli buğu ve "
+"sarmaşıklar doğal bir duvar gibi kapatır, ancak derine inince kat kat "
+"alçalan canavar diyarı ortaya çıkar. Mağara katlarını taş köprüler, demir "
+"kapılar ve canavar sürme kürsüleri ayırır. Boğuk kükremeler ve zincir "
+"şakırtıları bütün gün yankılanır, yerde kırık kemikler, pençe izleri ve daha"
+" dağılmamış bir yao Qi'si vardır. Burası sıradan bir tarikattan çok, dev "
+"canavarların yaşayan yuva şehrine benzer. Her kat aşağı indikçe insanın "
+"üstüne çöken ağırlık biraz daha artar."
+
+#. sect_region.csv: SECT_REGION_402_NAME
+msgid "SECT_REGION_402_NAME"
+msgstr "On Bin Canavar İni"
+
+#. sect_region.csv: SECT_REGION_403_DESC
+msgid "SECT_REGION_403_DESC"
+msgstr ""
+"Sessiz Deniz Yarı, on bin zhang yüksekliğindeki deniz yarında asılı durur. "
+"Buz ruh yeşiminden yapılmış köşkler, revaklar ve gelgit seyir kürsüleri "
+"deniz sisinde yarı gizlidir, uzaktan bakınca bütün dağ kapısı dalga sesiyle "
+"ay ışığının içinde yüzüyor sanılır. Yarın kıyısındaki yeşim duvara denizin, "
+"göğün ve yıldızların ışığı vurur. Sular yükselip çekilirken duvarda ve yerde"
+" dalga gibi hafif ışıklar kımıldar, yolun gerçek mi hayal mi olduğu ayırt "
+"edilmez. Burası bomboş denecek kadar sessizdir. Geleni hâlâ insan dünyasında"
+" olduğuna yalnızca dalga, rüzgâr ve arada bir saçaktan geçen çıngırak sesi "
+"inandırır."
+
+#. sect_region.csv: SECT_REGION_403_NAME
+msgid "SECT_REGION_403_NAME"
+msgstr "Sessiz Deniz Yarı"
+
+#. sect_region.csv: SECT_REGION_404_DESC
+msgid "SECT_REGION_404_DESC"
+msgstr ""
+"Ölü Sessizlik Denizi birkaç kara ada ile karanlık akıntılı koylardan oluşur."
+" Adaları dar uzun iskeleler, kırık dikilitaşlı geçitler ve hayalet ateşli "
+"fenerler birbirine bağlar, uzaktan bakınca mürekkep gibi bir denizde yüzen "
+"bir dizi hayalet şehre benzer. Deniz yıl boyu rüzgârsız dalgalanır, dalga "
+"kabarınca ağlamaya benzer tiz bir çığlık duyulur. Adalardaki salonlar ve taş"
+" basamaklar nemli yin sisinden boz beyaz ve solgun yeşile dönmüştür. Gece en"
+" çok göze çarpan ay ışığı değil, deniz sisinde bir yanıp bir sönen ruh "
+"çağırma fenerleridir. Bütün diyarı düşteki Sarı Pınar gibi aydınlatırlar."
+
+#. sect_region.csv: SECT_REGION_404_NAME
+msgid "SECT_REGION_404_NAME"
+msgstr "Ölü Sessizlik Denizi"
+
+#. sect_region.csv: SECT_REGION_405_DESC
+msgid "SECT_REGION_405_DESC"
+msgstr ""
+"Bin Düzenek Vadisi ilk bakışta sıradan bir dağ vadisidir. Mavi taş yollar, "
+"kalkık saçaklı köşkler, avlular ve çiçekler çok ince düşünülerek "
+"yerleştirilmiştir. Ama yaklaşınca köprünün döndüğü, duvarın açılıp "
+"kapandığı, basamakların yüksekliğinde bile düzenek saklı olduğu anlaşılır. "
+"Vadinin yükseklerinde gözcü kuleleri ve asma köprüler vardır, aşağıya gizli "
+"geçitler, atölyeler ve gizli odalar gömülüdür. Arada bir dişlilerin geçişi, "
+"hafif bir metal tınısı, nereden geldiği bilinmeyen bir kukla ayak sesi "
+"duyulur. Buranın en korkunç yanı tek bir tuzak değildir, vadinin kendisi dev"
+" bir düzenek gibidir."
+
+#. sect_region.csv: SECT_REGION_405_NAME
+msgid "SECT_REGION_405_NAME"
+msgstr "Bin Düzenek Vadisi"
+
+#. sect_region.csv: SECT_REGION_406_DESC
+msgid "SECT_REGION_406_DESC"
+msgstr ""
+"Altın Eriten Mağara, kalabalık çarşının ardındaki ayrı bir gizli mağarada "
+"saklıdır. Kapıdan girince bir fener denizi, kokulu sis, kıvrımlı köprüler ve"
+" üst üste binen köşklerle su kıyısı çardakları görünür. Derine gidildikçe "
+"gürültü azalır, su ve musiki sesi uzayıp insanı sarar. Dıştaki köşkler altın"
+" ve yeşimle parlar, konuklar dolup taşar. İçeride ince tüller, çiçek "
+"duvarları ve bulutlarla ayrılmış sessiz odalar, sıcak su kaynakları ve hayal"
+" havuzları vardır. Yollar bile insanı bilerek şaşırtıyor gibidir. Her yer "
+"yumuşak ve gösterişlidir ama insan ziyafete mi geldiğini, düşe mi daldığını,"
+" yoksa daha derin bir yetişim alanına mı girdiğini bilemez."
+
+#. sect_region.csv: SECT_REGION_406_NAME
+msgid "SECT_REGION_406_NAME"
+msgstr "Altın Eriten Mağara"
+
+#. sect_region.csv: SECT_REGION_407_DESC
+msgid "SECT_REGION_407_DESC"
+msgstr ""
+"Kurtuluş Adası, Fırtına Denizi'nin tam ortasında tek başına durur. Adanın "
+"dışında dev dalgalar göğe yükselir, şimşekler çakar, içeride ise çan sesi ve"
+" Buda ışığı donmuş gibi bir dinginlik yaratır. Elmas Kule adanın "
+"ortasındadır. Çevresinde tapınak salonları, taş basamaklar, deniz yarındaki "
+"çile kürsüleri ve kıyı iskelesi vardır. Kulenin tepesindeki altın çanlar "
+"deniz rüzgârıyla uzun uzun çalar, kabaran fırtınayı azar azar yatıştırır. "
+"Sabah sisi dağılınca altın ışık kara kayalıklara ve soluk salonlara düşer, "
+"bütün ada öfkeli denizden yükselmiş, kötülüğü bastıran bir mühür gibi "
+"görünür."
+
+#. sect_region.csv: SECT_REGION_407_NAME
+msgid "SECT_REGION_407_NAME"
+msgstr "Kurtuluş Adası"
+
+#. sect_region.csv: SECT_REGION_408_DESC
+msgid "SECT_REGION_408_DESC"
+msgstr ""
+"Karanlık Gölge Bataklığı yıl boyu gün ışığı görmez. Zehirli sis, çürük su ve"
+" birbirine dolanmış yaşlı ağaçlar her yeri sımsıkı kapatır. Dışarıdan gelen,"
+" çoğu zaman daha dağ kapısını görmeden her yandaki gölgelerin gözüne "
+"takılır. Asıl üs yerde toplanmış değildir. Ağaç tepelerinde gizli kuleler ve"
+" asma köprüler saklıdır, çamurun altında ise gizli geçitler, gizli odalar ve"
+" girişini zehirli buğunun örttüğü noktalar vardır. Burada açık, bütün bir "
+"görüş yok gibidir. Yalnızca bir parlayıp bir sönen soğuk fenerler, "
+"sürüklenen sis ve ayak seslerini her an yutabilecek kara su vardır."
+
+#. sect_region.csv: SECT_REGION_408_NAME
+msgid "SECT_REGION_408_NAME"
+msgstr "Karanlık Gölge Bataklığı"
+
+#. sect_region.csv: SECT_REGION_409_DESC
+msgid "SECT_REGION_409_DESC"
+msgstr ""
+"Bol Hazine Yüzen Adaları tek bir ada değil, irili ufaklı yüzen adalardan "
+"oluşur. Adalar dev zincirler, bulut köprüleri ve uçan gemi yollarıyla "
+"birbirine bağlanıp gökte asılı bir ölümsüzler şehri kurar. En dışta gelen "
+"gideni bitmeyen bulut gemisi limanı ve yük alanları, ortada ticaret "
+"sokakları, müzayede evleri ve çarşılar vardır. Yükseklerde ise gün boyu ocak"
+" ateşi fışkırtan alet dövme kuleleri dikilir. Gece olunca ışıklar zincirler "
+"ve gök köprüleri boyunca bulutların derinine kadar uzanır. Bütün diyar göğe "
+"serilmiş altından bir ticaret ağına benzer. Hep gürültülüdür, hep işler."
+
+#. sect_region.csv: SECT_REGION_409_NAME
+msgid "SECT_REGION_409_NAME"
+msgstr "Bol Hazine Yüzen Adaları"
+
+#. sect_region.csv: SECT_REGION_410_DESC
+msgid "SECT_REGION_410_DESC"
+msgstr ""
+"Yankı Vadisi'nin iki yanında yüksek kayalıklar içe doğru daralır, sayısız "
+"yankı oyuğu ve tınlayan yarık kendiliğinden oluşmuştur. Guqin'in tek bir "
+"teline dokunsan sesi vadide uzun süre döner, dağılmaz. Köşkler, su kıyısı "
+"çardakları, qin kuleleri ve uzun koridorlar dağın yamacına sıralanır, dere "
+"köşklerin içinden akar. Dışarıdan ölümsüzlerin bağ evi gibi zariftir. Ama "
+"dikkatle dinleyince saçaktan geçen rüzgârın da havuza düşen damlanın da "
+"ritmini görünmez bir elin yeniden düzenlediği anlaşılır. En tehlikeli an "
+"vadinin musikiyle dolduğu an değil, birden sessizleştiği andır. O zaman "
+"sıradaki yankının nereden düşeceği bilinmez."
+
+#. sect_region.csv: SECT_REGION_410_NAME
+msgid "SECT_REGION_410_NAME"
+msgstr "Yankı Vadisi"
+
+#. sect_region.csv: SECT_REGION_411_DESC
+msgid "SECT_REGION_411_DESC"
+msgstr ""
+"Yitik İz Göğü dışarıdan tek başına bir doruktur. Ama dağ kapısından "
+"gerçekten girince köşklerin, basamakların, asma köprülerin ve dağ yollarının"
+" kat kat katlanmış mekânın içine yerleştirildiği görülür. Aynı yol, öndeyken"
+" ve dönüp bakınca bambaşka görünebilir. Yamaçta dizilim desenleriyle kaplı "
+"meydanlar, havada asılı köprüler ve bir görünüp bir kaybolan köşkler vardır."
+" Yerde arada bir akan ışık gibi desenler yanar, sanki bütün dağ ağır ağır "
+"düşünüyordur. Burada sabit bir yön duygusu yoktur, manzaranın kendisi dağ "
+"kapısının bir parçasıdır. Gelen, her adımda başka bir dünyaya giriyor gibi "
+"olur."
+
+#. sect_region.csv: SECT_REGION_411_NAME
+msgid "SECT_REGION_411_NAME"
+msgstr "Yitik İz Göğü"
+
+#. sect_region.csv: SECT_REGION_412_DESC
+msgid "SECT_REGION_412_DESC"
+msgstr ""
+"Kutup Işığı Göğü, en kuzeyin bitmeyen gecesinin derinlerindedir. Dışarıdaki "
+"buz ovası uzun ve sessizdir, yalnızca bu saray şehri yıl boyu akan kutup "
+"ışığıyla gündüz gibi aydınlanır. Yüksek buz duvarlar, kara demir kapılar, "
+"buz köprüler ve talim alanı ışık perdesinin altında soğuk soğuk parlar. "
+"Sarayın derinindeki kutsal ateş sunağı da bütün o soğuğa hiç sönmeyen sıcak "
+"bir kızıllık verir. Buranın en etkileyici yanı görkemi değil, buzla ateşin, "
+"durgunlukla ışığın bir arada durduğu o düzendir. Sanki şehrin kendisi ayazın"
+" içinde uzun uzun yanan bir ışık topudur."
+
+#. sect_region.csv: SECT_REGION_412_NAME
+msgid "SECT_REGION_412_NAME"
+msgstr "Kutup Işığı Göğü"
+
+#. sect_region.csv: SECT_REGION_413_DESC
+msgid "SECT_REGION_413_DESC"
+msgstr ""
+"Bilgeler Ormanı, orta diyarda ruh damarlarının kesiştiği yerdedir. Yaşlı "
+"ağaçlar göğe uzanır, dikilitaşlar her yana dağılır, ders salonları, "
+"kitaplıklar ve su kıyısındaki küçük avlular ağaç gölgelerine saklanır. "
+"Burada yürürken sık sık yaprak kaplı taş yollardan ve eski yazılarla dolu "
+"revaklardan geçilir. Gündüz okuma sesleri orman rüzgârıyla uzaklara gider, "
+"gece dikilitaşların yazısı ay altında hafifçe ışır, ağaç gölgeleri ve "
+"saçaklar iyice sessizleşir. Kapalı bir tarikattan çok, durmadan büyüyen bir "
+"okula benzer. Havasında bile kâğıt, mürekkep, ot ve ağaç kokusuyla yılların "
+"biriktirdiği bir duruluk vardır."
+
+#. sect_region.csv: SECT_REGION_413_NAME
+msgid "SECT_REGION_413_NAME"
+msgstr "Bilgeler Ormanı"
+
+#. sect_region.csv: SECT_REGION_414_DESC
+msgid "SECT_REGION_414_DESC"
+msgstr ""
+"Asura Kan Havuzu'nun bulunduğu dağ baştan başa koyu kızıldır, kaya "
+"çatlaklarından sık sık kan renginde sis ve sıcak hava yükselir. Dağın bağrı "
+"oyulup yeraltında dev kan havuzlarına, üst üste binen salonlara ve kurban "
+"alanlarına çevrilmiştir. Zincir köprüler kan ırmağını aşar, taş basamaklar "
+"kızıl ışıkla aydınlanan dövüş kürsülerine, kemik mağaralarına ve sunaklara "
+"iner. Derine indikçe pas, ilaç ve nemli kan kokusu ağırlaşır. Bütün diyar "
+"ağır ağır soluyan azgın bir canavara benzer. Yer yüzü onun sessiz kabuğudur,"
+" asıl tehlike hep daha derinde saklıdır."
+
+#. sect_region.csv: SECT_REGION_414_NAME
+msgid "SECT_REGION_414_NAME"
+msgstr "Asura Kan Havuzu"
+
+#. technique.csv: 最基础的法术，凝聚火炎伤敌，简单实用。...
+msgid "TECHNIQUE_10_DESC"
+msgstr "En temel büyü. Alevi toplayıp düşmana vurur, basit ve kullanışlıdır."
+
+#. technique.csv: 火灵诀
+msgid "TECHNIQUE_10_NAME"
+msgstr "Ateş Ruhu Formülü"
+
+#. technique.csv: 纯阳之气，刚猛无铸，克制阴邪。...
+msgid "TECHNIQUE_11_DESC"
+msgstr ""
+"Saf Yang Qi'si. Serttir, durdurulamaz, karanlık ve kötücül olanı bastırır."
+
+#. technique.csv: 纯阳真功
+msgid "TECHNIQUE_11_NAME"
+msgstr "Saf Yang Gerçek Sanatı"
+
+#. technique.csv: 力能扛鼎，气力悠长，如下山猛虎。...
+msgid "TECHNIQUE_13_DESC"
+msgstr "Kazan kaldıracak güç, bitmeyen bir soluk. Dağdan inen kaplan gibi."
+
+#. technique.csv: 搬山诀
+msgid "TECHNIQUE_13_NAME"
+msgstr "Dağ Taşıma Formülü"
+
+#. technique.csv: 不动如山，动如雷震，佛门护法神功。...
+msgid "TECHNIQUE_14_DESC"
+msgstr ""
+"Dururken dağ gibi kıpırtısız, hareket edince gök gürültüsü gibi. Budistlerin"
+" koruyucu sanatı."
+
+#. technique.csv: 不动明王诀
+msgid "TECHNIQUE_14_NAME"
+msgstr "Sarsılmaz Bilge Kral Formülü"
+
+#. technique.csv: 心若冰清，天塌不惊，凝神静气。...
+msgid "TECHNIQUE_16_DESC"
+msgstr ""
+"Gönül buz gibi duruysa gök çökse irkilmez. Zihni toplar, soluğu "
+"dinginleştirir."
+
+#. technique.csv: 凝神冰心诀
+msgid "TECHNIQUE_16_NAME"
+msgstr "Buz Gönül Formülü"
+
+#. technique.csv: 寒气透骨，冻结经脉，阴狠霸道。...
+msgid "TECHNIQUE_17_DESC"
+msgstr "Soğuk Qi kemiğe işler, damarları dondurur. Sinsi ve ezicidir."
+
+#. technique.csv: 玄冰劲
+msgid "TECHNIQUE_17_NAME"
+msgstr "Kara Buz Kudreti"
+
+#. technique.csv: 身法灵动，变幻莫测，逃跑一流。...
+msgid "TECHNIQUE_19_DESC"
+msgstr ""
+"Çevik, durmadan değişen, önceden kestirilemeyen bir hareket sanatı. Kaçmakta"
+" üstüne yoktur."
+
+#. technique.csv: 流云百变身
+msgid "TECHNIQUE_19_NAME"
+msgstr "Akan Bulutun Yüz Dönüşümü"
+
+#. technique.csv: 佛门护教神功，浑身坚若金石，寻常兵刃难伤。
+msgid "TECHNIQUE_1_DESC"
+msgstr ""
+"Budistlerin inancı koruyan sanatı. Bütün beden metal ve taş gibi sertleşir, "
+"sıradan silahlar işlemez."
+
+#. technique.csv: 混元金身
+msgid "TECHNIQUE_1_NAME"
+msgstr "İlksel Altın Beden"
+
+#. technique.csv: 借力腾空，左脚踩右脚，直上青云九霄。
+msgid "TECHNIQUE_20_DESC"
+msgstr ""
+"Güç alıp havalanır. Sol ayağıyla sağ ayağına basıp dokuz kat göğe yükselir."
+
+#. technique.csv: 踏云步
+msgid "TECHNIQUE_20_NAME"
+msgstr "Bulut Basan Adım"
+
+#. technique.csv: 收敛气息，如枯木死灰，令人难以察觉。...
+msgid "TECHNIQUE_22_DESC"
+msgstr ""
+"Soluğu ve Qi'yi saklar. Kuru ağaç, soğumuş kül gibi fark edilmez kılar."
+
+#. technique.csv: 敛息术
+msgid "TECHNIQUE_22_NAME"
+msgstr "Soluk Gizleme Sanatı"
+
+#. technique.csv: 如鬼魅般难以捉摸，步法诡异，令人眼花缭乱。
+msgid "TECHNIQUE_23_DESC"
+msgstr "Hayalet gibi ele geçmez. Tuhaf adımları göz kamaştırır."
+
+#. technique.csv: 幻影迷踪步
+msgid "TECHNIQUE_23_NAME"
+msgstr "Hayalet İz Adımı"
+
+#. technique.csv: 道家正宗法术，掌心发雷，震慑妖邪。...
+msgid "TECHNIQUE_25_DESC"
+msgstr ""
+"Daocuların has büyüsü. Avuçtan yıldırım çıkar, iblisleri ve kötülüğü "
+"yıldırır."
+
+#. technique.csv: 掌心雷
+msgid "TECHNIQUE_25_NAME"
+msgstr "Avuç Yıldırımı"
+
+#. technique.csv: 役使五行之雷，刚猛霸道，无坚不摧。...
+msgid "TECHNIQUE_26_DESC"
+msgstr ""
+"Beş elementin yıldırımlarına hükmeder. Serttir, ezicidir, kıramayacağı şey "
+"yoktur."
+
+#. technique.csv: 五雷正法
+msgid "TECHNIQUE_26_NAME"
+msgstr "Beş Yıldırımın Hak Yolu"
+
+#. technique.csv: 燃烧精血，短暂爆发实力，事后虚弱。...
+msgid "TECHNIQUE_28_DESC"
+msgstr ""
+"Öz kanını yakıp gücünü kısa süreliğine patlatır, sonrasında güçsüz bırakır."
+
+#. technique.csv: 燃血爆元术
+msgid "TECHNIQUE_28_NAME"
+msgstr "Kan Yakan Öz Patlaması"
+
+#. technique.csv: 强行吸取他人灵力为己用，霸道异常，常有反噬风险。
+msgid "TECHNIQUE_29_DESC"
+msgstr ""
+"Başkasının ruh gücünü zorla emip kendine katar. Olağanüstü ezicidir, ama "
+"çoğu zaman geri tepme tehlikesi taşır."
+
+#. technique.csv: 吞灵归元功
+msgid "TECHNIQUE_29_NAME"
+msgstr "Ruh Yutan Kaynağa Dönüş Sanatı"
+
+#. technique.csv: 运气成钟，护持周身，反震外力。...
+msgid "TECHNIQUE_2_DESC"
+msgstr ""
+"Qi'yi çan biçiminde toplayıp bedeni korur, dışarıdan gelen gücü geri "
+"yansıtır."
+
+#. technique.csv: 金钟罩
+msgid "TECHNIQUE_2_NAME"
+msgstr "Altın Çan Kalkanı"
+
+#. technique.csv: 一剑枯荣，斩尽日月星辰，乃剑道至高境界。
+msgid "TECHNIQUE_30_DESC"
+msgstr ""
+"Tek kılıçla soldurur, tek kılıçla yeşertir. Güneşi, ayı, yıldızları biçer. "
+"Kılıç yolunun en yüksek basamağıdır."
+
+#. technique.csv: 斩星枯荣剑
+msgid "TECHNIQUE_30_NAME"
+msgstr "Yıldız Biçen Kılıç"
+
+#. technique.csv: 引九天雷霆入剑，煌煌天威，荡尽群魔。...
+msgid "TECHNIQUE_31_DESC"
+msgstr ""
+"Dokuz kat göğün yıldırımını kılıca indirir. Göğün görkemiyle bütün iblisleri"
+" silip süpürür."
+
+#. technique.csv: 九霄御雷术
+msgid "TECHNIQUE_31_NAME"
+msgstr "Dokuz Göğün Yıldırım Sanatı"
+
+#. technique.csv: 君不见沧浪之水天上来，奔流到海不复回。...
+msgid "TECHNIQUE_32_DESC"
+msgstr ""
+"Görmez misin, dalgalı sular gökten iner, denize koşar da bir daha dönmez."
+
+#. technique.csv: 沧浪剑意
+msgid "TECHNIQUE_32_NAME"
+msgstr "Dalgalı Su Kılıç Niyeti"
+
+#. technique.csv: 上古木系至高功法，生生不息，枯木逢春。
+msgid "TECHNIQUE_33_DESC"
+msgstr ""
+"Eski çağdan kalma, Ağaç elementinin en yüce tekniği. Yaşam durmadan "
+"yenilenir, kuru ağaç yeniden bahara kavuşur."
+
+#. technique.csv: 乙木长生诀
+msgid "TECHNIQUE_33_NAME"
+msgstr "Yi Ağacı Uzun Ömür Formülü"
+
+#. technique.csv: 以气引神，力若龙象，举手投足，镇压诸邪。
+msgid "TECHNIQUE_34_DESC"
+msgstr ""
+"Qi ile ruhu yönlendirir. Gücü ejderha ve fil gibidir, her hareketi kötülüğü "
+"ezer."
+
+#. technique.csv: 龙象镇魔功
+msgid "TECHNIQUE_34_NAME"
+msgstr "Ejderha ve Fil İblis Bastırma Sanatı"
+
+#. technique.csv: 入海为鱼，扶摇为鸟。阴阳变化，极速与吞噬并存。
+msgid "TECHNIQUE_35_DESC"
+msgstr ""
+"Denize dalınca balık, göğe yükselince kuş olur. Yin ve Yang dönüşür, hız ile"
+" yutuş bir arada yaşar."
+
+#. technique.csv: 垂天阴阳翼
+msgid "TECHNIQUE_35_NAME"
+msgstr "Göğü Örten Yin Yang Kanatları"
+
+#. technique.csv: 以无限空间证道，掌控虚空，先天立于不败之地。
+msgid "TECHNIQUE_36_DESC"
+msgstr ""
+"Dao'yu sonsuz mekânla kanıtlar. Boşluğa hükmeder, daha baştan yenilmezdir."
+
+#. technique.csv: 太虚行者录
+msgid "TECHNIQUE_36_NAME"
+msgstr "Yüce Boşluk Gezgininin Kaydı"
+
+#. technique.csv: 太上忘情，非无情，乃忘情。至公至正，威力...
+msgid "TECHNIQUE_37_DESC"
+msgstr ""
+"En yüce olan duyguyu unutur. Duygusuzluk değil, duyguyu aşmaktır. Tam bir "
+"adalet, sınırsız bir güç."
+
+#. technique.csv: 太上忘情篇
+msgid "TECHNIQUE_37_NAME"
+msgstr "Yüce Duyguyu Unutma Kitabı"
+
+#. technique.csv: 乘天地之正，而御六气之辩，以游无穷。...
+msgid "TECHNIQUE_38_DESC"
+msgstr ""
+"Göğün ve yerin doğruluğuna biner, altı Qi'nin değişimini dizginler, "
+"sonsuzlukta gezinir."
+
+#. technique.csv: 逍遥游
+msgid "TECHNIQUE_38_NAME"
+msgstr "Kaygısız Gezinti"
+
+#. technique.csv: 吞噬万千体质本源，以后天返先天，铸就混沌之躯。
+msgid "TECHNIQUE_39_DESC"
+msgstr ""
+"On binlerce bedenin özünü yutar, sonradan kazanılanı doğuştan olana çevirir,"
+" Kaos Bedeni'ni döver."
+
+#. technique.csv: 混沌噬灵诀
+msgid "TECHNIQUE_39_NAME"
+msgstr "Kaos Ruh Yutma Formülü"
+
+#. technique.csv: 魔门至高宝典，包罗万象，直指破碎虚空之境。
+msgid "TECHNIQUE_40_DESC"
+msgstr ""
+"Kötü yolun en yüce kitabı. Her şeyi içine alır, doğruca boşluğu parçalama "
+"basamağını gösterir."
+
+#. technique.csv: 罗刹魔典
+msgid "TECHNIQUE_40_NAME"
+msgstr "Rakşasa İblis Kitabı"
+
+#. technique.csv: 血海不枯，真身不死。演化亿万血神子...
+msgid "TECHNIQUE_41_DESC"
+msgstr ""
+"Kan denizi kurumadıkça gerçek beden ölmez. Yüz milyonlarca kan tanrısı "
+"evladı doğurur."
+
+#. technique.csv: 血海不灭经
+msgid "TECHNIQUE_41_NAME"
+msgstr "Kan Denizinin Yok Edilmez Kutsal Kitabı"
+
+#. technique.csv: 通过吞噬天地异火进化功法，潜力无限，号令万火...
+msgid "TECHNIQUE_42_DESC"
+msgstr ""
+"Göğün ve yerin olağanüstü alevlerini yuttukça gelişir. Sınırı yoktur, bütün "
+"ateşlere söz geçirir."
+
+#. technique.csv: 九转火源经
+msgid "TECHNIQUE_42_NAME"
+msgstr "Dokuz Dönüşlü Ateş Kaynağı Kitabı"
+
+#. technique.csv: 以天地为炉鼎，种魔种，夺天地造化，死中求生。
+msgid "TECHNIQUE_43_DESC"
+msgstr ""
+"Göğü ve yeri kazan yapar, iblis tohumu eker, evrenin yaratma gücünü çalar, "
+"ölümün içinde yaşam arar."
+
+#. technique.csv: 种魔夺天诀
+msgid "TECHNIQUE_43_NAME"
+msgstr "İblis Eken Gök Çalan Formül"
+
+#. technique.csv: 专修神识，能分心多用，操控万千法器傀儡。...
+msgid "TECHNIQUE_44_DESC"
+msgstr ""
+"Yalnızca ruh algısını geliştirir. Dikkatini bölüp on binlerce hazineyi ve "
+"kuklayı aynı anda yönetir."
+
+#. technique.csv: 千念分神术
+msgid "TECHNIQUE_44_NAME"
+msgstr "Bin Düşünceye Bölünen Ruh Sanatı"
+
+#. technique.csv: 阴阳大道，极乐飞升。双修之至高法门。...
+msgid "TECHNIQUE_45_DESC"
+msgstr ""
+"Yin ve Yang'ın büyük Dao'su, sonsuz hazla göğe yükseliş. Çift yetişimin en "
+"yüce yolu."
+
+#. technique.csv: 大乐赋
+msgid "TECHNIQUE_45_NAME"
+msgstr "Büyük Haz Şiiri"
+
+#. technique.csv: 域外天魔之舞，勾魂摄魄，乱人心智。...
+msgid "TECHNIQUE_46_DESC"
+msgstr ""
+"Dış âlem iblislerinin dansı. Canı ve ruhu ele geçirir, aklı bulandırır."
+
+#. technique.csv: 天魔舞
+msgid "TECHNIQUE_46_NAME"
+msgstr "Göksel İblis Dansı"
+
+#. technique.csv: 体迅飞凫，飘忽若神，动无常则，若危若安。
+msgid "TECHNIQUE_47_DESC"
+msgstr ""
+"Bedeni uçan ördekten hızlı, süzülüşü tanrısal. Hareketi kural tanımaz, "
+"düşecek gibi görünür ama güvendedir."
+
+#. technique.csv: 烟波渺步
+msgid "TECHNIQUE_47_NAME"
+msgstr "Sisli Dalga Adımı"
+
+#. technique.csv: 神魂不灭，超脱彼岸。修成无量法身，万劫不磨。
+msgid "TECHNIQUE_48_DESC"
+msgstr ""
+"Ruh sönmez, öte kıyıya geçer. Ölçüsüz Dharma bedenini kazanan, on bin "
+"felakette aşınmaz."
+
+#. technique.csv: 无量寂灭经
+msgid "TECHNIQUE_48_NAME"
+msgstr "Ölçüsüz Nirvana Kitabı"
+
+#. technique.csv: 佛门护法金刚之怒，如雷霆万钧，震慑一切邪魔，荡涤世间污秽。
+msgid "TECHNIQUE_49_DESC"
+msgstr ""
+"Budizm'in koruyucu Vajra'sının öfkesi. Yıldırım gibi iner, bütün iblisleri "
+"titretir, dünyanın kirini yıkar."
+
+#. technique.csv: 大威德金刚雷
+msgid "TECHNIQUE_49_NAME"
+msgstr "Yamantaka Vajra Yıldırımı"
+
+#. technique.csv: 木系基础功法，气息绵长，有驻颜延寿之效。
+msgid "TECHNIQUE_4_DESC"
+msgstr ""
+"Ağaç elementinin temel tekniği. Soluğu uzatır, gençliği korur, ömrü artırır."
+
+#. technique.csv: 青元长生功
+msgid "TECHNIQUE_4_NAME"
+msgstr "Yeşil Öz Uzun Ömür Sanatı"
+
+#. technique.csv: 唵嘛呢叭咪吽。佛门至高咒语，蕴含无尽愿力，能净化世间一切罪业与灾厄。
+msgid "TECHNIQUE_50_DESC"
+msgstr ""
+"Om Mani Padme Hum. Budizm'in en yüce mantrası. Bitmeyen bir adak gücü taşır,"
+" dünyanın bütün günahını ve felaketini arıtabilir."
+
+#. technique.csv: 六字大明咒
+msgid "TECHNIQUE_50_NAME"
+msgstr "Altı Heceli Büyük Mantra"
+
+#. technique.csv: 阴损毒辣，专破内家真气，触之即死。...
+msgid "TECHNIQUE_51_DESC"
+msgstr ""
+"Sinsi ve zalimdir. İç yetişimin gerçek Qi'sini bozar, dokunduğunu öldürür."
+
+#. technique.csv: 幽冥玄阴爪
+msgid "TECHNIQUE_51_NAME"
+msgstr "Öte Dünya Kara Yin Pençesi"
+
+#. technique.csv: 身化雷霆，瞬息千里，原地只留残影重重。
+msgid "TECHNIQUE_52_DESC"
+msgstr ""
+"Beden yıldırıma döner, göz açıp kapayana dek bin li gider. Geride yalnızca "
+"üst üste gölgeler kalır."
+
+#. technique.csv: 雷影瞬遁
+msgid "TECHNIQUE_52_NAME"
+msgstr "Yıldırım Gölgesi Kaçışı"
+
+#. technique.csv: 以自身为皮，鲜血为墨。修炼者必先历经剥皮噬血之苦。
+msgid "TECHNIQUE_53_DESC"
+msgstr ""
+"Kendi derini kâğıt, kanını mürekkep yaparsın. Bu yolu tutan önce derisinin "
+"yüzülmesine ve kanının yutulmasına katlanır."
+
+#. technique.csv: 修罗血煞功
+msgid "TECHNIQUE_53_NAME"
+msgstr "Asura Kan Sanatı"
+
+#. technique.csv: 炼器极致，化腐朽为神奇，万物皆可随心炼化。
+msgid "TECHNIQUE_54_DESC"
+msgstr ""
+"Hazine dövmenin doruğu. Çürüğü mucizeye çevirir, her şeyi gönlünce döver."
+
+#. technique.csv: 天工造物诀
+msgid "TECHNIQUE_54_NAME"
+msgstr "Göğün Eliyle Yaratma Formülü"
+
+#. technique.csv: 引周天星力，演化宇宙洪荒，攻防一体。...
+msgid "TECHNIQUE_55_DESC"
+msgstr ""
+"Bütün göğün yıldız gücünü çeker, evrenin ilk halini canlandırır. Saldırı ile"
+" savunma birdir."
+
+#. technique.csv: 万星飞仙阵
+msgid "TECHNIQUE_55_NAME"
+msgstr "On Bin Yıldız Uçan Ölümsüz Dizilimi"
+
+#. technique.csv: 化作一道流金遁光，瞬息万里，乃逃生赶路之绝学。
+msgid "TECHNIQUE_56_DESC"
+msgstr ""
+"Akan altın bir ışığa dönüşüp göz açıp kapayana dek on bin li gider. Kaçmanın"
+" ve yol almanın eşsiz sanatı."
+
+#. technique.csv: 金光遁法
+msgid "TECHNIQUE_56_NAME"
+msgstr "Altın Işık Kaçış Yolu"
+
+#. technique.csv: 天地有正气，杂然赋流形。养胸中浩然之气，诸邪不侵，万法不破。
+msgid "TECHNIQUE_57_DESC"
+msgstr ""
+"Gökte ve yerde doğruluk Qi'si vardır, karışıp türlü biçimlere bürünür. "
+"Göğsünde onu büyüten kişiye kötülük sokulamaz, hiçbir büyü onu yıkamaz."
+
+#. technique.csv: 浩然正气歌
+msgid "TECHNIQUE_57_NAME"
+msgstr "Yüce Doğruluk Ezgisi"
+
+#. technique.csv: 笔落惊风雨，诗成泣鬼神。以圣人之言判春秋功过，一字千金。
+msgid "TECHNIQUE_58_DESC"
+msgstr ""
+"Fırça inince yel ve yağmur irkilir, şiir bitince hayaletler ve tanrılar "
+"ağlar. Tarihin hayrını ve suçunu ermişlerin sözüyle tartar, bir sözü bin "
+"altına bedeldir."
+
+#. technique.csv: 春秋笔法
+msgid "TECHNIQUE_58_NAME"
+msgstr "İlkbahar ve Güz Kalemi"
+
+#. technique.csv: 口含天宪，言出法随。以圣贤之语调动天地规则，令行禁止，莫敢不从。
+msgid "TECHNIQUE_59_DESC"
+msgstr ""
+"Göğün yasası ağzındadır, söylediği olur. Ermişlerin sözüyle göğün ve yerin "
+"kurallarını harekete geçirir. Buyurursa yapılır, yasaklarsa durulur, karşı "
+"gelmeye kimse cesaret edemez."
+
+#. technique.csv: 言出法随
+msgid "TECHNIQUE_59_NAME"
+msgstr "Söz Yasadır"
+
+#. technique.csv: 汲取天地草木精气，生机浩荡，万木臣服。
+msgid "TECHNIQUE_5_DESC"
+msgstr ""
+"Gökteki ve yerdeki bitkilerin özünü çeker. Yaşam gücü taşar, bütün ağaçlar "
+"boyun eğer."
+
+#. technique.csv: 太乙青木气
+msgid "TECHNIQUE_5_NAME"
+msgstr "Taiyi Yeşil Ağaç Qi'si"
+
+#. technique.csv: Draws the purple qi of the rising sun to temper the skin...
+msgid "TECHNIQUE_60_DESC"
+msgstr ""
+"Doğan güneşin mor Qi'sini çekip deriyi döver. Beden ısınır, kan ve Qi dolar."
+
+#. technique.csv: Sun Tempering Art
+msgid "TECHNIQUE_60_NAME"
+msgstr "Doğan Güneş Beden Dövme Sanatı"
+
+#. technique.csv: Body like glazed glass...
+msgid "TECHNIQUE_61_DESC"
+msgstr ""
+"Beden sırlı cam gibidir, içi dışı duru. Kötülük sokulamaz, hiçbir şey onu "
+"kıramaz."
+
+#. technique.csv: Radiant Glass Body
+msgid "TECHNIQUE_61_NAME"
+msgstr "Kutsal Işık Cam Bedeni"
+
+#. technique.csv: The supreme technique of the Eternal Bright Palace...
+msgid "TECHNIQUE_62_DESC"
+msgstr ""
+"Sönmez Işık Sarayı'nın eşsiz sanatı. Beden ermişliğe varır, altın gövde "
+"sönmez, ışığı çağlar boyu parlar."
+
+#. technique.csv: Great Bright Golden Body
+msgid "TECHNIQUE_62_NAME"
+msgstr "Büyük Aydınlık Altın Beden"
+
+#. technique.csv: 上善若水，水利万物而不争，绵柔醇厚。...
+msgid "TECHNIQUE_7_DESC"
+msgstr ""
+"En yüce iyilik su gibidir. Su her şeye yarar ama hiçbir şeyle çekişmez. "
+"Yumuşak ve doludur."
+
+#. technique.csv: 若水诀
+msgid "TECHNIQUE_7_NAME"
+msgstr "Su Gibi Formülü"
+
+#. technique.csv: 驾驭滔滔黑水，重若千钧，拳意如深海暗流。
+msgid "TECHNIQUE_8_DESC"
+msgstr ""
+"Coşkun kara suya hükmeder. Bin jun ağırlığındadır, yumruğun niyeti derin "
+"denizin dip akıntısı gibidir."
+
+#. technique.csv: 北冥玄水拳
+msgid "TECHNIQUE_8_NAME"
+msgstr "Kuzey Karanlığı Kara Su Yumruğu"
+
+#. weapon.csv: 市井铁匠铺打造的铁剑，勉强能用。...
+msgid "WEAPON_1001_DESC"
+msgstr "Çarşıdaki demircinin dövdüğü demir kılıç, idare eder."
+
+#. weapon.csv: 练气剑
+msgid "WEAPON_1001_NAME"
+msgstr "Qi Arıtma Kılıcı"
+
+#. weapon.csv: 厚背砍刀，寻常武夫的最爱。...
+msgid "WEAPON_1002_DESC"
+msgstr "Kalın sırtlı pala, sıradan dövüşçülerin gözdesi."
+
+#. weapon.csv: 练气刀
+msgid "WEAPON_1002_NAME"
+msgstr "Qi Arıtma Palası"
+
+#. weapon.csv: 白蜡杆制成，枪头挂着红缨。...
+msgid "WEAPON_1003_DESC"
+msgstr "Sapı ak dişbudaktan, ucunda kırmızı bir püskül asılı."
+
+#. weapon.csv: 练气枪
+msgid "WEAPON_1003_NAME"
+msgstr "Qi Arıtma Mızrağı"
+
+#. weapon.csv: 普通的硬木棍，长与眉齐。...
+msgid "WEAPON_1004_DESC"
+msgstr "Kaş hizasına gelen, sert ağaçtan sıradan bir sopa."
+
+#. weapon.csv: 练气棍
+msgid "WEAPON_1004_NAME"
+msgstr "Qi Arıtma Sopası"
+
+#. weapon.csv: 文人雅士常用的折扇，附庸风雅。...
+msgid "WEAPON_1005_DESC"
+msgstr ""
+"Okumuşların elinden düşürmediği katlanır yelpaze, biraz da gösteriş için."
+
+#. weapon.csv: 练气扇
+msgid "WEAPON_1005_NAME"
+msgstr "Qi Arıtma Yelpazesi"
+
+#. weapon.csv: 普通的皮鞭，多用于赶车或刑罚。...
+msgid "WEAPON_1006_DESC"
+msgstr "Sıradan deri kırbaç, çoğunlukla araba sürmeye ya da cezaya yarar."
+
+#. weapon.csv: 练气鞭
+msgid "WEAPON_1006_NAME"
+msgstr "Qi Arıtma Kırbacı"
+
+#. weapon.csv: 桐木制成的古琴，音色尚可。...
+msgid "WEAPON_1007_DESC"
+msgstr "Paulovnya ağacından yapılmış bir guqin, sesi fena değil."
+
+#. weapon.csv: 练气琴
+msgid "WEAPON_1007_NAME"
+msgstr "Qi Arıtma Guqini"
+
+#. weapon.csv: 紫竹削制，声音清脆。...
+msgid "WEAPON_1008_DESC"
+msgstr "Mor bambudan yontulmuş, sesi berrak."
+
+#. weapon.csv: 练气笛
+msgid "WEAPON_1008_NAME"
+msgstr "Qi Arıtma Flütü"
+
+#. weapon.csv: 随处可见的铁制暗器。...
+msgid "WEAPON_1009_DESC"
+msgstr "Her yerde bulunan, demirden gizli silah."
+
+#. weapon.csv: 练气暗器
+msgid "WEAPON_1009_NAME"
+msgstr "Qi Arıtma Gizli Silahı"
+
+#. weapon.csv: 剑气森寒。...
+msgid "WEAPON_1021_DESC"
+msgstr "Kılıcın Qi'si iliklere işleyen bir soğuk taşır."
+
+#. weapon.csv: 青霜剑
+msgid "WEAPON_1021_NAME"
+msgstr "Mavi Kırağı Kılıcı"
+
+#. weapon.csv: 刀光如井中映月，虚实难测。...
+msgid "WEAPON_1022_DESC"
+msgstr ""
+"Gövdesi su gibidir, ayı yansıtır ama iz bırakmaz. Gerçeği yanılsamadan "
+"ayrılmaz, rakip ne yapacağını bilemez."
+
+#. weapon.csv: 井中月
+msgid "WEAPON_1022_NAME"
+msgstr "Sudaki Ay Palası"
+
+#. weapon.csv: 枪头隐有火光，能引动凡火。...
+msgid "WEAPON_1023_DESC"
+msgstr "Ucunda belli belirsiz bir ateş parlar, sıradan ateşi tutuşturabilir."
+
+#. weapon.csv: 火尖枪
+msgid "WEAPON_1023_NAME"
+msgstr "Ateş Uçlu Mızrak"
+
+#. weapon.csv: 精铁铸造，重达千斤，力大者可用。...
+msgid "WEAPON_1024_DESC"
+msgstr ""
+"Arı demirden dökülmüş, bin jin ağırlığında. Ancak çok güçlü olan "
+"kullanabilir."
+
+#. weapon.csv: 囚龙棒
+msgid "WEAPON_1024_NAME"
+msgstr "Ejderha Hapseden Sopa"
+
+#. weapon.csv: 桃花影落飞神剑，扇面绘有桃花，暗藏杀机。...
+msgid "WEAPON_1025_DESC"
+msgstr ""
+"Yüzüne al çiçek yaprakları işlenmiş. Çiçek gölgelerinin arasına ölüm "
+"gizlidir, kimse kendini koruyamaz."
+
+#. weapon.csv: 桃花扇
+msgid "WEAPON_1025_NAME"
+msgstr "Al Çiçek Yelpazesi"
+
+#. weapon.csv: 仿品，虽无打神之能，却可伤人神魂。...
+msgid "WEAPON_1026_DESC"
+msgstr "Taklittir. Tanrıları dövmeye yetmez ama insanın ruhunu yaralar."
+
+#. weapon.csv: 打神鞭
+msgid "WEAPON_1026_NAME"
+msgstr "Tanrı Döven Kırbaç"
+
+#. weapon.csv: 琴音魔性，扰乱心智。...
+msgid "WEAPON_1027_DESC"
+msgstr "Sesi iblis gibidir, aklı karıştırır."
+
+#. weapon.csv: 天魔琴
+msgid "WEAPON_1027_NAME"
+msgstr "Göksel İblis Guqini"
+
+#. weapon.csv: 据说能以此笛操控尸傀。...
+msgid "WEAPON_1028_DESC"
+msgstr ""
+"Sesi acı acı inler. Bununla ceset kuklaları yönetilir, duyanın benzi atar."
+
+#. weapon.csv: 鬼笛陈情
+msgid "WEAPON_1028_NAME"
+msgstr "Hayalet Güden Flüt"
+
+#. weapon.csv: 细若牛毛，来去无影，防不胜防。...
+msgid "WEAPON_1029_DESC"
+msgstr "Öküz kılı kadar incedir, gelişi gidişi görünmez, ondan korunulmaz."
+
+#. weapon.csv: 无影针
+msgid "WEAPON_1029_NAME"
+msgstr "Gölgesiz İğne"
+
+#. weapon.csv: 百兽宗秘制，笛声可安抚或激怒野兽。...
+msgid "WEAPON_1030_DESC"
+msgstr ""
+"On Bin Canavar İblis Dağı'nın gizli yapımı. Sesi yaban hayvanlarını "
+"yatıştırır ya da kudurtur."
+
+#. weapon.csv: 万兽笛
+msgid "WEAPON_1030_NAME"
+msgstr "On Bin Canavar Flütü"
+
+#. weapon.csv: 刀身赤红，似渴望饮血。...
+msgid "WEAPON_1031_DESC"
+msgstr ""
+"Gövdesi kıpkırmızı, sanki kana susamış. Öldürme isteği çok ağırdır, iradesi "
+"sağlam olmayan kullanamaz."
+
+#. weapon.csv: 血饮狂刀
+msgid "WEAPON_1031_NAME"
+msgstr "Kana Susamış Pala"
+
+#. weapon.csv: 重剑无锋，大巧不工，独孤求败。...
+msgid "WEAPON_1032_DESC"
+msgstr ""
+"Gökten düşen demirden dökülmüştür. Ağır kılıcın keskin ağzı olmaz, en büyük "
+"ustalık yalınlıktır. Bütün büyüleri güçle yıkar."
+
+#. weapon.csv: 玄铁重剑
+msgid "WEAPON_1032_NAME"
+msgstr "Göktaşı Ağır Kılıcı"
+
+#. weapon.csv: 软若束带，动若灵蛇。...
+msgid "WEAPON_1033_DESC"
+msgstr ""
+"Gövdesi ipek gibi yumuşaktır. İçine Qi verilince ruh yılanı gibi kıvrılır, "
+"ne yapacağı bilinmez."
+
+#. weapon.csv: 紫薇软剑
+msgid "WEAPON_1033_NAME"
+msgstr "Ruh Yılanı Yumuşak Kılıcı"
+
+#. weapon.csv: 镇魂宗制式兵器，水火相济，困敌锁魂。...
+msgid "WEAPON_1034_DESC"
+msgstr ""
+"Ruh Bastıran Tarikat'ın standart silahı. Su ile ateşi birleştirir, düşmanı "
+"sıkıştırıp ruhunu kilitler."
+
+#. weapon.csv: 水火囚龙棍
+msgid "WEAPON_1034_NAME"
+msgstr "Su ve Ateş Ejderha Hapseden Sopa"
+
+#. weapon.csv: 成套飞剑，内蕴辟邪神雷，克制天下邪祟。...
+msgid "WEAPON_1051_DESC"
+msgstr ""
+"Takım halinde uçan kılıçlar. İçlerindeki kötülük kovan tanrısal yıldırım, "
+"dünyadaki bütün uğursuzluğu bastırır."
+
+#. weapon.csv: 青竹蜂云剑
+msgid "WEAPON_1051_NAME"
+msgstr "Göksel Yıldırım Bambu Kılıcı"
+
+#. weapon.csv: 六耳猕猴的兵器，随心变化，大小如意。...
+msgid "WEAPON_1052_DESC"
+msgstr ""
+"Altı Kulaklı Makak'ın silahı. İstendiği gibi değişir, istendiği kadar büyür "
+"ve küçülür."
+
+#. weapon.csv: 随心铁杆兵
+msgid "WEAPON_1052_NAME"
+msgstr "Gönlünce Demir Sopa"
+
+#. weapon.csv: 扇面有空中火、石中火、木中火等五火，一扇...
+msgid "WEAPON_1053_DESC"
+msgstr ""
+"Yüzünde havanın, taşın ve ağacın ateşiyle birlikte beş ateş yanar. Bir "
+"sallayışta her şeyi kül eder."
+
+#. weapon.csv: 五火七禽扇
+msgid "WEAPON_1053_NAME"
+msgstr "Beş Ateş Yedi Kuş Yelpazesi"
+
+#. weapon.csv: 杀气滔天，曾染魔神之血，枪出无回。...
+msgid "WEAPON_1054_DESC"
+msgstr ""
+"Öldürme isteği göğe taşar. Bir zamanlar iblis tanrısının kanına bulanmıştır,"
+" atıldı mı dönüşü yoktur."
+
+#. weapon.csv: 弑神枪
+msgid "WEAPON_1054_NAME"
+msgstr "Tanrı Öldüren Mızrak"
+
+#. weapon.csv: 赤锋矛，不朽盾，斩尽仙王灭九天。...
+msgid "WEAPON_1055_DESC"
+msgstr ""
+"Baştan aşağı kıpkırmızı, savaş ruhu göğe taşar. Sayısız güçlünün kanına "
+"bulanmıştır, atıldı mı pişmanlık bilmez."
+
+#. weapon.csv: 赤锋矛
+msgid "WEAPON_1055_NAME"
+msgstr "Kızıl Kan Savaş Mızrağı"
+
+#. weapon.csv: 红葫芦内藏一线毫光，有眉有目。请宝贝转身...
+msgid "WEAPON_1056_DESC"
+msgstr ""
+"Kırmızı su kabağının içinde kaşı gözü olan ince bir ışık saklıdır. \"Hazine,"
+" lütfen dön\" dendi mi ne tanrı kurtulur ne hayalet."
+
+#. weapon.csv: 斩仙飞刀
+msgid "WEAPON_1056_NAME"
+msgstr "Ölümsüz Biçen Uçan Bıçak"
+
+#. weapon.csv: 非铜非铁亦非钢，曾在须弥山下藏。利气直透...
+msgid "WEAPON_1057_DESC"
+msgstr ""
+"Ne bakırdır ne demir ne çelik, bir zamanlar Sumeru Dağı'nın altında "
+"saklıydı. Keskin Qi'si dokuz kat göğü deler."
+
+#. weapon.csv: 诛仙剑
+msgid "WEAPON_1057_NAME"
+msgstr "Ölümsüz Cezalandıran Kılıç"
+
+#. weapon.csv: 挚情之剑，一雌一雄，分则为杀，合则为情。...
+msgid "WEAPON_1058_DESC"
+msgstr ""
+"Gerçek sevdanın kılıçları, biri dişi biri erkek. Ayrılınca öldürür, "
+"birleşince sever."
+
+#. weapon.csv: 干将莫邪
+msgid "WEAPON_1058_NAME"
+msgstr "Gan Jiang ile Mo Ye"
+
+#. weapon.csv: 太阴之精叶，一扇息火，二扇生风，三扇下雨...
+msgid "WEAPON_1059_DESC"
+msgstr ""
+"Yüce Yin'in öz yaprağı. Bir sallayışta ateşi söndürür, ikincide rüzgâr "
+"estirir, üçüncüde yağmur yağdırır."
+
+#. weapon.csv: 芭蕉扇
+msgid "WEAPON_1059_NAME"
+msgstr "Palmiye Yaprağı Yelpaze"
+
+#. weapon.csv: 韦护的兵器，虽然轻灵，打在人身却重如泰山...
+msgid "WEAPON_1060_DESC"
+msgstr ""
+"Wei Hu'nun silahı. Elde hafiftir ama vurduğu yere Tai Dağı gibi çöker."
+
+#. weapon.csv: 紫金降魔杵
+msgid "WEAPON_1060_NAME"
+msgstr "Mor Altın İblis Dize Getiren Tokmak"
+
+#. weapon.csv: 刀背嵌入九个金环，挥舞时金环碰撞，声若雷...
+msgid "WEAPON_1061_DESC"
+msgstr ""
+"Sırtına dokuz altın halka takılmıştır. Savruldukça halkalar çarpışır, gök "
+"gürültüsü gibi ses çıkarıp yürek titretir."
+
+#. weapon.csv: 九环金背刀
+msgid "WEAPON_1061_NAME"
+msgstr "Dokuz Halkalı Altın Sırtlı Pala"
+
+#. weapon.csv: 通体由万年寒铁打造，枪身银白，触之冰冷刺...
+msgid "WEAPON_1062_DESC"
+msgstr ""
+"Baştan sona on bin yıllık soğuk demirden dövülmüştür. Gövdesi gümüş gibi ak,"
+" dokunuşu iliklere işleyecek kadar soğuktur."
+
+#. weapon.csv: 寒铁银枪
+msgid "WEAPON_1062_NAME"
+msgstr "Soğuk Demir Gümüş Mızrak"
+
+#. weapon.csv: 采自南海紫竹林，共七节，坚韧异常，不仅能...
+msgid "WEAPON_1063_DESC"
+msgstr ""
+"Güney Denizi'nin Mor Bambu Ormanı'ndan alınmıştır. Yedi boğumludur, "
+"olağanüstü dayanıklıdır. Düşmanı yaralar, yaoyu da bağlar."
+
+#. weapon.csv: 七节紫竹鞭
+msgid "WEAPON_1063_NAME"
+msgstr "Yedi Boğumlu Mor Bambu Kırbaç"
+
+#. weapon.csv: 白玉雕琢而成，弹奏时有金石之声，能洗涤心...
+msgid "WEAPON_1064_DESC"
+msgstr ""
+"Ak yeşimden oyulmuştur. Çalınınca metal ve taş gibi tınlar, iç şeytanları "
+"yıkayıp götürür."
+
+#. weapon.csv: 玉琵琶
+msgid "WEAPON_1064_NAME"
+msgstr "Yeşim Pipa"
+
+#. weapon.csv: 东海龙宫流出的宝物，吹奏时如闻海潮之声，...
+msgid "WEAPON_1065_DESC"
+msgstr ""
+"Derin denizin soğuk yeşiminden yapılmıştır. Üflenince engin denizde ejderha "
+"kükremiş gibi olur, dört yan titrer."
+
+#. weapon.csv: 碧海潮生笛
+msgid "WEAPON_1065_NAME"
+msgstr "Engin Deniz Ejderha Sesli Flüt"
+
+#. weapon.csv: 上古凶兵，内封白虎战魂，出鞘必饮血，不仅...
+msgid "WEAPON_1071_DESC"
+msgstr ""
+"Eski çağın uğursuz silahı, içinde Ak Kaplan'ın azgın ruhu mühürlüdür. "
+"Kınından çıktı mı kan görmeden girmez, sahibine de döner."
+
+#. weapon.csv: 虎魄
+msgid "WEAPON_1071_NAME"
+msgstr "Azgın Kaplan Uğursuz Pala"
+
+#. weapon.csv: 疑似上古天庭的柱石残片炼制，重如山岳，非...
+msgid "WEAPON_1072_DESC"
+msgstr ""
+"Eski çağdaki Göksel Saray'ın sütun parçalarından dövüldüğü sanılır. Dağ gibi"
+" ağırdır, çok büyük güç sahibi olmayan kımıldatamaz."
+
+#. weapon.csv: 擎天白玉柱
+msgid "WEAPON_1072_NAME"
+msgstr "Göğü Tutan Ak Yeşim Sütun"
+
+#. weapon.csv: 一面纯白主生，一面漆黑主死。扇动间阴阳逆...
+msgid "WEAPON_1073_DESC"
+msgstr ""
+"Bir yüzü bembeyazdır, yaşama hükmeder. Öbür yüzü kapkaradır, ölüme hükmeder."
+" Sallandıkça Yin ile Yang yer değiştirir, uzak yollar bir adıma iner."
+
+#. weapon.csv: 阴阳扇
+msgid "WEAPON_1073_NAME"
+msgstr "Yin Yang Yelpazesi"
+
+#. weapon.csv: 以上古真龙之脊骨炼制，挥动时隐有龙吟，对...
+msgid "WEAPON_1074_DESC"
+msgstr ""
+"Eski çağın gerçek ejderhasının omurgasından yapılmıştır. Savruldukça "
+"hafiften ejderha sesi gelir, alt kademedeki canlıları doğrudan ezer."
+
+#. weapon.csv: 龙骨鞭
+msgid "WEAPON_1074_NAME"
+msgstr "Ejderha Kemiği Kırbacı"
+
+#. weapon.csv: 上古十大神器之一的仿品，拥有支配万物心灵...
+msgid "WEAPON_1075_DESC"
+msgstr ""
+"Eski çağın on büyük tanrısal eşyasından birinin taklidi. Bütün canlıların "
+"gönlüne hükmeden gizemli bir gücü vardır."
+
+#. weapon.csv: 伏羲琴
+msgid "WEAPON_1075_NAME"
+msgstr "Fuxi Guqini"
+
+#. weapon.csv: 魔界至宝，笛声诡谲，能驱使魔物与凶兽为己...
+msgid "WEAPON_1076_DESC"
+msgstr ""
+"İblis âleminin en değerli hazinesi. Sesi sinsidir, iblis yaratıkları ve "
+"azgın canavarları sahibinin emrine sokar."
+
+#. weapon.csv: 唤魔笛
+msgid "WEAPON_1076_NAME"
+msgstr "İblis Çağıran Flüt"
+
+#. weapon.csv: 虽然只是暗器，但其美艳不可方物。当它绽放...
+msgid "WEAPON_1077_DESC"
+msgstr ""
+"Güzelliği anlatılmaz. Göz alıcı ışığının altında öldürücü bir niyet "
+"saklıdır."
+
+#. weapon.csv: 孔雀翎
+msgid "WEAPON_1077_NAME"
+msgstr "Yedi Renkli Tavus Tüyü"
+
+#. world_info.csv: 你有一系列可以执行的动作。要注意动作的效果、限制条件、区域和时间。
+msgid "WORLD_INFO_ACTION_DESC"
+msgstr ""
+"Yapabileceğin bir dizi eylem var. Her birinin etkisine, şartlarına, "
+"yapılabildiği bölgeye ve süresine dikkat et."
+
+msgid "WORLD_INFO_ACTION_NAME"
+msgstr "Eylem"
+
+msgid "WORLD_INFO_ACTION_TITLE"
+msgstr "Eylem"
+
+#. world_info.csv: 每隔一段不确定的时间会有神秘人组织的拍卖会，或许有好货出售。
+msgid "WORLD_INFO_AUCTION_DESC"
+msgstr ""
+"Belirsiz aralıklarla, gizemli birinin düzenlediği bir müzayede kurulur. İyi "
+"mallar çıkabilir."
+
+msgid "WORLD_INFO_AUCTION_NAME"
+msgstr "Müzayede"
+
+msgid "WORLD_INFO_AUCTION_TITLE"
+msgstr "Müzayede"
+
+#. world_info.csv: 弱肉强食，境界压制极大，高境界者对低境界者有绝对优势。若对方死亡，胜者可掠夺败者财物。
+msgid "WORLD_INFO_BATTLE_DESC"
+msgstr ""
+"Güçlü zayıfı ezer. Âlem farkı çok belirleyicidir, üst âlemdeki yetişimci alt"
+" âlemdekine ezici biçimde üstündür. Rakip ölürse kazanan onun eşyalarını "
+"alabilir."
+
+msgid "WORLD_INFO_BATTLE_NAME"
+msgstr "Dövüş"
+
+msgid "WORLD_INFO_BATTLE_TITLE"
+msgstr "Dövüş"
+
+#. world_info.csv: 修炼可以增加经验，直到到达突破前的瓶颈。突破是概率事件，突破后会进入下一个境界。
+msgid "WORLD_INFO_CULTIVATION_DESC"
+msgstr ""
+"Yetişim, bulunduğun kademede darboğaza varana kadar güç biriktirmektir. "
+"Atılım başarılı da olabilir başarısız da. Başarılı olursa bir üst kademeye "
+"geçilir, başarısız olursa bedeli olabilir."
+
+msgid "WORLD_INFO_CULTIVATION_NAME"
+msgstr "Yetişim"
+
+msgid "WORLD_INFO_CULTIVATION_TITLE"
+msgstr "Yetişim"
+
+#. world_info.csv: HP降至0以下也会死亡。
+msgid "WORLD_INFO_DEATH_DESC"
+msgstr "Canı 0'ın altına düşen de ölür."
+
+msgid "WORLD_INFO_DEATH_NAME"
+msgstr "Ölüm"
+
+msgid "WORLD_INFO_DEATH_TITLE"
+msgstr "Ölüm"
+
+#. world_info.csv: 通过兵器、辅助装备、丹药等装备，可以获得额外的属性加成，获得或小或大的增益。拥有好的装备或者服...
+msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_DESC"
+msgstr ""
+"Silahlar, yardımcı ekipman ve iksirler ek güç verir. Yüksek kademeli ekipman"
+" ve yerinde kullanılan iksir, yetişimcinin hayatta kalma ve dövüşme gücünü "
+"çok artırır."
+
+msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_NAME"
+msgstr "Ekipman ve İksir"
+
+msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_TITLE"
+msgstr "Ekipman ve İksir"
+
+#. world_info.csv: 这是一个诸多修士竞相修行，纷争四起的修仙世界。
+msgid "WORLD_INFO_INTRO_DESC"
+msgstr ""
+"Burası, sayısız yetişimcinin birbiriyle yarıştığı, her yanında çatışmaların "
+"sürdüğü bir yetişim dünyası."
+
+msgid "WORLD_INFO_INTRO_NAME"
+msgstr "Giriş"
+
+msgid "WORLD_INFO_INTRO_TITLE"
+msgstr "Giriş"
+
+#. world_info.csv: 若当前年龄达到最大寿元，会立刻死亡。突破境界可以增加最大寿元，突破失败也可能折损寿元。
+msgid "WORLD_INFO_LIFESPAN_DESC"
+msgstr ""
+"Her karakterin bir ömür sınırı vardır, ömrü tükenen ölür. Âlem atılımı "
+"çoğunlukla ömrü uzatır, başarısız bir atılım ise kısaltabilir."
+
+msgid "WORLD_INFO_LIFESPAN_NAME"
+msgstr "Ömür"
+
+msgid "WORLD_INFO_LIFESPAN_TITLE"
+msgstr "Ömür"
+
+#. world_info.csv: 道、佛、儒等根本理念，决定门牌的根脚与修行起源。
+msgid "WORLD_INFO_ORTHODOXY_DESC"
+msgstr ""
+"Her öğretinin yetişim yolu ayrıdır. Daocular Qi solur, dövüş yolundakiler "
+"bedenini sertleştirir, Budistler meditasyon yapar, Konfüçyüsçüler halkı "
+"eğitir."
+
+#. world_info.csv: 道统
+msgid "WORLD_INFO_ORTHODOXY_NAME"
+msgstr "Öğreti"
+
+#. world_info.csv: 道统
+msgid "WORLD_INFO_ORTHODOXY_TITLE"
+msgstr "Öğreti"
+
+#. world_info.csv: 修仙的境界从弱到强：练气、筑基、金丹、元婴。每个境界分前期、中期、后期。境界间差距很大。
+msgid "WORLD_INFO_REALM_DESC"
+msgstr ""
+"Dünyanın temel âlemleri zayıftan güçlüye şöyledir: Qi Arıtma, Temel Kurma, "
+"Altın Çekirdek, Yeni Doğan Ruh. Her âlemin Erken, Orta ve Geç evresi vardır."
+" Öğretiler bu âlemleri başka adlarla anabilir ama kurallar hep bu sıraya "
+"göre işler."
+
+msgid "WORLD_INFO_REALM_NAME"
+msgstr "Âlem"
+
+msgid "WORLD_INFO_REALM_TITLE"
+msgstr "Âlem"
+
+#. world_info.csv: 不同区域有不同效果，在适当的区域做适当的事情事半功倍。
+msgid "WORLD_INFO_REGION_DESC"
+msgstr ""
+"Her bölgenin etkisi farklıdır. Doğru işi doğru bölgede yapmak, yarı emekle "
+"iki kat sonuç getirir."
+
+msgid "WORLD_INFO_REGION_NAME"
+msgstr "Bölge"
+
+msgid "WORLD_INFO_REGION_TITLE"
+msgstr "Bölge"
+
+#. world_info.csv: 灵根由五行元素（金、木、水、火、土）组成，分为单灵根、双灵根和天灵根。五行相克：金克木，木克土...
+msgid "WORLD_INFO_ROOT_DESC"
+msgstr ""
+"Ruhsal kökler beş elementten (Metal, Ağaç, Su, Ateş, Toprak) oluşur ve Tek, "
+"Çift ve Göksel olarak ayrılır. Metal Ağaca, Ağaç Toprağa, Toprak Suya, Su "
+"Ateşe, Ateş Metale üstün gelir. Göksel Ruhsal Kök beş elementin hepsini "
+"barındırır ve atılımda ek bonus verir. Yetişim en çok, kendi kökünün "
+"elementine uyan bölgede hızlanır."
+
+msgid "WORLD_INFO_ROOT_NAME"
+msgstr "Ruhsal Kök"
+
+msgid "WORLD_INFO_ROOT_TITLE"
+msgstr "Ruhsal Kök"
+
+#. world_info.csv: 每隔数年会有秘境开启。进入秘境可能遭遇凶险，也可能获得高阶法宝和功法。
+msgid "WORLD_INFO_SECRET_REALM_DESC"
+msgstr ""
+"Birkaç yılda bir gizli diyar açılır. Giren tehlikeyle de karşılaşabilir, "
+"yüksek kademeli hazine ve teknik de bulabilir."
+
+msgid "WORLD_INFO_SECRET_REALM_NAME"
+msgstr "Gizli Diyar"
+
+msgid "WORLD_INFO_SECRET_REALM_TITLE"
+msgstr "Gizli Diyar"
+
+#. world_info.csv: 修士的庇护所。加入宗门可习得独门功法、获同门庇护；散修自由但资源匮乏。
+msgid "WORLD_INFO_SECT_DESC"
+msgstr ""
+"Yetişimcilerin sığınağıdır. Tarikata giren kendine özgü teknikler öğrenir ve"
+" yoldaşlarının korumasına kavuşur. Gezgin yetişimciler ise özgürdür ama "
+"kaynakları kısıtlıdır."
+
+msgid "WORLD_INFO_SECT_NAME"
+msgstr "Tarikat"
+
+msgid "WORLD_INFO_SECT_TITLE"
+msgstr "Tarikat"
+
+#. world_info.csv: 在城市区域可以购买练气级别丹药、兵器。购买丹药后会立刻服用强化自身。购买兵器可以帮自己切换兵器...
+msgid "WORLD_INFO_SHOPPING_DESC"
+msgstr ""
+"Şehirlerde Qi Arıtma kademesinde iksir ve silah satılır. Alınan iksir hemen "
+"içilir ve karakteri güçlendirir, alınan silah ise karakterin kendine daha "
+"uygun bir silah türüne geçmesini sağlar."
+
+msgid "WORLD_INFO_SHOPPING_NAME"
+msgstr "Alışveriş"
+
+msgid "WORLD_INFO_SHOPPING_TITLE"
+msgstr "Alışveriş"
+
+#. world_info.csv: 修仙界的通用货币。可用于购买法宝丹药，通过采集、交易或掠夺获取。
+msgid "WORLD_INFO_SPIRIT_STONE_DESC"
+msgstr ""
+"Yetişim dünyasının ortak parasıdır. Hazine ve iksir almaya yarar. "
+"Toplayarak, ticaretle ya da yağmayla kazanılır."
+
+msgid "WORLD_INFO_SPIRIT_STONE_NAME"
+msgstr "Ruh Taşı"
+
+msgid "WORLD_INFO_SPIRIT_STONE_TITLE"
+msgstr "Ruh Taşı"
+
+#. world_info.csv: 世界每隔数年会有一次天象变动（如灵气潮汐），影响角色能力。
+msgid "WORLD_INFO_WORLD_QI_DESC"
+msgstr ""
+"Birkaç yılda bir gökte değişimler (Qi Gelgiti gibi) yaşanır ve karakterlerin"
+" yeteneklerini etkiler."
+
+msgid "WORLD_INFO_WORLD_QI_NAME"
+msgstr "Dünyanın Qi'si"
+
+msgid "WORLD_INFO_WORLD_QI_TITLE"
+msgstr "Dünyanın Qi'si"
+
+#. world_info.csv: 修仙界设有天地人三榜及宗门榜。天榜收录元婴期强者，地榜收录金丹期强者，人榜收录筑基期强者，宗门榜按宗门总实力排名。
+msgid "WORLD_INFO_RANKING_DESC"
+msgstr ""
+"Yetişim dünyasında Gök, Yer ve İnsan Listeleri ile Tarikat Sıralaması "
+"vardır. Kişisel listeler âlem denkliğine göre ayrılır: Gök Listesi Yeni "
+"Doğan Ruh, Yer Listesi Altın Çekirdek, İnsan Listesi Temel Kurma düzeyindeki"
+" ustaları kaydeder. Tarikat Sıralaması ise tarikatları toplam güçlerine göre"
+" dizer."
+
+msgid "WORLD_INFO_RANKING_NAME"
+msgstr "Sıralama"
+
+msgid "WORLD_INFO_RANKING_TITLE"
+msgstr "Sıralama"
+
+#. world_info.csv: 凡人王朝统御天下，维持凡俗秩序与疆域。皇帝寿元与普通凡人无异，驾崩后会有新帝继位。
+msgid "WORLD_INFO_DYNASTY_DESC"
+msgstr ""
+"Ülkeyi ölümlü hanedanlar yönetir, düzeni ve sınırları onlar korur. "
+"İmparatorlar da sıradan ölümlüler kadar yaşar. Biri ölünce yerine yenisi "
+"tahta geçer."
+
+msgid "WORLD_INFO_DYNASTY_NAME"
+msgstr "Hanedan"
+
+msgid "WORLD_INFO_DYNASTY_TITLE"
+msgstr "Hanedan"
+
+#. world_info.csv: 修士可为朝廷理政，积累朝廷威望并领取俸禄。威望足够可升官，官职越高，俸禄与气运越多；久不理政，威望会逐渐下滑。
+msgid "WORLD_INFO_OFFICIAL_DESC"
+msgstr ""
+"Yetişimciler saray adına yöneticilik yapıp itibar ve maaş kazanabilir. "
+"İtibarı yeten terfi eder. Makam yükseldikçe maaş da şans da artar. Görevini "
+"uzun süre ihmal edenin itibarı yavaş yavaş düşer."
+
+msgid "WORLD_INFO_OFFICIAL_NAME"
+msgstr "Makam"
+
+msgid "WORLD_INFO_OFFICIAL_TITLE"
+msgstr "Makam"
+
+#. world_info.csv: The same cultivation ranks have different names in each
+#. tradition.
+msgid "WORLD_INFO_CULTIVATION_ALIAS_DESC"
+msgstr ""
+"Aynı yetişim kademelerinin her öğretide adı başkadır. Daocular ve gezgin "
+"yetişimciler Qi Arıtma, Temel Kurma, Altın Çekirdek, Yeni Doğan Ruh der. "
+"Dövüş yolunda Beden Tavlama, Kiriş Dönüşümü, Büyük Usta, Dövüş Azizi denir. "
+"Konfüçyüsçüler Qi Besleme, Hakikati Kavrama, Kaderi Belirleme, Büyük Âlim "
+"adlarını kullanır. Budistlerde Çömez Keşiş, Keşiş, Arhat, Bodhisattva; yao "
+"yetişimcilerde Ruh Uyanışı, Biçim Değiştirme, Yao Çekirdeği, Yao Kralı "
+"denir. Hepsi aynı âlem sırasına karşılık gelir. Anlatımı ve arayüzdeki "
+"yazıyı değiştirir ama atılımı, gücü, ömrü, eşya kademesini ya da başka bir "
+"kuralı değiştirmez."
+
+#. world_info.csv: Realm Aliases
+msgid "WORLD_INFO_CULTIVATION_ALIAS_NAME"
+msgstr "Âlemlerin Diğer Adları"
+
+#. world_info.csv: Realm Aliases
+msgid "WORLD_INFO_CULTIVATION_ALIAS_TITLE"
+msgstr "Âlemlerin Diğer Adları"
+
+#. world_info.csv: 蛊术需要修士持有蛊具并拥有下蛊能力，才能对可观测目标施加蛊。
+msgid "WORLD_INFO_GU_DESC"
+msgstr ""
+"Gu sanatı için yetişimcinin üzerinde bir Gu aracı bulunmalı ve Gu "
+"salabilmeli. Gu, yalnızca görülebilen bir hedefe salınır. Her Gu başka türlü"
+" işler: Gönül Çeken Gu ilişkileri inceden inceye değiştirir, Kan Emen Gu "
+"belli aralıklarla cana zarar verir, Öz Kemiren Gu ile Zihin Bulandıran Gu "
+"yetişimi bozar. Başarı ihtimali araca, kullananın bonuslarına ve hedefin Gu "
+"direncine bağlıdır. Başarısız olursa fark edilip ilişkiyi bozabilir."
+
+#. world_info.csv: 蛊
+msgid "WORLD_INFO_GU_NAME"
+msgstr "Gu"
+
+#. world_info.csv: 蛊
+msgid "WORLD_INFO_GU_TITLE"
+msgstr "Gu"
+
+#. world_info.csv: 阵法需要修士持有阵盘并拥有布阵能力，才能在当前区域布置限时区域效果。
+msgid "WORLD_INFO_FORMATION_DESC"
+msgstr ""
+"Dizilim için yetişimcinin üzerinde bir dizilim diski bulunmalı ve dizilim "
+"kurabilmeli. Kurulan dizilim, bulunulan bölgeye geçici bir etki verir. Her "
+"dizilim başka bölgeye uyar: yetişim alanlarına ve tarikat bölgelerine ruh "
+"toplama, dağ koruma, gönül durultma gibi dizilimler, şehirlere şifa "
+"dizilimi, madenlere, ot tarlalarına ve canavar bölgelerine ise damar arama, "
+"bitki büyütme ve canavar sürme dizilimleri kurulabilir. Dizilim ruh taşı "
+"harcar, süresi dolunca dağılır."
+
+#. world_info.csv: 阵法
+msgid "WORLD_INFO_FORMATION_NAME"
+msgstr "Dizilim"
+
+#. world_info.csv: 阵法
+msgid "WORLD_INFO_FORMATION_TITLE"
+msgstr "Dizilim"
+
+#. world_info.csv: 机缘
+msgid "WORLD_INFO_OPPORTUNITY_DESC"
+msgstr ""
+"Yetişimcinin içine kimi zaman bir sezgi doğar, bir kişinin ya da yerin "
+"kaderiyle bağlı olduğunu duyar. Bu sezginin peşinden giden hazine ya da "
+"destek bulabilir, eli boş dönebilir, tehlikeye de düşebilir. Aramakta "
+"gecikirse fırsat kendiliğinden dağılır."
+
+#. world_info.csv: 机缘
+msgid "WORLD_INFO_OPPORTUNITY_NAME"
+msgstr "Fırsat"
+
+#. world_info.csv: 机缘
+msgid "WORLD_INFO_OPPORTUNITY_TITLE"
+msgstr "Fırsat"
+
+msgid "PERSONA_1015_NAME"
+msgstr "Başka Irklara Dost"
+
+msgid "PERSONA_1015_DESC"
+msgstr ""
+"Başka ırklardan yetişimcilere doğal bir merak ve yakınlık duyarsın, köken "
+"farkını aşıp ilişki kurmaya istekli olursun."
+
+msgid "PERSONA_1016_NAME"
+msgstr "Başka Irklara Düşman"
+
+msgid "PERSONA_1016_DESC"
+msgstr ""
+"Irkı seninkinden farklı yetişimcileri içgüdüyle itersin, başka ırktan birine"
+" gerçekten güvenmen zordur."
+
+msgid "WORLD_INFO_RACE_TITLE"
+msgstr "Irk"
+
+msgid "WORLD_INFO_RACE_NAME"
+msgstr "Irk"
+
+msgid "WORLD_INFO_RACE_DESC"
+msgstr ""
+"Dünyada insan ve yao yetişimciler vardır. Yao'ların tilki, kurt, kuş, yılan,"
+" kaplumbağa gibi ırkları, her ırkın da ayrı bir doğası vardır: tilki zeki ve"
+" kurnaz, kurt yırtıcı ve gözü pektir, kuş göçte ve gözcülükte iyidir, yılan "
+"sabırlı ve zehirlidir, kaplumbağa uzun yaşar ve iyi savunur. Yao'lar yetişim"
+" yapabilir ve onları kabul eden tarikatlara girebilir. İnsan töresine ya da "
+"Konfüçyüsçü düzene önem veren bazı tarikatlar ise yao kabul etmez."

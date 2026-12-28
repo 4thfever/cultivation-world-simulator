@@ -1,0 +1,314 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. auxiliary.csv: 以灵木纤维编织，生机盎然，防御尚可....
+msgid "AUXILIARY_2001_DESC"
+msgstr ""
+"Ruh ağacının liflerinden örülmüştür. Yaşam doludur, koruması fena değildir."
+
+#. auxiliary.csv: 木灵甲
+msgid "AUXILIARY_2001_NAME"
+msgstr "Ağaç Ruhu Zırhı"
+
+#. auxiliary.csv: 生于火麒麟滴血之处，重伤必治，无伤增功....
+msgid "AUXILIARY_2002_DESC"
+msgstr ""
+"Yang'ın en yoğun olduğu yerde yetişir, rengi kan gibidir. Yarayı "
+"iyileştirmekle kalmaz, gücü de artırır."
+
+#. auxiliary.csv: 血菩提
+msgid "AUXILIARY_2002_NAME"
+msgstr "Kan Özü Meyvesi"
+
+#. auxiliary.csv: 虽不及真品，闻一闻也能活三百六十岁....
+msgid "AUXILIARY_2003_DESC"
+msgstr "Gerçeği kadar olmasa da bir koklayan üç yüz altmış yıl yaşar."
+
+#. auxiliary.csv: 人参果(伪)
+msgid "AUXILIARY_2003_NAME"
+msgstr "Ginseng Meyvesi (Taklit)"
+
+#. auxiliary.csv: 千帆城通用的高级商令。...
+msgid "AUXILIARY_2004_DESC"
+msgstr "Bin Yelken Şehri'nde geçen yüksek dereceli tüccar nişanı."
+
+#. auxiliary.csv: 万宝令
+msgid "AUXILIARY_2004_NAME"
+msgstr "On Bin Hazine Nişanı"
+
+#. auxiliary.csv: 提炼百斤凡铁才得一两，提升法器品质的基础...
+msgid "AUXILIARY_2005_DESC"
+msgstr ""
+"Yüz jin sıradan demirden ancak bir tael çıkar. Hazinelerin niteliğini "
+"yükselten temel malzemedir."
+
+#. auxiliary.csv: 铁精
+msgid "AUXILIARY_2005_NAME"
+msgstr "Demir Özü"
+
+#. auxiliary.csv: 可勘破虚妄，直视本源，寻龙定穴....
+msgid "AUXILIARY_2006_DESC"
+msgstr ""
+"Yalanın ardını görür, özü kavrar, göğün ve yerin Qi'sini bulur, büyük Dao'ya"
+" doğrudan bakar."
+
+#. auxiliary.csv: 源天神眼
+msgid "AUXILIARY_2006_NAME"
+msgstr "Göğe Eren Dharma Gözü"
+
+#. auxiliary.csv: 步履生云，身轻如燕，赶路必备....
+msgid "AUXILIARY_2007_DESC"
+msgstr ""
+"Bastığın yerde bulut biter, bedenin kırlangıç gibi hafifler. Yola çıkanın "
+"vazgeçilmezi."
+
+#. auxiliary.csv: 踏云靴
+msgid "AUXILIARY_2007_NAME"
+msgstr "Bulut Basan Çizme"
+
+#. auxiliary.csv: 佛门至宝，持之可灵台清明，悟性大增....
+msgid "AUXILIARY_2008_DESC"
+msgstr ""
+"Budizm'in en değerli hazinesi. Taşıyanın zihni durulur, kavrayışı çok artar."
+
+#. auxiliary.csv: 菩提子
+msgid "AUXILIARY_2008_NAME"
+msgstr "Bodhi Tohumu"
+
+#. auxiliary.csv: 刀枪不入，水火不侵，贴身软甲....
+msgid "AUXILIARY_2009_DESC"
+msgstr ""
+"Ne pala işler ne mızrak, ne su geçer ne ateş. Tene giyilen yumuşak zırh."
+
+#. auxiliary.csv: 金丝软甲
+msgid "AUXILIARY_2009_NAME"
+msgstr "Altın Telli Yumuşak Zırh"
+
+#. auxiliary.csv: 古墓派至宝，在此床上修炼，事半功倍，且无...
+msgid "AUXILIARY_2010_DESC"
+msgstr ""
+"En kuzeyin kara buzundan yapılmıştır. Üstünde yetişmek gönül ateşini "
+"bastırır, yarı emekle iki kat iş görülür."
+
+#. auxiliary.csv: 寒玉床
+msgid "AUXILIARY_2010_NAME"
+msgstr "Kara Buz Yeşim Sedir"
+
+#. auxiliary.csv: 千人千面，不仅掩盖容貌，更能掩盖气息....
+msgid "AUXILIARY_2011_DESC"
+msgstr "Bin kişiye bin yüz. Yüzü de gizler, soluğu ve Qi'yi de."
+
+#. auxiliary.csv: 无相面具
+msgid "AUXILIARY_2011_NAME"
+msgstr "Biçimsiz Maske"
+
+#. auxiliary.csv: 飞行法器，速度极快，居家旅行杀人越货必备...
+msgid "AUXILIARY_2051_DESC"
+msgstr ""
+"Çok hızlı uçan bir hazine. Gezmeye de yarar, adam öldürüp mal kapmaya da."
+
+#. auxiliary.csv: 神风舟
+msgid "AUXILIARY_2051_NAME"
+msgstr "Tanrısal Rüzgâr Kayığı"
+
+#. auxiliary.csv: 上古神器，拥有穿梭时空之力，此为仿品，仅...
+msgid "AUXILIARY_2052_DESC"
+msgstr ""
+"Zamanda ve mekânda gezme gücü taşıyan eski çağın tanrısal eşyası. Bu "
+"taklididir, ancak uzakları gösterir."
+
+#. auxiliary.csv: 昆仑镜
+msgid "AUXILIARY_2052_NAME"
+msgstr "Kunlun Aynası"
+
+#. auxiliary.csv: 夺天地之造化，聚日月之精华，催熟万物....
+msgid "AUXILIARY_2053_DESC"
+msgstr ""
+"Göğün ve yerin yaratma gücünü alır, güneşin ve ayın özünü toplar. İçindeki "
+"ruh sıvısı her şeyi vaktinden önce olgunlaştırır."
+
+#. auxiliary.csv: 掌天瓶
+msgid "AUXILIARY_2053_NAME"
+msgstr "Yaratılışın Yeşil Şişesi"
+
+#. auxiliary.csv: 龙凤和鸣，心意相通，双修进境一日千里....
+msgid "AUXILIARY_2054_DESC"
+msgstr ""
+"Ejderha ile anka birlikte öter, gönüller birbirini duyar. Çift yetişimde bir"
+" günde bin li yol aldırır."
+
+#. auxiliary.csv: 龙凤呈祥戒
+msgid "AUXILIARY_2054_NAME"
+msgstr "Ejderha ve Anka Yüzüğü"
+
+#. auxiliary.csv: 披上后身形尽隐，连神识也难以察觉....
+msgid "AUXILIARY_2055_DESC"
+msgstr "Giyince beden tümüyle gizlenir, ruh algısı bile zor fark eder."
+
+#. auxiliary.csv: 隐形披风
+msgid "AUXILIARY_2055_NAME"
+msgstr "Görünmezlik Pelerini"
+
+#. auxiliary.csv: 套在妖兽颈上，任其凶焰滔天，也要乖乖听命...
+msgid "AUXILIARY_2056_DESC"
+msgstr ""
+"Canavarın boynuna takılır. Azgınlığı göğe taşsa da uslu uslu söz dinler."
+
+#. auxiliary.csv: 御兽环
+msgid "AUXILIARY_2056_NAME"
+msgstr "Canavar Dizginleyen Halka"
+
+#. auxiliary.csv: 太虚幻境所化，万法不沾，防御力惊人....
+msgid "AUXILIARY_2057_DESC"
+msgstr ""
+"Yüce Boşluk Düş Âlemi'nden doğmuştur. Hiçbir büyü tutmaz, koruması "
+"şaşırtıcıdır."
+
+#. auxiliary.csv: 太虚甲
+msgid "AUXILIARY_2057_NAME"
+msgstr "Yüce Boşluk Zırhı"
+
+#. auxiliary.csv: 仿太上老君炼丹炉，丹成九转，药效倍增....
+msgid "AUXILIARY_2058_DESC"
+msgstr ""
+"Yüce Laozi'nin iksir kazanının taklidi. İksir dokuz dönüşü tamamlar, etkisi "
+"katlanır."
+
+#. auxiliary.csv: 八卦炉
+msgid "AUXILIARY_2058_NAME"
+msgstr "Sekiz Trigram Kazanı"
+
+#. auxiliary.csv: 放入一文，取出万贯，财源滚滚....
+msgid "AUXILIARY_2059_DESC"
+msgstr "Bir kuruş koyarsın, tomar tomar para çıkar. Servet akar da akar."
+
+#. auxiliary.csv: 聚宝盆
+msgid "AUXILIARY_2059_NAME"
+msgstr "Hazine Toplayan Çanak"
+
+#. auxiliary.csv: 以天地为炉，造化为工，炼制万物....
+msgid "AUXILIARY_2060_DESC"
+msgstr "Göğü ve yeri ocak, yaratılışı usta bilip her şeyi döver."
+
+#. auxiliary.csv: 天地烘炉
+msgid "AUXILIARY_2060_NAME"
+msgstr "Gök ve Yer Ocağı"
+
+#. auxiliary.csv: 背负六道，剑出轮回，悟剑良伴....
+msgid "AUXILIARY_2061_DESC"
+msgstr ""
+"Sırtında altı yolu taşır, kılıcı yeniden doğuş çemberinden çıkar. Kılıcı "
+"kavramak isteyenin iyi yoldaşı."
+
+#. auxiliary.csv: 六道剑匣
+msgid "AUXILIARY_2061_NAME"
+msgstr "Altı Yol Kılıç Sandığı"
+
+#. auxiliary.csv: 受命于天，既寿永昌。皇威浩荡，震慑宵小....
+msgid "AUXILIARY_2062_DESC"
+msgstr ""
+"\"Buyruğu gökten aldı, ömrü uzun olsun, sonsuza dek yücelsin.\" İmparatorun "
+"görkemi her yanı sarar, soysuzları titretir."
+
+#. auxiliary.csv: 传国玉玺
+msgid "AUXILIARY_2062_NAME"
+msgstr "Hanedan Mührü"
+
+#. auxiliary.csv: 可移动的灵气之源，随身携带的洞天福地....
+msgid "AUXILIARY_2063_DESC"
+msgstr "Taşınabilen bir Qi kaynağı, yanında gezdirdiğin bir yetişim yurdu."
+
+#. auxiliary.csv: 灵眼之泉
+msgid "AUXILIARY_2063_NAME"
+msgstr "Ruh Pınarının Gözü"
+
+#. auxiliary.csv: 血海不枯，冥河不死。极度邪恶的掠夺法宝....
+msgid "AUXILIARY_2064_DESC"
+msgstr ""
+"Kan denizi kurumaz, Minghe ölmez. Son derece kötücül bir yağma hazinesi."
+
+#. auxiliary.csv: 万魂幡
+msgid "AUXILIARY_2064_NAME"
+msgstr "On Bin Ruh Sancağı"
+
+#. auxiliary.csv: 木系至宝，不仅可炼制神丹，鼎中更自成一界...
+msgid "AUXILIARY_2065_DESC"
+msgstr ""
+"Eski çağın tanrısal ağacından oyulmuştur. İksir yapmanın yanında kendi "
+"mekânını kurup ruh otlarını vaktinden önce olgunlaştırır."
+
+#. auxiliary.csv: 神木王鼎
+msgid "AUXILIARY_2065_NAME"
+msgstr "Yeşil Ağaç Tanrısal Kazanı"
+
+msgid "AUXILIARY_2081_DESC"
+msgstr ""
+"Temel ruh çağırma desenleri kazınmış bir dizilim diski. Bulunulan bölgenin "
+"Qi'sini çekip geçici dizilim kurar."
+
+msgid "AUXILIARY_2081_NAME"
+msgstr "Ruh Çağıran Dizilim Diski"
+
+msgid "AUXILIARY_2082_DESC"
+msgstr ""
+"Desenleri yüzeye yakın yer damarlarına bağlanır. Kurulan dizilim daha sağlam"
+" olur, gücü ve süresi biraz artar."
+
+msgid "AUXILIARY_2082_NAME"
+msgstr "Damar Toplayan Dizilim Diski"
+
+msgid "AUXILIARY_2083_DESC"
+msgstr ""
+"Gizemli mil desenleri birçok ruh yolunu bir arada yönetir. Dizilimi "
+"güçlendirir, harcanan ruh taşını biraz azaltır."
+
+msgid "AUXILIARY_2083_NAME"
+msgstr "Gizemli Mil Dizilim Diski"
+
+msgid "AUXILIARY_2084_DESC"
+msgstr ""
+"Ruh desenleri kendi içinde döner durur, eksik kalanı boşluğun Qi'siyle "
+"tamamlar. Dizilimin gücünü, süresini ve verimini çok artırır."
+
+msgid "AUXILIARY_2084_NAME"
+msgstr "Yüce Boşluk Dizilim Diski"
+
+msgid "AUXILIARY_2071_DESC"
+msgstr ""
+"Kaba kumaştan ve hayvan postundan yapılmış Gu kesesi, sıradan ruh "
+"böceklerini taşır."
+
+msgid "AUXILIARY_2071_NAME"
+msgstr "Yüz Böcek Kesesi"
+
+msgid "AUXILIARY_2072_DESC"
+msgstr ""
+"Beş zehrin birbirini beslemesiyle yapılmış Gu kabı. İçindeki Gu oldukça "
+"durulmuştur."
+
+msgid "AUXILIARY_2072_NAME"
+msgstr "Beş Zehirli Gu Kabı"
+
+msgid "AUXILIARY_2073_DESC"
+msgstr ""
+"Düzenek ile Gu sanatını birleştiren kutu, gizlice Gu salmaya elverişlidir."
+
+msgid "AUXILIARY_2073_NAME"
+msgstr "Bin Düzenekli Gu Kutusu"
+
+msgid "AUXILIARY_2074_DESC"
+msgstr "İçinde ana Gu çöreklenmiştir, bütün Gu'lara hükmeder."
+
+msgid "AUXILIARY_2074_NAME"
+msgstr "On Bin Gu'nun Ana Yuvası"

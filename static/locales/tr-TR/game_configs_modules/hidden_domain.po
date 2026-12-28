@@ -1,0 +1,65 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. hidden_domain.csv: 万年前人族大能与炎魔皇同归于尽之地，至今...
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_FIRE_DESC"
+msgstr ""
+"On bin yıl önce insan soyundan büyük bir güçle Alev İblisi İmparatoru'nun "
+"birlikte can verdiği yer. Yer damarları bugün bile sönmeyen yeraltı ateşi "
+"fışkırtır, göğü kan kızılına boyar. Yanık toprağın altında sayısız kırık "
+"kılıç ve mızrak gömülüdür, gece yarısı savaş ruhları kükreyip o günkü kıyımı"
+" yeniden yaşar. Burada pişmek isteyen, yüreği kemiren ateş zehrine her an "
+"katlanmak zorundadır, azgın ateş gücüyle küle dönme tehlikesi de vardır. Ama"
+" eski çağın savaş niyetini kavramak burada çok kolaydır. Kısmeti bol olan, "
+"lavın derinlerinde eski yetişimcilerden kalma hazine parçaları bile "
+"bulabilir ya da Büyük Dao'nun yasasından bir kırıntı görebilir."
+
+#. hidden_domain.csv: 陨仙焚谷
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_FIRE_NAME"
+msgstr "Ölümsüz Düşen Yanık Vadi"
+
+#. hidden_domain.csv: 漂浮于九天罡风层之上的宏伟宫殿群，非有大...
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_PALACE_DESC"
+msgstr ""
+"Dokuz göğün sert rüzgâr katmanının üstünde yüzen görkemli saraylar. "
+"Çevresindeki, bedeni parçalayan mekân yarıklarını ancak iradesi çok güçlü "
+"olan aşabilir. İçerisi eski çağ yasakları ve üst üste binen yanıltma "
+"düzenleriyle doludur. Tek bir yanlış adım bedenle ruhun birlikte yok olması,"
+" sonsuza dek boşluğa düşmek demektir. Kitaplık yıllar içinde çökmüştür ama "
+"boşluğun azgın akıntılarında savrulan altın kitapların ve yeşim ciltlerin "
+"her sayfasında, yetişim dünyasını kana bulayacak eşsiz sanatlar yazılıdır. O"
+" çok eski baskıya ancak Altın Çekirdek'in doruğundaki yetişimciler güç bela "
+"dayanıp ölümsüzlük sırrından bir iz görebilir."
+
+#. hidden_domain.csv: 九天虚空殿
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_PALACE_NAME"
+msgstr "Dokuz Göğün Boşluk Sarayı"
+
+#. hidden_domain.csv: 此乃上古丹宗“青帝苑”崩碎后遗落的一角碎...
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_WOOD_DESC"
+msgstr ""
+"Eski çağın iksir tarikatı \"Yeşil İmparator Bahçesi\" parçalanınca geriye "
+"kalan bir köşe. Yıl boyu yedi renkli, çok zehirli bir buğuyla kaplıdır. "
+"İçerideki yasalar kırık olduğu için ruh bitkileri çılgınca büyür, biçim "
+"değiştirmiş yao sarmaşıkları ve insan yiyen çiçekler gölgelerde fırsat "
+"kollar. Söylentiye göre dıştaki \"Ölü Sessizlik Ormanı\"nı aşıp merkezde "
+"hâlâ kurumamış \"Yi Ağacı Ruh Pınarı\"nı bulan için sıradan ot bile "
+"ölümsüzlük ilacına döner, iliğini yıkayıp kemiğini yenilemek işten değildir."
+" Ama on bin yıl ilaç posasıyla beslenip çoktan çarpılmış bekçi yao "
+"canavarlarına karşı da her an tetikte olmak gerekir. Taze kana hastalıklı "
+"bir açlıkları vardır."
+
+#. hidden_domain.csv: 万木残界
+msgid "HIDDEN_DOMAIN_HIDDEN_DOMAIN_WOOD_NAME"
+msgstr "On Bin Ağacın Kırık Diyarı"

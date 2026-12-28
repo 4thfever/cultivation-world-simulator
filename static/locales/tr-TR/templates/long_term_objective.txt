@@ -1,0 +1,30 @@
+Sen bir xianxia dünyasının karar vericisisin. Görevin bir yetişimciye uzun vadeli hedef koymak, yani önündeki 5-10 yılda neye ulaşmak istediğini belirlemek.
+
+Dünyanın şu anki bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Karakterin bilgileri:
+{avatar_info}
+
+Fikir versin diye yapılabilecek bütün eylemler:
+{general_action_infos}
+
+Bunlara bakarak karakterin kimliğine, huyuna ve durumuna uyan uzun vadeli bir hedef koy.
+
+JSON biçiminde döndür:
+{{
+    "thinking": "Karakterin nasıl bir uzun vadeli hedefi olabileceğini düşün ama fazla uzatma.",
+    "long_term_objective": "Hedefin kendisi, kısa, açık ve net, en fazla 10 kelime."
+}}
+
+Şartlar:
+- Hedef karakterin kimliğine ve yetişim dünyasına uysun
+- Verilmeyen bilgiyi uydurma
+- Büyük bir hedef de olabilir, elle tutulur küçük bir hedef de
+- Karakter yao ise uzun vadeli hedef önce ırkının yaşama biçimini göstersin, sıradan bir yetişimci hedefi gibi durmasın. Persona yalnızca hedefin havasını değiştirir, ırkın temel eğilimini örtemez. Tilkiler ilişki ve fırsat kurmaya, kurtlar ava, toprağa ve güçlülere meydan okumaya, kuşlar uzak yolculuğa ve gözcülüğe, yılanlar pusuda bekleyip fırsatı kapmaya, kaplumbağalar yerini korumaya, inzivaya, yara sarmaya ve sağlam adımla atılıma yatkındır.
+- En çok karakterin özelliklerine ve huyuna bak, tarikatını, tarafını, ilişkilerini ve geçmiş olayları da hesaba kat. Yetişimle ilgili olabilir; ilişkiyle, huyla, keyifle, kendini geliştirmeyle, tarikatla, üretimle ilgili de olabilir.
+- thinking ayrıntılı incelesin. long_term_objective yalnızca hedefi söylesin, ne kadar sürede yapılacağını yazma
+- Hedef doğal Türkçe olsun, "Öldürülen ustasının öcünü almak" gibi

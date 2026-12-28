@@ -1,0 +1,266 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ", sell old {label}『{old_name}』"
+msgstr ", eski {label} \"{old_name}\" satılsın"
+
+msgid ", {replace} old {label}『{old_name}』"
+msgstr ", eski {label} \"{old_name}\" ile {replace}"
+
+msgid "Already lovers"
+msgstr "Zaten Dao eşisiniz"
+
+msgid "Already sworn siblings"
+msgstr "Zaten kan kardeşiler"
+
+# MutualAction: Confess
+msgid "confess_action_name"
+msgstr "Aşkını İtiraf"
+
+msgid "confess_description"
+msgstr ""
+"Etkileşim menzilindeki bir yetişimciye aşkını itiraf et. Kabul ederse Dao "
+"eşi olursunuz."
+
+msgid "confess_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı ve zaten Dao eşi olmamalısınız."
+
+msgid "confess_story_prompt"
+msgstr ""
+"{initiator}~in {target}~e aşkını itiraf edişini anlat. Yüreğinin çarpışını "
+"ve sahnenin havasını ver. Kabul edildiyse iki gönlün bir olup Dao eşi "
+"oluşunu, reddedildiyse incelikle geri çevrilişi ve kalan burukluğu anlat."
+
+# MutualAction: Conversation
+msgid "conversation_action_name"
+msgstr "Sohbet"
+
+msgid "conversation_description"
+msgstr "Biriyle karşılıklı konuş"
+
+msgid "conversation_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+# MutualAction: DriveAway
+msgid "drive_away_action_name"
+msgstr "Kovma"
+
+msgid "drive_away_description"
+msgstr "Gözdağı verip karşındakini buradan uzaklaştır"
+
+msgid "drive_away_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "feedback_talk"
+msgstr "Konuş"
+
+msgid "feedback_yield"
+msgstr "Çekil"
+
+# MutualAction: Gift
+msgid "gift_action_name"
+msgstr "Hediye"
+
+msgid "gift_description"
+msgstr ""
+"Birine ruh taşı ya da eşya hediye et. 'item_id' parametresini kullan: eşya "
+"kimliği (tam sayı) ya da 'SPIRIT_STONE'."
+
+msgid "gift_requirements"
+msgstr ""
+"Eşya hediye edenin elinde olmalı, hedef etkileşim menzilinde olmalı, iksir "
+"hediye edilemez"
+
+# MutualAction: Impart
+msgid "impart_action_name"
+msgstr "Dao Öğretme"
+
+msgid "impart_description"
+msgstr ""
+"Çırağına, çırağının çırağına, tarikat yoldaşına, çocuğuna, torununa ya da "
+"dostuna yetişim deneyimini aktar"
+
+msgid "impart_requirements"
+msgstr ""
+"Hedef çırağın, çırağının çırağı, tarikat yoldaşın, çocuğun, torunun ya da "
+"dostun olmalı. Senin seviyen hedefinkinden 20'den fazla yüksek olmalı. Hedef"
+" etkileşim menzilinde olmalı, art arda yapılamaz"
+
+# MutualAction Base
+msgid "mutual_action_name"
+msgstr "Karşılıklı Eylem"
+
+msgid "mutual_action_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+# MutualAction: Attack
+msgid "mutual_attack_action_name"
+msgstr "Saldırı"
+
+msgid "mutual_attack_description"
+msgstr "Hedefe saldır"
+
+msgid "mutual_attack_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+# MutualAction: Occupy
+msgid "occupy_action_name"
+msgstr "İnziva Mağarası Ele Geçirme"
+
+msgid "occupy_description"
+msgstr ""
+"Bir inziva mağarasına yerleş ya da sahibinden al. Dikkat: mağaranın "
+"sahibiyle dövüş çıkabilir"
+
+msgid "occupy_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "occupy_story_prompt"
+msgstr ""
+"Bu, bir inziva mağarası uğruna dövüş. Can ya da hasar değerlerinden söz "
+"etme."
+
+# MutualAction: Spar
+msgid "spar_action_name"
+msgstr "İdman Dövüşü"
+
+msgid "spar_description"
+msgstr ""
+"Hedefle idman dövüşü yap, tadında bırak (silah ustalığını çok artırır, hasar"
+" vermez)"
+
+msgid "spar_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "spar_story_prompt"
+msgstr ""
+"Bu, iki kişi arasında dostça bir idman dövüşü. Tadında bırakılıyor, kimse "
+"gerçekten zarar görmüyor. İki tarafın ustalıklı hamlelerine ve birbirlerine "
+"kattıklarına ağırlık ver. Kan ya da ağır yara anlatma."
+
+msgid "spirit stones"
+msgstr "ruh taşı"
+
+msgid "swear_brotherhood_action_name"
+msgstr "Kan Kardeşliği"
+
+msgid "swear_brotherhood_description"
+msgstr ""
+"Etkileşim menzilindeki bir yetişimciye kan kardeşliği teklif et. Kabul "
+"ederse kan kardeşi olursunuz."
+
+msgid "swear_brotherhood_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı ve zaten kan kardeşi olmamalısınız."
+
+msgid "swear_brotherhood_story_prompt"
+msgstr ""
+"Bu, yiğitliğin göğe vardığı bir kan kardeşliği yemini. İkisinin nasıl "
+"kaynaştığını, birlikte yaşayıp birlikte ölmeye nasıl ant içtiğini anlat."
+
+# MutualAction: Talk
+msgid "talk_action_name"
+msgstr "Konuşma"
+
+msgid "talk_description"
+msgstr "Biriyle konuşma başlat, kendinle olmaz"
+
+msgid "talk_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+msgid "{avatar1} conversation with {avatar2}: {content}"
+msgstr "{avatar1} ile {avatar2} konuştu: {content}"
+
+msgid "{giver} imparts cultivation knowledge to {receiver}"
+msgstr "{giver}, {receiver}~e Dao'yu öğretiyor"
+
+msgid ""
+"{initiator} attempted to seize {target}'s cave dwelling {region}, {target} "
+"rejected and engaged in battle"
+msgstr ""
+"{initiator}, {target}~in inziva mağarasını almaya kalktı: {region}. {target}"
+" boyun eğmedi, dövüş başladı"
+
+msgid "{initiator} attempts to gift {item} to {target}"
+msgstr "{initiator}, {target}~e bir hediye uzattı: {item}"
+
+msgid "{initiator} attempts to seize {region} from {host}"
+msgstr "{initiator}, {host}~in elindeki bölgeyi almaya çalışıyor: {region}"
+
+msgid "{initiator} begins occupying unclaimed cave dwelling {region}"
+msgstr "{initiator} sahipsiz inziva mağarasına yerleşmeye başladı: {region}"
+
+msgid "{initiator} and {target} enjoyed a tea gathering"
+msgstr "{initiator} ile {target} çay sohbetinde buluştu, ikisi de keyif aldı"
+
+msgid "{initiator} and {target} played a game of chess"
+msgstr "{initiator} ile {target} bir el satranç oynadı"
+
+msgid "{initiator} challenges {target} to spar"
+msgstr "{initiator}, {target}~e idman dövüşü teklif etti"
+
+msgid "{initiator} confesses their love to {target}"
+msgstr "{initiator}, {target}~e aşkını içtenlikle itiraf etti"
+
+msgid "{initiator} forced {target} to yield {region}"
+msgstr ""
+"{initiator} zorla geri adım attırdı, {target} bölgeden çekildi: {region}"
+
+msgid "{initiator} initiates {action} with {target}"
+msgstr "{initiator}, {target} ile bir şeye başladı: {action}"
+
+msgid "{initiator} proposes to become sworn siblings with {target}"
+msgstr "{initiator}, {target}~e kan kardeşi olmayı teklif etti"
+
+msgid "{initiator} successfully gifted {item} to {target}"
+msgstr "{initiator}, {target}~e hediyesini verdi: {item}"
+
+msgid "{master} imparts cultivation knowledge to apprentice {apprentice}"
+msgstr "{master}, çırağı {apprentice}~e Dao'yu öğretiyor"
+
+msgid "{region} is not a cultivation area, cannot occupy"
+msgstr "{region} yetişim bölgesi değil, yerleşilemez"
+
+msgid "{target} accepted {initiator}'s confession, they became lovers"
+msgstr "{target}, {initiator}~in aşkına karşılık verdi, Dao eşi oldular"
+
+msgid "{target} accepted {initiator}'s proposal, they became sworn siblings"
+msgstr "{target}, {initiator}~in teklifini kabul etti, kan kardeşi oldular"
+
+msgid "{target} accepted {initiator}'s talk invitation"
+msgstr "{target}, {initiator}~in konuşma isteğini kabul etti"
+
+msgid "{target} feedback to {initiator}: {feedback}"
+msgstr "{target}~in {initiator}~e karşılığı: {feedback}"
+
+msgid "{avatar} occupied cave dwelling {region}"
+msgstr "{avatar} inziva mağarasına yerleşti: {region}"
+
+msgid "{target} rejected {initiator}'s confession"
+msgstr "{target}, {initiator}~in aşkını incelikle geri çevirdi"
+
+msgid "{target} rejected {initiator}'s proposal to become sworn siblings"
+msgstr "{target}, {initiator}~in kan kardeşliği teklifini geri çevirdi"
+
+msgid "{target} rejected {initiator}'s talk invitation"
+msgstr "{target}, {initiator}~in konuşma isteğini geri çevirdi"
+
+msgid "{target} rejected {initiator}'s gift: {item}"
+msgstr "{target}, {initiator}~in hediyesini geri çevirdi: {item}"
+
+msgid ""
+"{winner} gained slight advantage in sparring, defeated {loser}. ({winner} "
+"proficiency +{w_gain}, {loser} proficiency +{l_gain})"
+msgstr ""
+"{winner} idmanda az farkla üstün geldi ve {loser}~i yendi. ({winner} ustalık"
+" +{w_gain}, {loser} ustalık +{l_gain})"

@@ -1,0 +1,58 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Single choice - context and options
+msgid ""
+"Current situation: {context}\n"
+"\n"
+"{choices}"
+msgstr ""
+"Durum: {context}\n"
+"\n"
+"{choices}"
+
+msgid "Current {label}: {info}"
+msgstr "Şu anki {label}: {info}"
+
+msgid "Discard '{new_name}'"
+msgstr "\"{new_name}\" atılsın"
+
+msgid "Equip new {label} '{new_name}'"
+msgstr "Yeni {label} \"{new_name}\" kuşanılsın"
+
+msgid "New {label}: {info}"
+msgstr "Yeni {label}: {info}"
+
+msgid "Sell new {label} '{new_name}' for spirit stones, keep current"
+msgstr "Yeni {label} \"{new_name}\" ruh taşı karşılığı satılsın, elindeki kalsın"
+
+# SingleChoice System - Item Decisions
+msgid "Accept new item"
+msgstr "Yeni eşyayı al"
+
+msgid "Reject new item"
+msgstr "Yeni eşyayı alma"
+
+msgid "Automatically accept the new item."
+msgstr "Yeni eşya kendiliğinden alınır."
+
+# Decision Interface
+msgid ""
+"【Current Situation】: {context}\n"
+"\n"
+"{choices}"
+msgstr ""
+"【Durum】: {context}\n"
+"\n"
+"{choices}"

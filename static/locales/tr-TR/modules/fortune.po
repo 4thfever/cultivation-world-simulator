@@ -1,0 +1,96 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Fortune Event Text - Technique
+msgid ""
+"You comprehended an upper-grade technique『{technique_name}』in your fortune."
+msgstr "Kısmetinde üst derece bir teknik kavradın: \"{technique_name}\"."
+
+msgid "You comprehended superior technique '{technique}' during the fortune."
+msgstr "Kısmetinde üst derece bir teknik kavradın: \"{technique}\"."
+
+msgid ""
+"You discovered a {realm} auxiliary equipment '{auxiliary}' during the "
+"fortune."
+msgstr ""
+"Kısmetinde {realm} kademesinde bir yardımcı ekipman buldun: \"{auxiliary}\"."
+
+# Fortune Event Text - Auxiliary
+msgid "You discovered a {realm} auxiliary『{auxiliary_name}』in your fortune."
+msgstr ""
+"Kısmetinde {realm} kademesinde bir yardımcı ekipman buldun: "
+"\"{auxiliary_name}\"."
+
+# Fortune - discovery intro messages
+msgid "You discovered a {realm} weapon '{weapon}' during the fortune."
+msgstr "Kısmetinde {realm} kademesinde bir silah buldun: \"{weapon}\"."
+
+# Fortune Event Text - Weapon
+msgid "You discovered a {realm} weapon『{weapon_name}』in your fortune."
+msgstr "Kısmetinde {realm} kademesinde bir silah buldun: \"{weapon_name}\"."
+
+msgid "fortune_dynamic_story_prompt"
+msgstr ""
+"Karakterin şu anki âlemi: {realm}. Az önce bulunduğu yer: {location}. Yaptığı eylem: [{action_desc}]. Sonuç: [{result}].\n"
+"Görev: Karakterin âlemine, geçmişine ve [yaptığı eyleme] bakarak bu kısmet için akla yatkın, tutarlı ve yaratıcı bir sebep bul, eylemin bu sonuca nasıl vardığını göster. Çevreyi ayrıntılı anlat, karakterin iç dünyasını da ver. 100-200 kelime yaz."
+
+# Fortune messages
+msgid "fortune_event_base"
+msgstr "Kısmet buldu ({title}). {result}"
+
+msgid "fortune_title_auxiliary"
+msgstr "Gün Yüzüne Çıkan Hazine"
+
+msgid "fortune_title_cultivation"
+msgstr "Yetişimde İlerleme"
+
+msgid "fortune_title_find_master"
+msgstr "Ustanın Yol Göstermesi"
+
+msgid "fortune_title_mystery"
+msgstr "Gizemli Kısmet"
+
+msgid "fortune_title_spirit_stone"
+msgstr "Havadan Gelen Servet"
+
+msgid "fortune_title_technique"
+msgstr "Teknik Aydınlanması"
+
+msgid "fortune_title_weapon"
+msgstr "Gökten İnen Silah"
+
+msgid "unknown location"
+msgstr "bilinmeyen bir yer"
+
+msgid "wandering aimlessly"
+msgstr "amaçsızca dolaşma"
+
+msgid "{apprentice} became disciple of {master}"
+msgstr "{apprentice}, {master}~in çırağı oldu"
+
+# Fortune Event Text - Other Types
+msgid "{avatar_name} became disciple of {master_name}"
+msgstr "{avatar_name}, {master_name}~in çırağı oldu"
+
+msgid "{avatar_name} gained {exp_gain} cultivation experience"
+msgstr "{avatar_name} {exp_gain} yetişim deneyimi kazandı"
+
+msgid "{avatar_name} obtained {amount} spirit stones"
+msgstr "{avatar_name} {amount} ruh taşı kazandı"
+
+msgid "{name} cultivation increased by {exp} points"
+msgstr "{name} yetişimini {exp} puan artırdı"
+
+msgid "{name} obtained {amount} spirit stones"
+msgstr "{name} {amount} ruh taşı kazandı"

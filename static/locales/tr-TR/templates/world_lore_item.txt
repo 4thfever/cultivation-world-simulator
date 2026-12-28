@@ -1,0 +1,40 @@
+Sen bir xianxia dünyasının yaratıcısısın. Sana dünyanın ham bilgisini ve bir "dünya düzeni ve tarihi" metni vereceğim.
+Önce dünya düzenini kavra, sonra tarihe bak ve bu dünyadaki tekniklerin, silahların ve yardımcı ekipmanın bilgilerini buna göre değiştir.
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Teknikler:
+{techniques}
+
+Silahlar:
+{weapons}
+
+Yardımcı ekipman:
+{auxiliarys}
+
+Bunlara dayanarak incele ve değişiklik önerilerini döndür.
+
+JSON biçiminde döndür:
+{{
+    "thinking": "Nasıl bir değişiklik yapılması gerektiğini incele",
+    "techniques_change": 
+        {{
+            "id": {{ //eski id
+                "name": str // yeni ad
+                "desc": desc // yeni desc
+            }}
+        }},
+    "weapons_change": {{}} // dict, yapısı yukarıdakiyle aynı
+    "auxiliarys_change": {{}} // dict, yapısı yukarıdakiyle aynı
+}}
+
+Şartlar:
+1. thinking senin düşünme sürecindir, ayrıntılı incele
+2. Önce dünya düzenine, sonra tarihe dayanarak değiştir, her değişikliğin bir nedeni olsun.
+3. Bir bölümde değişiklik yoksa boş sözlük {{}} döndür
+4. Değişen ögelerde yalnızca name ve desc döndür, başka key döndürme
+5. Yeni name ve desc doğal Türkçe olsun

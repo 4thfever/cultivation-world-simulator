@@ -1,0 +1,219 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"(Orthodoxy: {orthodoxy}, Alignment: {alignment}, Style: {style}, "
+"Headquarters: {hq_name}){effect}"
+msgstr ""
+"(Öğreti: {orthodoxy}, Taraf: {alignment}, Tarz: {style}, Merkez: "
+"{hq_name}){effect}"
+
+# Scene Setting
+msgid ""
+"Event Type: Mysterious Auction\n"
+"Scene Setting: The auction takes place in a mysterious space, hosted by a mysterious figure with an unfathomable aura."
+msgstr ""
+"Olay Türü: Gizemli Müzayede\n"
+"Sahne: Müzayede gizemli bir mekânda kurulur. Başında yüzü seçilmeyen, gücünün derinliği ölçülemeyen gizemli biri vardır."
+
+msgid "SECT_10_STYLE"
+msgstr ""
+"Zarafetinin altında derin hesaplar yatar. Durumu sözle ve ezgiyle yönetmeyi "
+"sever, öldürürken bile üstüne duman kokusu sinmez."
+
+msgid "SECT_11_STYLE"
+msgstr ""
+"Titiz ve ince eleyip sık dokuyandır, teknikte en üstünü arar. Dövüşte "
+"sonradan devreye giren dizilimlerle rakibi tersine çevirir, adım adım "
+"ilerler."
+
+msgid "SECT_12_RANK_ELDER"
+msgstr "Köşk Kıdemlisi"
+
+msgid "SECT_12_RANK_INNER"
+msgstr "Buyruk Sahibi"
+
+msgid "SECT_12_RANK_OUTER"
+msgstr "Gece Bekçisi"
+
+msgid "SECT_12_RANK_PATRIARCH"
+msgstr "Şehir Beyi"
+
+msgid "SECT_12_STYLE"
+msgstr ""
+"Dayanıklı ve inatçıdır, zorlukta güçlenir. Açık sözlü, dürüst ama uzak "
+"görüşlüdür, kendi insanını canı pahasına korur."
+
+msgid "SECT_13_STYLE"
+msgstr ""
+"İlkelerine bağlıdır, adaleti üstün tutar. Şeytan avında öndedir, "
+"eğilmektense kırılmayı yeğler."
+
+msgid "SECT_14_STYLE"
+msgstr ""
+"Güçlü olan haklıdır, canının istediğini yapar. Mutlak güce ve kıyıma tapar, "
+"bütün canlıları yem görür."
+
+msgid "SECT_1_STYLE"
+msgstr ""
+"Aklı berrak, nefsi terbiyelidir, sözü özü birdir. Kılıca da gönle de değer "
+"verir, kendi özünü tanımayı öne koyar."
+
+msgid "SECT_2_RANK_ELDER"
+msgstr "Onursal Kıdemli"
+
+msgid "SECT_2_RANK_INNER"
+msgstr "Canavar Terbiyecisi"
+
+msgid "SECT_2_RANK_OUTER"
+msgstr "Maiyet"
+
+msgid "SECT_2_RANK_PATRIARCH"
+msgstr "Vadi Beyi"
+
+msgid "SECT_2_STYLE"
+msgstr ""
+"Sözünü sakınmaz, güce ve yiğitliğe değer verir, avı ve göğüs göğüse dövüşü "
+"yüceltir."
+
+msgid "SECT_3_RANK_ELDER"
+msgstr "Ayna Taşıyıcısı"
+
+msgid "SECT_3_RANK_INNER"
+msgstr "Vâris"
+
+msgid "SECT_3_RANK_OUTER"
+msgstr "Ayna Hizmetlisi"
+
+msgid "SECT_3_RANK_PATRIARCH"
+msgstr "Ayna Efendisi"
+
+msgid "SECT_3_STYLE"
+msgstr ""
+"Sakin ve inceliklidir. Sertliği yumuşaklıkla yener, rakibin gücünü ödünç "
+"alıp ona karşı kullanır."
+
+msgid "SECT_4_RANK_ELDER"
+msgstr "Yargıç"
+
+msgid "SECT_4_RANK_INNER"
+msgstr "Ecel Elçisi"
+
+msgid "SECT_4_RANK_OUTER"
+msgstr "Hayalet Asker"
+
+msgid "SECT_4_RANK_PATRIARCH"
+msgstr "Salon Efendisi"
+
+msgid "SECT_4_STYLE"
+msgstr ""
+"Sözü soğuk ve duygusuzdur. Karmaya saygı duyar ama kıyımdan çekinmez, işin "
+"çabuk bitmesine ve sonuca bakar."
+
+msgid "SECT_5_RANK_ELDER"
+msgstr "Ceza Elçisi"
+
+msgid "SECT_5_RANK_INNER"
+msgstr "Gölge Suikastçısı"
+
+msgid "SECT_5_RANK_OUTER"
+msgstr "Gözcü"
+
+msgid "SECT_5_RANK_PATRIARCH"
+msgstr "Kule Beyi"
+
+msgid "SECT_5_STYLE"
+msgstr ""
+"Arzularıyla ve bedelleriyle açıkça yüzleşir, karanlıktan korkmaz, saldırıda "
+"ustadır."
+
+msgid "SECT_6_RANK_ELDER"
+msgstr "Koruyucu"
+
+msgid "SECT_6_RANK_INNER"
+msgstr "Büyüleyici Peri"
+
+msgid "SECT_6_RANK_OUTER"
+msgstr "Hizmetli Çocuk"
+
+msgid "SECT_6_RANK_PATRIARCH"
+msgstr "Saray Efendisi"
+
+msgid "SECT_6_STYLE"
+msgstr ""
+"Tatlı dillidir, arzularla ve durumlarla oynamayı iyi bilir, sertliği "
+"yumuşaklıkla yener."
+
+msgid "SECT_7_RANK_ELDER"
+msgstr "Baş Keşiş"
+
+msgid "SECT_7_RANK_INNER"
+msgstr "Gezgin Keşiş"
+
+msgid "SECT_7_RANK_OUTER"
+msgstr "Dünyevi Mürit"
+
+msgid "SECT_7_RANK_PATRIARCH"
+msgstr "Başrahip"
+
+msgid "SECT_7_STYLE"
+msgstr ""
+"Ağırbaşlı ve sağlamdır. Ruhları yatıştırır, kötülüğü bastırır, az konuşur "
+"ama kararlıdır."
+
+msgid "SECT_8_RANK_ELDER"
+msgstr "Koruyucu"
+
+msgid "SECT_8_RANK_INNER"
+msgstr "Gölge Muhafız"
+
+msgid "SECT_8_RANK_OUTER"
+msgstr "Gözcü"
+
+msgid "SECT_8_RANK_PATRIARCH"
+msgstr "Tarikat Efendisi"
+
+msgid "SECT_8_STYLE"
+msgstr ""
+"Gizli iş görür, çabuk karar verir. Adına değil sonuca bakar, sinsice "
+"yaklaşıp ansızın vurmakta ustadır."
+
+msgid "SECT_9_RANK_ELDER"
+msgstr "Baş Onursal Kıdemli"
+
+msgid "SECT_9_RANK_INNER"
+msgstr "Kâhya"
+
+msgid "SECT_9_RANK_OUTER"
+msgstr "Çırak"
+
+msgid "SECT_9_RANK_PATRIARCH"
+msgstr "Şehir Beyi"
+
+msgid "SECT_9_STYLE"
+msgstr ""
+"Gerçekçi ve açıkgözdür. Ticarete ve itibara değer verir, kuralı ve düzeni "
+"korur."
+
+msgid "elder"
+msgstr "Kıdemli"
+
+msgid "inner_disciple"
+msgstr "İç Mürit"
+
+msgid "outer_disciple"
+msgstr "Dış Mürit"
+
+msgid "World lore and history"
+msgstr "Dünya düzeni ve tarihi"

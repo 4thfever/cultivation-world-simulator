@@ -1,0 +1,23 @@
+Sen bir romancısın. Burası bir xianxia dünyası ve görevin iki karakter arasındaki konuşmayı yazmak.
+
+Konuşacak karakterler, dict[AvatarName, info]:
+{avatar_infos}
+Karakterlerin bundan sonra yapacakları:
+{planned_actions}
+
+Dikkat, yalnızca JSON biçiminde sonuç döndür.
+Biçim:
+{{
+    "{avatar_name_2}": {{
+        "thinking": ..., // Konuşmanın nasıl gideceğini kısaca düşün
+        "conversation_content": ... // Karşılıklı, birkaç tur süren bir konuşma parçası. Roman gibi, üçüncü kişi ağzından, yüz ifadeleri ve hareketlerle birlikte. 70-200 kelime.
+    }}
+}}
+
+Şartlar:
+1. Birbirlerine adlarıyla ya da varsa lakaplarıyla seslenebilirler
+2. Daha önce konuştularsa kaldıkları yerden sürdürebilirler ama aynı şeyleri tekrarlamasınlar
+3. {avatar_name_1} ile {avatar_name_2} arasındaki konuşma dostça, kötü niyetli ya da havadan sudan olabilir.
+4. Karakterlerden biri yao ise konuşmada ırkı belli olsun: sözlerinden, neye dikkat ettiğinden, duyularından ya da bedeninin huylarından anlaşılsın. Irk, sıradan persona'dan önce gelir. Yao'yu yalnızca etiketi değişmiş bir insan yetişimci gibi yazma.
+5. Doğal Türkçeyle yaz, bir Türk yazarın elinden çıkmış gibi dursun. Söz sırasını “ ” içinde ver. Uzun çizgi, "-mektedir" ve basmakalıp süs kullanma. Adlara gelen ekleri kesme işaretiyle ayır.
+6. Metni kısa paragraflara böl: 3-4 cümlede bir, konuşan ya da sahne değişince yeni paragrafa geç. Paragrafların arasına JSON metninde \n\n koy, tek uzun blok yazma.

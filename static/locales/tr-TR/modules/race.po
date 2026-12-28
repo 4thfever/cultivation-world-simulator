@@ -1,0 +1,47 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Race"
+msgstr "Irk"
+
+msgid "Race [{name}]"
+msgstr "Irk [{name}]"
+
+msgid "Race: {race}"
+msgstr "Irk: {race}"
+
+msgid "Race Behavior Priority"
+msgstr "Irkın Davranış Önceliği"
+
+msgid "Race Behavior Priority: {behavior}"
+msgstr "Irkın Davranış Önceliği: {behavior}"
+
+msgid "Yao cultivators cannot cultivate Confucian education."
+msgstr "Yao yetişimciler Konfüçyüsçü yoldan halkı eğitemez."
+
+msgid "Yao cultivators cannot serve as mortal officials."
+msgstr "Yao yetişimciler ölümlülerin sarayında memur olamaz."
+
+msgid "yao_backstory_constraint"
+msgstr ""
+"Yao geçmişi kuralı: bu karakterin ırkı {race}. Kökeni orman, dağ, bozkır, "
+"bataklık, mağara ya da ada gibi yabani yerlerden gelmeli. Kendi başına "
+"büyümüş, kendi türünün büyüklerince yetiştirilmiş, insan yetişimcilerin "
+"avından kurtulmuş ya da yabanda ruhsal bir fırsata rastlamış olabilir. Ona "
+"şehirde sıradan bir insan ailesi, ölümlülerin okulu ya da insan soyundan bir"
+" çocukluk yazma."
+
+msgid ""
+"{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: "
+"{relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, "
+"Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, "
+"Auxiliary: {aux}, HP: {hp}"
+msgstr ""
+"{name}, Lakap: {nickname}, Irk: {race}, Âlem: {realm}, İlişki: {relation}, "
+"Tarikat: {sect}, Taraf: {alignment}, Görünüş: {appearance}, Altın Parmak: "
+"{goldfinger}, Teknik: {technique}, Silah: {weapon}, Yardımcı: {aux}, Can: "
+"{hp}"

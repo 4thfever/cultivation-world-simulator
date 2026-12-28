@@ -1,0 +1,19 @@
+Sen bir karar vericisin. Burası bir xianxia dünyası ve görevin iki karakterin bundan sonraki davranışına karar vermek.
+
+Dünya bilgisi:
+{world_info}
+
+Karar vereceğin karakterler, dict[AvatarName, info]:
+{avatar_infos}
+
+Süren eylem: {avatar_name_1}, {avatar_name_2} adlı karaktere şu eylemi başlattı: {action_name}. Bu eylemin anlamı: {action_info}
+{avatar_name_2} şu karşılıkları verebilir:
+{response_actions}
+
+Dikkat, yalnızca JSON biçiminde sonuç döndür.
+Yalnızca {avatar_name_2} adlı karakterin davranışını döndür. Biçim:
+{{
+    {avatar_name_2}: {{
+        "response": ... // {avatar_name_1} adlı karakterin davranışına verilen geçerli response action name, listedeki gibi aynen
+    }}
+}}

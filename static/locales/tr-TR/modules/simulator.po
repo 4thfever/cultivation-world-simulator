@@ -1,0 +1,58 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "(Choosing to replace will sell the old {label})"
+msgstr "(Değiştirmeyi seçersen eski {label} satılır)"
+
+msgid ", keep current '{old_name}'"
+msgstr ", şu anki \"{old_name}\" kalsın"
+
+msgid ", replace old {label} '{old_name}'"
+msgstr ", eski {label} \"{old_name}\" ile değiştirilsin"
+
+msgid ", sell old {label} '{old_name}'"
+msgstr ", eski {label} \"{old_name}\" satılsın"
+
+# Simulator & Event Translations
+msgid ""
+"{avatar_name} passed by {region_name}, found it ownerless, and occupied it."
+msgstr ""
+"{avatar_name} yoldan geçerken sahipsiz bir yer buldu ve oraya yerleşti: "
+"{region_name}."
+
+msgid ""
+"{dynasty_title} has enthroned a new ruler, and {emperor_name} ascends as "
+"emperor."
+msgstr ""
+"{dynasty_title} tahtında yeni bir hükümdar var: {emperor_name} imparator "
+"oldu."
+
+msgid ""
+"Emperor {emperor_name} of {dynasty_title} has passed away at the age of "
+"{age}."
+msgstr ""
+"{dynasty_title} İmparatoru {emperor_name}, {age} yaşında hayata gözlerini "
+"yumdu."
+
+msgid ""
+"A new emperor ascends in {dynasty_title}: {emperor_name} inherits the "
+"throne."
+msgstr "{dynasty_title} tahtına yeni imparator geçti: {emperor_name}."
+
+msgid ""
+"{avatar} neglected governance for too long, losing court reputation and "
+"falling from {old_rank} to {new_rank}."
+msgstr ""
+"{avatar} görevini uzun süre ihmal etti, saray itibarı düştü ve makamı "
+"geriledi: {old_rank} → {new_rank}."

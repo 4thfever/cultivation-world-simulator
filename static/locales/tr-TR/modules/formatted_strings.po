@@ -1,0 +1,56 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " But you already have '{current_auxiliary}'."
+msgstr " Ama elinde zaten \"{current_auxiliary}\" var."
+
+msgid " But you already have '{current_weapon}'."
+msgstr " Ama elinde zaten \"{current_weapon}\" var."
+
+msgid " But you already have『{auxiliary_name}』."
+msgstr " Ama elinde zaten \"{auxiliary_name}\" var."
+
+msgid " But you already have『{weapon_name}』."
+msgstr " Ama elinde zaten \"{weapon_name}\" var."
+
+msgid " This conflicts with your current technique '{current_technique}'."
+msgstr " Bu, şu anki tekniğin \"{current_technique}\" ile çatışıyor."
+
+msgid " This conflicts with your current technique『{technique_name}』."
+msgstr " Bu, şu anki tekniğin \"{technique_name}\" ile çatışıyor."
+
+msgid "Comprehended technique '{technique}', {exchange_result}"
+msgstr "\"{technique}\" tekniğini kavradı, {exchange_result}"
+
+msgid "Comprehended technique『{technique_name}』, {exchange_text}"
+msgstr "\"{technique_name}\" tekniğini kavradı, {exchange_text}"
+
+msgid "Discovered auxiliary『{auxiliary_name}』, {exchange_text}"
+msgstr "\"{auxiliary_name}\" adlı yardımcı ekipmanı buldu, {exchange_text}"
+
+msgid "Discovered weapon『{weapon_name}』, {exchange_text}"
+msgstr "\"{weapon_name}\" adlı silahı buldu, {exchange_text}"
+
+msgid "Found auxiliary equipment '{auxiliary}', {exchange_result}"
+msgstr "\"{auxiliary}\" adlı yardımcı ekipmanı buldu, {exchange_result}"
+
+msgid "Found weapon '{weapon}', {exchange_result}"
+msgstr "\"{weapon}\" adlı silahı buldu, {exchange_result}"
+
+# Formatted Strings
+msgid "{weapon_name}, Proficiency: {proficiency}%"
+msgstr "{weapon_name}, Ustalık: %{proficiency}"
+
+msgid "【{name}】 {gender} {age} years old"
+msgstr "【{name}】 {gender}, {age} yaşında"

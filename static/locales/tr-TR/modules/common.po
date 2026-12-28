@@ -1,0 +1,264 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " (and sold old {item} at reduced price)"
+msgstr " (eskisini ucuza sattı: {item})"
+
+msgid "Animal realms in current area exceed character realm"
+msgstr "Bu bölgedeki hayvanların âlemi karakterinkini aşıyor"
+
+msgid "Assassination failed! Both sides engaged in fierce battle."
+msgstr "Suikast başarısız! İkisi kıyasıya dövüşe tutuştu."
+
+msgid "Breakthrough failed"
+msgstr "Atılım başarısız"
+
+msgid "Breakthrough succeeded"
+msgstr "Atılım başarılı"
+
+msgid "Can only execute in city areas"
+msgstr "Yalnızca şehirlerde yapılabilir"
+
+msgid "Cannot resolve region: {region}"
+msgstr "Bölge bulunamadı: {region}"
+
+msgid "Cannot sell this type: {name}"
+msgstr "Bu tür satılamaz: {name}"
+
+msgid "Casting succeeded! Obtained {realm} {label} '{item}'"
+msgstr "Dövme başarılı! {realm} kademesinde {label} elde edildi: \"{item}\""
+
+msgid "Cultivation has reached bottleneck, cannot continue cultivating"
+msgstr "Yetişim darboğaza vardı, daha fazla ilerleyemez"
+
+msgid "Current HP is full"
+msgstr "Can zaten dolu"
+
+msgid "Current area {region} has no animals"
+msgstr "Bu bölgede hayvan yok: {region}"
+
+msgid "Do not possess equipment: {name}"
+msgstr "Bu ekipman sende yok: {name}"
+
+msgid "Do not possess item/equipment: {name}"
+msgstr "Bu eşya ya da ekipman sende yok: {name}"
+
+msgid "Do not possess material: {name}"
+msgstr "Bu malzeme sende yok: {name}"
+
+msgid ""
+"Forbidden illegal action (missing Ten Thousand Souls Banner or permission)"
+msgstr "Yasak eylem (On Bin Ruh Sancağı ya da izin yok)"
+
+msgid ""
+"Insufficient materials, need {cost} {realm}-tier materials, currently have "
+"{count}"
+msgstr ""
+"Malzeme yetersiz. {realm} kademesinden {cost} malzeme gerekiyor, elindeki "
+"{count}"
+
+msgid "Insufficient spirit stones"
+msgstr "Ruh taşı yetersiz"
+
+msgid "Invalid direction: {direction}"
+msgstr "Geçersiz yön: {direction}"
+
+msgid "Invalid realm: {realm}"
+msgstr "Geçersiz âlem: {realm}"
+
+msgid "Missing HP information"
+msgstr "Can bilgisi eksik"
+
+msgid "Missing target parameter"
+msgstr "Hedef belirtilmemiş"
+
+msgid "Must be in a City to educate people."
+msgstr "Halkı eğitmek için bir şehirde olmalı."
+
+msgid "Not at bottleneck, cannot breakthrough"
+msgstr "Darboğazda değil, atılım yapamaz"
+
+msgid "Not currently in normal area"
+msgstr "Şu an sıradan bir bölgede değil"
+
+msgid "Only evil alignment can execute"
+msgstr "Yalnızca Kötü Yol'dakiler yapabilir"
+
+msgid "Only righteous alignment can execute"
+msgstr "Yalnızca Doğru Yol'dakiler yapabilir"
+
+msgid "Refining succeeded! Obtained {realm} elixir '{item}'"
+msgstr "İksir oldu! {realm} kademesinde iksir elde edildi: \"{item}\""
+
+msgid "Syncing language setting: {lang}..."
+msgstr "Dil ayarı eşitleniyor: {lang}..."
+
+msgid "Target does not exist"
+msgstr "Hedef yok"
+
+msgid "Target is already dead"
+msgstr "Hedef zaten ölü"
+
+msgid "Target realm not specified"
+msgstr "Hedef âlem belirtilmemiş"
+
+msgid "The population of {city} has increased due to {avatar}'s teachings."
+msgstr "{avatar} halkı eğitti, şehrin nüfusu arttı: {city}."
+
+msgid "This area has no shop"
+msgstr "Bu bölgede dükkân yok"
+
+msgid "This cave dwelling has been occupied by {name}, cannot respire"
+msgstr "Bu inziva mağarasının sahibi {name}, burada Qi soluyamazsın"
+
+msgid "Unknown item: {name}"
+msgstr "Bilinmeyen eşya: {name}"
+
+msgid "Your orthodoxy does not support Body Tempering."
+msgstr "Öğretin Beden Sertleştirmeye uygun değil."
+
+msgid "Your orthodoxy does not support Confucian Education."
+msgstr "Öğretin halk eğitimine uygun değil."
+
+msgid "Your orthodoxy does not support Qi Respiration."
+msgstr "Öğretin Qi solumaya uygun değil."
+
+msgid "Your orthodoxy does not support Zen Meditation."
+msgstr "Öğretin Zen meditasyonuna uygun değil."
+
+msgid ""
+"[{region}] is another sect's territory, you are not a disciple of that sect"
+msgstr ""
+"[{region}] başka bir tarikatın toprağı, sen o tarikatın müridi değilsin"
+
+msgid "action_chess"
+msgstr "Satranç"
+
+msgid "action_chess_desc"
+msgstr "Zihnini keskinleştirmek için satranç oynamak."
+
+msgid "action_chess_story_prompt"
+msgstr "İki kişi satranç oynuyor."
+
+msgid "action_devourpeople_short_name"
+msgstr "Canlı Yutma"
+
+msgid "Prefers male cultivators"
+msgstr "Erkek yetişimcileri tercih eder"
+
+msgid "Prefers female cultivators"
+msgstr "Kadın yetişimcileri tercih eder"
+
+msgid "Prefers righteous cultivators"
+msgstr "Doğru Yol'dakileri tercih eder"
+
+msgid "Prefers evil cultivators"
+msgstr "Kötü Yol'dakileri tercih eder"
+
+msgid "Prefers neutral cultivators"
+msgstr "Tarafsız yetişimcileri tercih eder"
+
+msgid "Prefers Confucian cultivators"
+msgstr "Konfüçyüsçü yetişimcileri tercih eder"
+
+msgid "Prefers Daoist cultivators"
+msgstr "Daocu yetişimcileri tercih eder"
+
+msgid "Prefers Buddhist cultivators"
+msgstr "Budist yetişimcileri tercih eder"
+
+msgid "Prefers martial cultivators"
+msgstr "Dövüş yolundakileri tercih eder"
+
+msgid "Prefers worldly cultivators"
+msgstr "Dünya işlerine karışan yetişimcileri tercih eder"
+
+msgid "Prefers orthodox gentlemen"
+msgstr "Geleneğe bağlı âlimleri tercih eder"
+
+msgid "Prefers secluded cultivators"
+msgstr "İnzivadaki yetişimcileri tercih eder"
+
+msgid "Prefers solitary mountain cultivators"
+msgstr "Dağda bayırda tek başına yaşayan yetişimcileri tercih eder"
+
+msgid "Prefers {value}"
+msgstr "Tercihi: {value}"
+
+msgid "official_rank_none"
+msgstr "Makamsız"
+
+msgid "official_rank_county_magistrate"
+msgstr "İlçe Kaymakamı"
+
+msgid "official_rank_commandery_governor"
+msgstr "Sancak Beyi"
+
+msgid "official_rank_provincial_governor"
+msgstr "Eyalet Valisi"
+
+msgid "official_rank_grand_chancellor"
+msgstr "Başvezir"
+
+msgid "dynasty_style_law_and_arms"
+msgstr "Yasa ve Ordu"
+
+msgid "dynasty_style_pure_discourse_and_orthodoxy"
+msgstr "Söyleşi ve Gelenek"
+
+msgid "dynasty_style_civil_governance"
+msgstr "Kalemle Yönetim"
+
+msgid "dynasty_style_elegant_courtly_rule"
+msgstr "Zarif ve Hoşgörülü Yönetim"
+
+msgid "dynasty_style_wild_marches"
+msgstr "Dağ ve Bataklık Töresi"
+
+msgid "dynasty_style_pragmatic_commerce"
+msgstr "Gerçekçilik ve Ticaret"
+
+msgid "dynasty_style_stoic_frontier_guard"
+msgstr "Metin Sınır Bekçiliği"
+
+msgid "dynasty_style_horsemanship_and_arms"
+msgstr "At, Yay ve Savaş"
+
+msgid "dynasty_style_strict_law_and_central_power"
+msgstr "Sıkı Yasa, Güçlü Merkez"
+
+msgid "dynasty_style_pragmatic_conservatism"
+msgstr "Temele Bağlı, Eldekini Koruyan"
+
+msgid "dynasty_style_flexible_statecraft"
+msgstr "Yumuşak Yönetim, Kıvrak Akıl"
+
+msgid "dynasty_style_endure_and_strike_late"
+msgstr "Dayan ve Sonunda Vur"
+
+msgid "dynasty_title_format"
+msgstr "{name} Hanedanı"
+
+msgid "dynasty_royal_house_format"
+msgstr "{surname} Ailesi"
+
+msgid "Action on cooldown, {remain} month(s) remaining"
+msgstr "Eylem beklemede, {remain} ay kaldı"
+
+msgid ""
+"Focus on governance affairs, malevolent incidents, local strongmen, and "
+"political rivals creating obstacles."
+msgstr ""
+"Konu yönetim işleri, kötü ruhlarla karşılaşma, yerel zorbalar ve ayak bağı "
+"olan siyasi rakipler etrafında dönsün."

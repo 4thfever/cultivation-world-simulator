@@ -1,0 +1,84 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "World not initialized"
+msgstr "Dünya henüz kurulmadı"
+
+msgid "Avatar not found"
+msgstr "Karakter bulunamadı"
+
+msgid "Objective set"
+msgstr "Hedef kondu"
+
+msgid "Objective cleared"
+msgstr "Hedef silindi"
+
+msgid "No user objective to clear"
+msgstr "Silinecek bir hedef yok"
+
+msgid "Invalid pic_id for avatar gender"
+msgstr "Seçilen portre bu karakterin cinsiyetine uymuyor"
+
+msgid "Avatar portrait updated"
+msgstr "Karakterin portresi değişti"
+
+msgid "Avatar deleted"
+msgstr "Karakter silindi"
+
+msgid "Finish the active roleplay before deleting this avatar"
+msgstr "Silmeden önce bu karakterin geçtiği rolü ya da konuşmayı bitir"
+
+msgid "Avatar adjustment applied"
+msgstr "Değişiklik uygulandı"
+
+msgid "Invalid pic_id for selected gender"
+msgstr "Seçilen portre seçilen cinsiyete uymuyor"
+
+msgid "Created avatar {avatar_name}"
+msgstr "Karakter oluşturuldu: {avatar_name}"
+
+msgid "Age {age} exceeds the maximum {max_age} for {realm}"
+msgstr "{age} yaş, {realm} için üst sınır olan {max_age} yaşı aşıyor"
+
+msgid "Phenomenon not found"
+msgstr "Gök olayı bulunamadı"
+
+msgid "Phenomenon set to {phenomenon_name}"
+msgstr "Yeni gök olayı: {phenomenon_name}"
+
+msgid "Invalid filename"
+msgstr "Geçersiz dosya adı"
+
+msgid "Game not initialized"
+msgstr "Oyun henüz kurulmadı"
+
+msgid "Invalid save name"
+msgstr "Geçersiz kayıt adı"
+
+msgid "Save failed"
+msgstr "Kaydedilemedi"
+
+msgid "Save deleted"
+msgstr "Kayıt silindi"
+
+msgid "File not found"
+msgstr "Dosya bulunamadı"
+
+msgid "Game loaded"
+msgstr "Oyun yüklendi"
+
+msgid "Load failed: {error}"
+msgstr "Yüklenemedi: {error}"
+
+msgid "Game reset to idle"
+msgstr "Oyun başa döndü"
+
+msgid "Game paused"
+msgstr "Oyun duraklatıldı"
+
+msgid "Game resumed"
+msgstr "Oyun devam ediyor"

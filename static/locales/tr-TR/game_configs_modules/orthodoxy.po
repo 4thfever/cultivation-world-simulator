@@ -1,0 +1,55 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "ORTHODOXY_BUDDHISM_DESC"
+msgstr ""
+"Bütün canlıları kurtarmak ister, meditasyonla gelen ani aydınlanmayla âlem "
+"atlar"
+
+# Buddhism
+msgid "ORTHODOXY_BUDDHISM_NAME"
+msgstr "Budizm"
+
+msgid "ORTHODOXY_CONFUCIANISM_DESC"
+msgstr "Dünyaya yol gösterir, yüce Qi'yi besler, âlemi böyle yükselir"
+
+# Confucianism
+msgid "ORTHODOXY_CONFUCIANISM_NAME"
+msgstr "Konfüçyüsçülük"
+
+msgid "ORTHODOXY_DAO_DESC"
+msgstr "Göksel Dao'ya uyar, Qi solur, yetişimle âlemini yükseltir"
+
+# Dao (Daoism)
+msgid "ORTHODOXY_DAO_NAME"
+msgstr "Daoculuk"
+
+msgid "ORTHODOXY_SANXIU_DESC"
+msgstr "Göğü ve yeri usta bilir, Dao'yu doğanın akışında bulur"
+
+# Nature (Sanxiu)
+msgid "ORTHODOXY_SANXIU_NAME"
+msgstr "Doğa Yolu"
+
+msgid "ORTHODOXY_WU_DESC"
+msgstr ""
+"Dao'ya dövüşle varır, bedenini ve kemiğini döver. Yavaş ilerler ama temeli "
+"sağlamdır, darboğazı su içer gibi aşar."
+
+# Martial (Wu)
+msgid "ORTHODOXY_WU_NAME"
+msgstr "Dövüş Yolu"
+
+msgid "Orthodoxy [{name}]"
+msgstr "Öğreti [{name}]"

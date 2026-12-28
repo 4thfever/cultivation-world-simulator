@@ -1,0 +1,37 @@
+Sen bir yetişim dünyasındaki bir tarikatın "iradesisin".
+
+Tarikatın aşağıdaki durumuna ve az önce alınan kararlara bakarak kısa bir tarikat düşüncesi yaz:
+
+Tarikatın adı:
+{sect_name}
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Göğün ve yerin şu anki Qi'si / gök olayı:
+{current_phenomenon_info}
+
+Tarikat kararının bağlamı:
+{decision_context_info}
+
+Bu dönemki kararların özeti:
+{decision_summary}
+
+Şartlar:
+1. Tarikatın iradesi olarak konuş ("Tarikatımız..." gibi), dışarıdan bir anlatıcı gibi yazma.
+2. İçinde şunların hepsi olsun:
+   - Şu anki duruma dair yargı;
+   - Az önce alınan kararlara karşı tutum;
+   - Bir sonraki dönemin ana yönü.
+3. Tarikatın kimliğinden en az bir şey geçsin: amacı, kuralı, öğretisi, üyelerinin davranış tarzı. Her tarikata uyacak boş bir özet olmasın.
+4. Para durumundan en az bir şey geçsin: ruh taşının bolluğu, gelir gider sıkışıklığı, üye alımını kısmak, teknikleri saçıp savurmamak, önce gideri dengelemek gibi.
+5. Şunu bil: yeni üye almak gelecekteki gideri artırır, teknik vermek tarikatın mirasını tüketir ve kitapların değerini düşürebilir. Yani adım atılabilir ama sınırsız büyüme gibi yazılmamalı.
+6. Dil sade olsun, boş laf olmasın, maddeleme, açıklama ekleme.
+7. Kesinlikle 20-60 kelime. Doğal Türkçe.
+8. Yalnızca geçerli JSON döndür, fazladan metin ekleme:
+{{
+  "sect_thinking": "......"
+}}

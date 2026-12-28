@@ -1,0 +1,272 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. material.csv: 普通的黑色铁矿，质地坚硬，适合打造练气期...
+msgid "MATERIAL_101_DESC"
+msgstr ""
+"Sıradan kara demir cevheri. Serttir, Qi Arıtma kademesinde hazine dövmeye "
+"uygundur"
+
+#. material.csv: 玄铁
+msgid "MATERIAL_101_NAME"
+msgstr "Kara Demir"
+
+#. material.csv: 通体赤红的铜矿，蕴含火灵之力，是筑基期炼...
+msgid "MATERIAL_102_DESC"
+msgstr ""
+"Baştan aşağı kızıl bakır cevheri. Ateş gücü taşır, Temel Kurma kademesinde "
+"hazine dövmenin alışılmış malzemesidir"
+
+#. material.csv: 赤精铜
+msgid "MATERIAL_102_NAME"
+msgstr "Kızıl Öz Bakır"
+
+#. material.csv: 银白色的稀有金属，延展性极佳且能传导灵力...
+msgid "MATERIAL_103_DESC"
+msgstr ""
+"Gümüş renkli ender metal. Çok iyi işlenir, ruh gücünü iletir, Altın Çekirdek"
+" kademesindeki hazinelere uygundur"
+
+#. material.csv: 秘银
+msgid "MATERIAL_103_NAME"
+msgstr "Mithril"
+
+#. material.csv: 锐气逼人的金色矿石，坚不可摧，乃是元婴期...
+msgid "MATERIAL_104_DESC"
+msgstr ""
+"Keskinliği yüze vuran altın renkli cevher. Kırılmaz, Yeni Doğan Ruh "
+"kademesinde kişinin can hazinesini dövmek için en üstün malzemedir"
+
+#. material.csv: 庚金
+msgid "MATERIAL_104_NAME"
+msgstr "Geng Metali"
+
+#. material.csv: 奇草提炼的精华，具有神奇的治愈效果...
+msgid "MATERIAL_10_DESC"
+msgstr "Tuhaf ottan süzülen öz, şaşırtıcı bir şifa gücü vardır"
+
+#. material.csv: 奇草精华
+msgid "MATERIAL_10_NAME"
+msgstr "Tuhaf Ot Özü"
+
+#. material.csv: 灵木的珍贵木心，蕴含浓郁灵力，是制作法器...
+msgid "MATERIAL_11_DESC"
+msgstr ""
+"Ruh ağacının değerli yüreği. Yoğun ruh gücü taşır, hazine yapımının ana "
+"malzemesidir"
+
+#. material.csv: 灵木心
+msgid "MATERIAL_11_NAME"
+msgstr "Ruh Ağacı Yüreği"
+
+#. material.csv: 沙漠仙人掌的灵药刻刺，能解百毒，制成针剂...
+msgid "MATERIAL_12_DESC"
+msgstr ""
+"Çöl kaktüsünün ruh ilacı taşıyan dikeni. Yüz çeşit zehri söker, iğne "
+"yapılınca etkisi belirgindir"
+
+#. material.csv: 仙人掌刺
+msgid "MATERIAL_12_NAME"
+msgstr "Kaktüs Dikeni"
+
+#. material.csv: 寒霜雪莲的洁白花瓣，蕴含极寒之气，是寒性...
+msgid "MATERIAL_13_DESC"
+msgstr ""
+"Kırağı Kar Nilüferi'nin ak yaprağı. Dondurucu bir Qi taşır, soğuk nitelikli "
+"ilaçlar için en iyi seçimdir"
+
+#. material.csv: 雪莲花瓣
+msgid "MATERIAL_13_NAME"
+msgstr "Kar Nilüferi Yaprağı"
+
+#. material.csv: 水灵芝的蓝色孢子，能增强水行修炼者的灵力...
+msgid "MATERIAL_14_DESC"
+msgstr ""
+"Su Lingzhisi'nin mavi sporu, Su yetişimcisinin ruh gücü akışını artırır"
+
+#. material.csv: 灵芝孢子
+msgid "MATERIAL_14_NAME"
+msgstr "Lingzhi Sporu"
+
+#. material.csv: 雪绒花的纯白花蕊，具有安神镇静功效，是冥...
+msgid "MATERIAL_15_DESC"
+msgstr ""
+"Edelvaysın bembeyaz çiçek özü. Sinirleri yatıştırır, meditasyona yardımcı "
+"olması için biçilmiş kaftandır"
+
+#. material.csv: 雪绒花蕊
+msgid "MATERIAL_15_NAME"
+msgstr "Edelvays Çiçek Özü"
+
+#. material.csv: 千年古松的珍贵松脂，晶莹如琥珀，蕴含浓郁...
+msgid "MATERIAL_16_DESC"
+msgstr ""
+"Bin Yıllık Çam'ın değerli reçinesi. Kehribar gibi parlar, yoğun ruh gücü "
+"taşır, üst düzey hazine dövmenin ender malzemesidir"
+
+#. material.csv: 古松松脂
+msgid "MATERIAL_16_NAME"
+msgstr "Kadim Çam Reçinesi"
+
+#. material.csv: 五谷灵稻提炼的精华，能快速强化体质，是体...
+msgid "MATERIAL_17_DESC"
+msgstr ""
+"Beş Tahıl Ruh Pirinci'nden süzülen öz. Bedeni hızla güçlendirir, beden "
+"yetişimi iksirlerinin ana maddesidir"
+
+#. material.csv: 灵稻精华
+msgid "MATERIAL_17_NAME"
+msgstr "Ruh Pirinci Özü"
+
+#. material.csv: 撼地神牛的独角，蕴含厚重的大地之力，是炼...
+msgid "MATERIAL_18_DESC"
+msgstr ""
+"Yer Sarsan Tanrısal Boğa'nın tek boynuzu. Toprağın ağır gücünü taşır, ağır "
+"hazine ve savunma dizilim diski yapımında en üstün malzemedir"
+
+#. material.csv: 神牛角
+msgid "MATERIAL_18_NAME"
+msgstr "Tanrısal Boğa Boynuzu"
+
+#. material.csv: 九曲清音竹中最精华的一节，敲击时能发出安...
+msgid "MATERIAL_19_DESC"
+msgstr ""
+"Dokuz Kıvrımlı Berrak Sesli Bambu'nun en özlü boğumu. Vurulunca gönlü "
+"dinginleştiren berrak bir ses verir, sesle vuran hazineler için eşsiz "
+"malzemedir"
+
+#. material.csv: 清音竹节
+msgid "MATERIAL_19_NAME"
+msgstr "Berrak Sesli Bambu Boğumu"
+
+#. material.csv: 灵性充沛的兔子细毛，质地柔软温暖，适合编...
+msgid "MATERIAL_1_DESC"
+msgstr ""
+"Ruh gücü dolu tavşanın ince tüyü. Yumuşak ve sıcaktır, soğuktan koruyan "
+"giysi dokumaya uygundur"
+
+#. material.csv: 灵兔毛
+msgid "MATERIAL_1_NAME"
+msgstr "Ruh Tavşanı Tüyü"
+
+#. material.csv: 冰魄骨蛇的内丹所在，虽为极寒之物，但吞服...
+msgid "MATERIAL_20_DESC"
+msgstr ""
+"Buz Ruhlu Kemik Yılan'ın iç çekirdeğinin durduğu yer. Buz gibidir ama yutan "
+"yetişimcinin soğuk Qi'ye yatkınlığını çok artırır, soğuk tekniklere çalışan "
+"için paha biçilmezdir"
+
+#. material.csv: 冰魄蛇胆
+msgid "MATERIAL_20_NAME"
+msgstr "Buz Ruhlu Yılan Ödü"
+
+#. material.csv: 叶面上天生带有星辰纹路的草叶，蕴含纯净的...
+msgid "MATERIAL_21_DESC"
+msgstr ""
+"Üstünde doğuştan yıldız çizgileri olan yaprak. Arı yıldız gücü taşır, yıldız"
+" nitelikli iksirlerin ana malzemesidir"
+
+#. material.csv: 星纹叶
+msgid "MATERIAL_21_NAME"
+msgstr "Yıldız Çizgili Yaprak"
+
+#. material.csv: 涅盘赤果的果核，即便果肉枯萎，核心仍锁有...
+msgid "MATERIAL_22_DESC"
+msgstr ""
+"Nirvana Kızıl Meyvesi'nin çekirdeği. Meyvenin eti kurusa da özünde sönmeyen "
+"bir tutam yaşam saklıdır, uzun ömür iksirinin ve en üstün yara ilacının "
+"anahtarıdır"
+
+#. material.csv: 赤果核
+msgid "MATERIAL_22_NAME"
+msgstr "Kızıl Meyve Çekirdeği"
+
+#. material.csv: 凶猛魔狼的锋利狼牙，蕴含魔力，是锻造利器...
+msgid "MATERIAL_2_DESC"
+msgstr ""
+"Azgın iblis kurdunun keskin dişi. İblis kudreti taşır, keskin silah dövmek "
+"için değerli malzemedir"
+
+#. material.csv: 魔狼牙
+msgid "MATERIAL_2_NAME"
+msgstr "İblis Kurdu Dişi"
+
+#. material.csv: 青云鹿的羼玉之角，蕴含清灵之气，是炼丹的...
+msgid "MATERIAL_3_DESC"
+msgstr ""
+"Mavi Bulut Geyiği'nin yeşimi andıran boynuzu. Berrak bir ruh Qi'si taşır, "
+"simyada üstün nitelikli ilaç malzemesidir"
+
+#. material.csv: 青云鹿角
+msgid "MATERIAL_3_NAME"
+msgstr "Mavi Bulut Geyiği Boynuzu"
+
+#. material.csv: 暗影豹的锋利爪子，轻盈而德，能增强武器的...
+msgid "MATERIAL_4_DESC"
+msgstr ""
+"Gölge Parsı'nın keskin pençesi. Hafif ve çeviktir, silahı daha atik kılar"
+
+#. material.csv: 暗影豹爪
+msgid "MATERIAL_4_NAME"
+msgstr "Gölge Parsı Pençesi"
+
+#. material.csv: 碧海龙龟的古老甲片，坚不可摧，蕴含海洋灵...
+msgid "MATERIAL_5_DESC"
+msgstr ""
+"Mavi Deniz Ejderha Kaplumbağası'nın kadim kabuk parçası. Kırılmaz, denizin "
+"ruh gücünü taşır, en üstün zırh malzemesidir"
+
+#. material.csv: 龙龟甲片
+msgid "MATERIAL_5_NAME"
+msgstr "Ejderha Kaplumbağası Kabuğu"
+
+#. material.csv: 石甲山熊的珍贵熊胆，能增强体质和力量，是...
+msgid "MATERIAL_6_DESC"
+msgstr ""
+"Taş Zırhlı Dağ Ayısı'nın değerli ödü. Bedeni ve gücü artırır, beden "
+"yetişimcisi için değerli bir ilaçtır"
+
+#. material.csv: 山熊胆
+msgid "MATERIAL_6_NAME"
+msgstr "Dağ Ayısı Ödü"
+
+#. material.csv: 风速马的飘逸鬃毛，轻如风羽，能用于炼制速...
+msgid "MATERIAL_7_DESC"
+msgstr ""
+"Yel Atı'nın savrulan yelesi. Rüzgârdaki tüy kadar hafiftir, hız "
+"hazinelerinin yapımında kullanılır"
+
+#. material.csv: 风速马鬃
+msgid "MATERIAL_7_NAME"
+msgstr "Yel Atı Yelesi"
+
+#. material.csv: 熔岩蜥蜴的赤红鳞片，耐高温且蕴含火系灵力...
+msgid "MATERIAL_8_DESC"
+msgstr ""
+"Lav Kertenkelesi'nin kızıl pulu. Yüksek ısıya dayanır, Ateş ruh gücü taşır, "
+"Ateş hazinelerinin ana malzemesidir"
+
+#. material.csv: 熔岩鳞片
+msgid "MATERIAL_8_NAME"
+msgstr "Lav Pulu"
+
+#. material.csv: 毒瘴蛙的毒素囊袋，内含剧毒，是炼制毒类丹...
+msgid "MATERIAL_9_DESC"
+msgstr ""
+"Zehirli Sis Kurbağası'nın zehir kesesi. Öldürücü zehir taşır, zehirli "
+"iksirlerin ender malzemesidir"
+
+#. material.csv: 毒瘴囊
+msgid "MATERIAL_9_NAME"
+msgstr "Zehirli Sis Kesesi"

@@ -1,0 +1,173 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "bought"
+msgstr "satın aldı"
+
+msgid "bought and consumed"
+msgstr "satın alıp içti"
+
+msgid "bought and equipped"
+msgstr "satın alıp kuşandı"
+
+# Action: Buy
+msgid "buy_action_name"
+msgstr "Satın Alma"
+
+msgid "buy_description"
+msgstr "Şehirde eşya, ekipman ya da iksir al"
+
+msgid "buy_requirements"
+msgstr "Şehirde olmalı ve parası yetmeli"
+
+# Action: HelpPeople
+msgid "help_people_action_name"
+msgstr "Halka Yardım"
+
+msgid "help_people_description"
+msgstr "Şehir halkına yardım et, az miktarda ruh taşı harcar"
+
+msgid "help_people_requirements"
+msgstr "Yalnızca şehirlerde yapılır, yeterli ruh taşı gerekir"
+
+# Action: Mine
+msgid "mine_action_name"
+msgstr "Madencilik"
+
+msgid "mine_description"
+msgstr "Bulunulan bölgedeki damarlardan cevher çıkar"
+
+msgid "mine_requirements"
+msgstr ""
+"Maden damarı bulunan sıradan bir bölgede olmalı, karakterin âlemi "
+"damarınkinden düşük olmamalı"
+
+# Action: Move (Base)
+msgid "move_action_name"
+msgstr "Hareket"
+
+# Action: MoveAwayFromAvatar
+msgid "move_away_from_avatar_action_name"
+msgstr "Birinden Uzaklaşma"
+
+msgid "move_away_from_avatar_description"
+msgstr "Belirtilen karakterden sürekli uzaklaş"
+
+msgid "move_away_from_avatar_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: MoveAwayFromRegion
+msgid "move_away_from_region_action_name"
+msgstr "Bölgeden Ayrılma"
+
+msgid "move_away_from_region_description"
+msgstr "Belirtilen bölgeden ayrıl"
+
+msgid "move_away_from_region_requirements"
+msgstr "Kısıtlama yok"
+
+msgid "move_description"
+msgstr "Göreli bir konuma git"
+
+# Action: MoveToAvatar
+msgid "move_to_avatar_action_name"
+msgstr "Birine Gitme"
+
+msgid "move_to_avatar_description"
+msgstr "Belirtilen karakterin yanına git"
+
+msgid "move_to_avatar_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: MoveToDirection
+msgid "move_to_direction_action_name"
+msgstr "Gez ve Keşfet"
+
+msgid "move_to_direction_description"
+msgstr "Bir yöne doğru bilinmeyen yerleri keşfet"
+
+msgid "move_to_direction_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: MoveToRegion
+msgid "move_to_region_action_name"
+msgstr "Bölgeye Gitme"
+
+msgid "move_to_region_description"
+msgstr "Belirtilen bölgeye git"
+
+msgid "move_to_region_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: Sell
+msgid "sell_action_name"
+msgstr "Satma"
+
+msgid "sell_description"
+msgstr "Şehirde bir tür eşyanın tamamını ya da üzerindeki ekipmanı sat"
+
+msgid "sell_requirements"
+msgstr "Şehirde olmalı, satılacak eşya ya da ekipmanı bulunmalı"
+
+msgid "wilderness"
+msgstr "yaban"
+
+msgid "{avatar} attempted to move but target is invalid"
+msgstr "{avatar} gitmek istedi ama hedef geçersiz"
+
+msgid "{avatar} begins helping people in town"
+msgstr "{avatar} şehirde halka yardım etmeye başladı"
+
+msgid "{avatar} sold {item} in town"
+msgstr "{avatar} şehirde bir şey sattı: {item}"
+
+msgid "plant_action_name"
+msgstr "Ekin Ekme"
+
+msgid "plant_description"
+msgstr "Ekin ekip az miktarda ruh taşı kazan. 6 ay sürer."
+
+msgid "plant_requirements"
+msgstr "Sıradan bir bölgede olmalı"
+
+msgid "{avatar} begins planting at {location}"
+msgstr "{avatar} ekin ekmeye başladı. Yer: {location}"
+
+msgid "{avatar} finished planting, earned {stones} Spirit Stones"
+msgstr "{avatar} hasadı kaldırdı, {stones} ruh taşı kazandı"
+
+# POI actions
+msgid "move_to_poi_action_name"
+msgstr "Bir Yere Gitme"
+
+msgid "move_to_poi_description"
+msgstr "Bilinen bir yere git"
+
+msgid "move_to_poi_requirements"
+msgstr "O yeri bilmesi gerekir"
+
+msgid "{avatar} begins moving toward {poi}"
+msgstr "{avatar} yola çıktı. Hedef: {poi}"
+
+msgid "Cannot resolve point of interest: {poi}"
+msgstr "Yer bulunamadı: {poi}"
+
+msgid "Point of interest has expired"
+msgstr "O yer artık yok"
+
+msgid "Point of interest is unknown"
+msgstr "O yer bilinmiyor"
+
+msgid "Point of interest is out of bounds"
+msgstr "O yer harita dışında"

@@ -1,0 +1,192 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. elixir.csv: 凝聚灵气，辅助练气期修士突破瓶颈的丹药（...
+msgid "ELIXIR_3001_DESC"
+msgstr ""
+"Qi'yi toplar, Qi Arıtma âlemindeki yetişimcinin darboğazı aşmasına yardım "
+"eder (etkisi 5 yıl sürer)."
+
+#. elixir.csv: 练气破境丹
+msgid "ELIXIR_3001_NAME"
+msgstr "Qi Arıtma Atılım İksiri"
+
+#. elixir.csv: 蕴含筑基真意，辅助筑基期修士突破瓶颈的灵...
+msgid "ELIXIR_3002_DESC"
+msgstr ""
+"Temel Kurma'nın gerçek özünü taşır, bu âlemdeki yetişimcinin darboğazı "
+"aşmasına yardım eder (etkisi 5 yıl sürer)."
+
+#. elixir.csv: 筑基破境丹
+msgid "ELIXIR_3002_NAME"
+msgstr "Temel Kurma Atılım İksiri"
+
+#. elixir.csv: 凝结金丹之气，辅助金丹期修士碎丹成婴（药...
+msgid "ELIXIR_3003_DESC"
+msgstr ""
+"Altın Çekirdek Qi'sini yoğunlaştırır, bu âlemdeki yetişimcinin çekirdeğini "
+"kırıp Yeni Doğan Ruh'u oluşturmasına yardım eder (etkisi 5 yıl sürer)."
+
+#. elixir.csv: 金丹破境丹
+msgid "ELIXIR_3003_NAME"
+msgstr "Altın Çekirdek Atılım İksiri"
+
+#. elixir.csv: 采用凡间珍草炼制，略微延缓衰老（限服一颗...
+msgid "ELIXIR_3005_DESC"
+msgstr ""
+"Ölümlü dünyanın değerli otlarından yapılır, yaşlanmayı biraz geciktirir "
+"(yalnızca bir tane içilir)."
+
+#. elixir.csv: 练气长生丹
+msgid "ELIXIR_3005_NAME"
+msgstr "Qi Arıtma Uzun Ömür İksiri"
+
+#. elixir.csv: 取天地灵草炼制，可延寿十载（限服一颗）。...
+msgid "ELIXIR_3006_DESC"
+msgstr ""
+"Göğün ve yerin ruh otlarından yapılır, ömrü on yıl uzatır (yalnızca bir tane"
+" içilir)."
+
+#. elixir.csv: 筑基长生丹
+msgid "ELIXIR_3006_NAME"
+msgstr "Temel Kurma Uzun Ömür İksiri"
+
+#. elixir.csv: 夺天地造化，凡人服之立毙，金丹修士服之延...
+msgid "ELIXIR_3007_DESC"
+msgstr ""
+"Göğün ve yerin yaratma gücünü alır. Ölümlü içerse o anda ölür, Altın "
+"Çekirdek yetişimcisinin ömrünü otuz yıl uzatır (yalnızca bir tane içilir)."
+
+#. elixir.csv: 金丹长生丹
+msgid "ELIXIR_3007_NAME"
+msgstr "Altın Çekirdek Uzun Ömür İksiri"
+
+#. elixir.csv: 蕴含一丝长生之气，元婴老怪以此续命（限服...
+msgid "ELIXIR_3008_DESC"
+msgstr ""
+"Bir tutam ölümsüzlük Qi'si taşır, Yeni Doğan Ruh âleminin yaşlı kurtları "
+"ömürlerini bununla uzatır (yalnızca bir tane içilir)."
+
+#. elixir.csv: 元婴长生丹
+msgid "ELIXIR_3008_NAME"
+msgstr "Yeni Doğan Ruh Uzun Ömür İksiri"
+
+#. elixir.csv: 燃烧精血换取短暂爆发。3年内战力提升，但...
+msgid "ELIXIR_3009_DESC"
+msgstr ""
+"Öz kanı yakıp kısa bir güç patlaması verir. 3 yıl boyunca dövüş gücü artar, "
+"ama Qi damarları zarar gördüğü için 10 yıl boyunca düşer."
+
+#. elixir.csv: 练气燃血丹
+msgid "ELIXIR_3009_NAME"
+msgstr "Qi Arıtma Kan Yakma İksiri"
+
+#. elixir.csv: 激发潜能的猛药。3年内战力大增，但10年...
+msgid "ELIXIR_3010_DESC"
+msgstr ""
+"Gizli gücü uyandıran sert bir ilaç. 3 yıl boyunca dövüş gücü çok artar, ama "
+"10 yıl boyunca güçsüzlük bırakır."
+
+#. elixir.csv: 筑基燃血丹
+msgid "ELIXIR_3010_NAME"
+msgstr "Temel Kurma Kan Yakma İksiri"
+
+#. elixir.csv: 金丹修士拼命时的选择。3年内战力暴涨，但...
+msgid "ELIXIR_3011_DESC"
+msgstr ""
+"Altın Çekirdek yetişimcisinin canını ortaya koyduğu an. 3 yıl boyunca dövüş "
+"gücü fırlar, ama 10 yıl boyunca ağır yaralı bırakır."
+
+#. elixir.csv: 金丹燃血丹
+msgid "ELIXIR_3011_NAME"
+msgstr "Altın Çekirdek Kan Yakma İksiri"
+
+#. elixir.csv: 燃烧元婴本源。3年内获得毁天灭地的力量，...
+msgid "ELIXIR_3012_DESC"
+msgstr ""
+"Yeni Doğan Ruh'un özünü yakar. 3 yıl boyunca yeri göğü yıkacak güç verir, "
+"ama 10 yıl boyunca neredeyse işe yaramaz hale getirir."
+
+#. elixir.csv: 元婴燃血丹
+msgid "ELIXIR_3012_NAME"
+msgstr "Yeni Doğan Ruh Kan Yakma İksiri"
+
+#. elixir.csv: 普通的疗伤丹药，可恢复练气期修士的伤势（...
+msgid "ELIXIR_3013_DESC"
+msgstr ""
+"Sıradan yara iksiri, Qi Arıtma âlemindeki yetişimcinin yaralarını "
+"iyileştirir (5 yıl sürer)."
+
+#. elixir.csv: 练气回春丹
+msgid "ELIXIR_3013_NAME"
+msgstr "Qi Arıtma Şifa İksiri"
+
+#. elixir.csv: 药力温和醇厚，能快速愈合筑基期修士的肉身...
+msgid "ELIXIR_3014_DESC"
+msgstr ""
+"Etkisi yumuşak ve doludur, Temel Kurma âlemindeki yetişimcinin beden "
+"yaralarını hızla kapatır (5 yıl sürer)."
+
+#. elixir.csv: 筑基回春丹
+msgid "ELIXIR_3014_NAME"
+msgstr "Temel Kurma Şifa İksiri"
+
+#. elixir.csv: 蕴含生机之力，疗伤圣药（持续5年）。...
+msgid "ELIXIR_3015_DESC"
+msgstr "Yaşam gücü taşır, yaraların en üstün ilacıdır (5 yıl sürer)."
+
+#. elixir.csv: 金丹回春丹
+msgid "ELIXIR_3015_NAME"
+msgstr "Altın Çekirdek Şifa İksiri"
+
+#. elixir.csv: 蕴含造化生机，肉身修复极快（持续5年）。...
+msgid "ELIXIR_3016_DESC"
+msgstr ""
+"Yaratılışın yaşam gücünü taşır, bedeni çok hızlı onarır (5 yıl sürer)."
+
+#. elixir.csv: 元婴回春丹
+msgid "ELIXIR_3016_NAME"
+msgstr "Yeni Doğan Ruh Şifa İksiri"
+
+msgid "ELIXIR_3017_DESC"
+msgstr ""
+"Çiçek çiyinden ve ruh otundan yapılır, yüzün rengini ve görünüşü biraz "
+"güzelleştirir (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3017_NAME"
+msgstr "Qi Arıtma Güzellik İksiri"
+
+msgid "ELIXIR_3018_DESC"
+msgstr ""
+"Etkisi daha dengelidir, bedeni ve canlılığı uzun süre besleyip güzelliği öne"
+" çıkarır (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3018_NAME"
+msgstr "Temel Kurma Güzellik İksiri"
+
+msgid "ELIXIR_3019_DESC"
+msgstr ""
+"Altın Çekirdek Qi'si katılmıştır. Güzelliği en parlak halinde uzun süre "
+"tutar, yıllar kolay kolay aşındıramaz (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3019_NAME"
+msgstr "Altın Çekirdek Güzellik İksiri"
+
+msgid "ELIXIR_3020_DESC"
+msgstr ""
+"Yaratılışın Qi'sini taşır, içenin güzelliği en parlak anında donup kalmış "
+"gibi olur (yalnızca bir tane içilir)."
+
+msgid "ELIXIR_3020_NAME"
+msgstr "Yeni Doğan Ruh Güzellik İksiri"

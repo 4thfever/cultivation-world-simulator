@@ -39,6 +39,12 @@
       "label": "Français",
       "html_lang": "fr",
       "enabled": true
+    },
+    {
+      "code": "tr-TR",
+      "label": "Türkçe",
+      "html_lang": "tr",
+      "enabled": true
     }
   ]
 }

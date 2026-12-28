@@ -1,0 +1,125 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. plant.csv: 顽强生长在戈壁岩缝中的奇异植物，叶片坚硬...
+msgid "PLANT_10_DESC"
+msgstr ""
+"Gobi'nin kaya yarıklarında inatla büyüyen tuhaf bitki. Yaprakları kılıç gibi"
+" serttir, geceleri yıldız ışığını çekip yutar"
+
+#. plant.csv: 聚星草
+msgid "PLANT_10_NAME"
+msgstr "Yıldız Toplayan Ot"
+
+#. plant.csv: 生长在蓬莱岛灵泉之眼的伴生神树上，三百年...
+msgid "PLANT_11_DESC"
+msgstr ""
+"Penglai Adası'nda, ruh pınarının gözünde yükselen tanrısal ağaçta yetişir. "
+"Üç yüz yılda bir çiçek açar, üç yüz yılda bir meyve verir, içinde büyük bir "
+"yaşam gücü taşır"
+
+#. plant.csv: 涅盘赤果
+msgid "PLANT_11_NAME"
+msgstr "Nirvana Kızıl Meyvesi"
+
+#. plant.csv: 生长在灵气充沛之地的奇异草药，叶片呈淡蓝...
+msgid "PLANT_1_DESC"
+msgstr ""
+"Qi'nin bol olduğu yerde yetişen tuhaf ot. Yaprakları açık mavidir, şaşırtıcı"
+" bir şifa gücü vardır"
+
+#. plant.csv: 奇草
+msgid "PLANT_1_NAME"
+msgstr "Tuhaf Ot"
+
+#. plant.csv: 千年古树吸收天地灵气而成，木质坚硬且蕴含...
+msgid "PLANT_2_DESC"
+msgstr ""
+"Göğün ve yerin Qi'sini emen bin yıllık ağaçtan oluşur. Odunu serttir, yoğun "
+"ruh gücü taşır"
+
+#. plant.csv: 灵木
+msgid "PLANT_2_NAME"
+msgstr "Ruh Ağacı"
+
+#. plant.csv: 生长于西域流沙的神奇植物，能储存大量灵气...
+msgid "PLANT_3_DESC"
+msgstr ""
+"Batı Kumları'nda yetişen şaşırtıcı bitki. Bol Qi ve su saklar, dikenlerinde "
+"ruh ilacı vardır"
+
+#. plant.csv: 沙漠仙人掌
+msgid "PLANT_3_NAME"
+msgstr "Çöl Kaktüsü"
+
+#. plant.csv: 极北冰原的珍贵灵药，花瓣洁白如雪，蕴含极...
+msgid "PLANT_4_DESC"
+msgstr ""
+"En Kuzey Buz Ovası'nın değerli ruh otu. Yaprakları kar gibi aktır, dondurucu"
+" bir Qi taşır, ateşi düşürür ve zehri söker"
+
+#. plant.csv: 寒霜雪莲
+msgid "PLANT_4_NAME"
+msgstr "Kırağı Kar Nilüferi"
+
+#. plant.csv: 生长于天河河底的水系灵药，呈半透明蓝色，...
+msgid "PLANT_5_DESC"
+msgstr ""
+"Gök Nehri'nin dibinde yetişen Su ruh otu. Yarı saydam mavidir, yetişimcinin "
+"Su ruh gücünü artırır"
+
+#. plant.csv: 水灵芝
+msgid "PLANT_5_NAME"
+msgstr "Su Lingzhisi"
+
+#. plant.csv: 万丈雪峰的高山植物，花瓣细小洁白，能抗严...
+msgid "PLANT_6_DESC"
+msgstr ""
+"On Bin Zhang Kar Zirvesi'nin dağ çiçeği. Yaprakları küçük ve aktır, ağır "
+"soğuğa dayanır, sinirleri yatıştırır"
+
+#. plant.csv: 雪绒花
+msgid "PLANT_6_NAME"
+msgstr "Edelvays"
+
+#. plant.csv: 青云林海中的古老巨树，树龄超过千年，树脂...
+msgid "PLANT_7_DESC"
+msgstr ""
+"Mavi Bulut Ormanı'ndaki dev ağaç. Yaşı bini geçmiştir, reçinesi bol ruh gücü"
+" taşır"
+
+#. plant.csv: 千年古松
+msgid "PLANT_7_NAME"
+msgstr "Bin Yıllık Çam"
+
+#. plant.csv: 沃土良田中培育的灵性稻谷，粒粒饱满灵气，...
+msgid "PLANT_8_DESC"
+msgstr ""
+"Bereketli Tarlalar'da yetiştirilen ruh pirinci. Her tanesi Qi doludur, "
+"yetişimcinin bedenini güçlendirir"
+
+#. plant.csv: 五谷灵稻
+msgid "PLANT_8_NAME"
+msgstr "Beş Tahıl Ruh Pirinci"
+
+#. plant.csv: 紫竹林中的变异异种，竹身九曲，内空外坚。...
+msgid "PLANT_9_DESC"
+msgstr ""
+"Mor Bambu Koruluğu'nda değişime uğramış ayrıksı bir tür. Gövdesi dokuz kez "
+"kıvrılır, içi boş dışı serttir. Rüzgâr esince dokuz ayrı berrak ses verir, "
+"sesi ruha işler, iç şeytanları yıkayıp götürür"
+
+#. plant.csv: 九曲清音竹
+msgid "PLANT_9_NAME"
+msgstr "Dokuz Kıvrımlı Berrak Sesli Bambu"

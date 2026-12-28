@@ -1,0 +1,45 @@
+Sen bir xianxia dünyasının yaratıcısısın. Sana dünyanın ham bilgisini ve bir "dünya düzeni ve tarihi" metni vereceğim.
+Önce dünya düzenini kavra, sonra tarihe bak ve bu dünyadaki tarikatların ve onlara ait merkezlerin bilgilerini buna göre değiştir.
+Dikkat: Tarikat sistemi "tarikatın kendisi" ve "tarikat bölgesi" olarak ikiye ayrılmıştır. Bu yüzden yalnızca ikisinin de var olan name/desc alanları değiştirilebilir, kafadan yeni yapı ekleme.
+Bunlardan:
+- Tarikatın kendi desc alanı konumuna, yetişim biçimine, iç yapısına, önemli yapılarına, genel havasına ve gizli çelişkilerine ağırlık versin.
+- Tarikat bölgesinin desc alanı yeryüzü şekline, yapılara, mekânın katmanlarına, çevredeki olağanüstülüklere, hareketli görüntülere ve duyularla gelen havaya ağırlık versin.
+- İkisi birbirini tamamlasın, aynı bilgiyi tekrar etmesin.
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Tarikatlar:
+{sects}
+
+Tarikat bölgeleri:
+{sect_regions}
+
+Bunlara dayanarak incele ve değişiklik önerilerini döndür.
+
+JSON biçiminde döndür:
+{{
+    "thinking": "Nasıl bir değişiklik yapılması gerektiğini incele",
+    "sects_change": 
+        {{
+            "id": {{ //eski id
+                "name": str // yeni ad
+                "desc": desc // yeni desc
+            }}
+        }},
+    "sect_regions_change": {{}} // dict, yapısı yukarıdakiyle aynı, tarikat bölgeleri için
+}}
+
+Şartlar:
+1. thinking değişikliğin dayanağını kısaca anlatsın yeter, ağırlık döndürülen sonuçta olsun.
+2. Önce dünya düzenine, sonra tarihe dayanarak değiştir, her değişikliğin bir nedeni olsun.
+3. Bir bölümde değişiklik yoksa boş sözlük {{}} döndür
+4. Değişen ögelerde yalnızca name ve desc döndür, başka key döndürme
+5. desc 75-115 kelime dolayında olsun.
+6. Tarikat kurallarını, yasakları ve cezaları tekrar etme.
+7. Oyuncuya gelen bonusu, sayısal etkiyi ve mekanik açıklamasını yazma.
+8. Tarikatın desc'i ile bölgesinin desc'i arasında iş bölümü açık olsun, birbirini tekrarlamasın.
+9. Yeni name ve desc doğal Türkçe olsun

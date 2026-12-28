@@ -1,0 +1,192 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator\n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "BACKGROUND_NPC_ROLE_HERB_VENDOR"
+msgstr "İlaç Tüccarı"
+
+msgid "BACKGROUND_NPC_ROLE_STORYTELLER"
+msgstr "Çayhane Meddahı"
+
+msgid "BACKGROUND_NPC_ROLE_PATROL_RUNNER"
+msgstr "Devriye"
+
+msgid "BACKGROUND_NPC_ROLE_TIDE_GUIDE"
+msgstr "Gelgit Kılavuzu"
+
+msgid "BACKGROUND_NPC_ROLE_DOCK_LABORER"
+msgstr "Rıhtım Hamalı"
+
+msgid "BACKGROUND_NPC_ROLE_MOUNTAIN_GUARD"
+msgstr "Geçit Nöbetçisi"
+
+msgid "BACKGROUND_NPC_ROLE_MINE_SURVIVOR"
+msgstr "Madenden Sağ Çıkan"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_GATE_CHILD"
+msgstr "Kapıdaki Çocuk"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_ERRAND_SERVANT"
+msgstr "Dış Avlu Hizmetlisi"
+
+msgid "BACKGROUND_NPC_ROLE_YAMEN_CLERK"
+msgstr "Konak Kâtibi"
+
+msgid "BACKGROUND_NPC_ROLE_GRAIN_KEEPER"
+msgstr "Ambar Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_BLACK_MARKET_BROKER"
+msgstr "Karaborsacı"
+
+msgid "BACKGROUND_NPC_ROLE_APPRAISER"
+msgstr "Eksper"
+
+msgid "BACKGROUND_NPC_ROLE_MEDICINE_ASSISTANT"
+msgstr "Aktar Çırağı"
+
+msgid "BACKGROUND_NPC_ROLE_TEA_SHED_ELDER"
+msgstr "Çay Ocağındaki İhtiyar"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_FIELD_FARMER"
+msgstr "Ot Tarlacısı"
+
+msgid "BACKGROUND_NPC_ROLE_ALCHEMY_FIREWORKER"
+msgstr "İksir Odası Ocakçısı"
+
+msgid "BACKGROUND_NPC_ROLE_SCRIPTURE_COPYIST"
+msgstr "Kitaplık Yazıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_TENANT"
+msgstr "Tarikat Köylüsü"
+
+msgid "BACKGROUND_NPC_ROLE_IMMORTAL_SEEKING_PARENT"
+msgstr "Ölümsüzlük Arayan Aile"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_BUYER"
+msgstr "Tarikat Satın Almacısı"
+
+msgid "BACKGROUND_NPC_ROLE_HUNTER"
+msgstr "Avcı"
+
+msgid "BACKGROUND_NPC_ROLE_HERB_GATHERER"
+msgstr "Otacı"
+
+msgid "BACKGROUND_NPC_ROLE_FERRYMAN"
+msgstr "Kayıkçı"
+
+msgid "BACKGROUND_NPC_ROLE_CARAVAN_MERCHANT"
+msgstr "Uzak Yol Kervancısı"
+
+msgid "BACKGROUND_NPC_ROLE_POSTAL_COURIER"
+msgstr "Ulak"
+
+msgid "BACKGROUND_NPC_ROLE_INNKEEPER"
+msgstr "Hancı"
+
+msgid "BACKGROUND_NPC_ROLE_BLACKSMITH"
+msgstr "Demirci"
+
+msgid "BACKGROUND_NPC_ROLE_ARTIFACT_SHOPKEEPER"
+msgstr "Hazine Dükkânı Sahibi"
+
+msgid "BACKGROUND_NPC_ROLE_WEAPON_SHOPKEEPER"
+msgstr "Silahçı"
+
+msgid "BACKGROUND_NPC_ROLE_PAWNSHOP_CLERK"
+msgstr "Rehinci Tezgâhtarı"
+
+msgid "BACKGROUND_NPC_ROLE_TAX_COLLECTOR"
+msgstr "Vergi Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_CONSTABLE"
+msgstr "Zabit"
+
+msgid "BACKGROUND_NPC_ROLE_NIGHT_WATCHMAN"
+msgstr "Gece Bekçisi"
+
+msgid "BACKGROUND_NPC_ROLE_HOUSEHOLD_CLERK"
+msgstr "Nüfus Kâtibi"
+
+msgid "BACKGROUND_NPC_ROLE_NOTICE_CRIER"
+msgstr "Tellal"
+
+msgid "BACKGROUND_NPC_ROLE_RELIEF_OFFICER"
+msgstr "Yardım Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_GOVERNMENT_GATEKEEPER"
+msgstr "Konak Kapıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_IMPERIAL_COURIER"
+msgstr "Posta Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_PALACE_ATTENDANT"
+msgstr "Saray Hadımı"
+
+msgid "BACKGROUND_NPC_ROLE_CENSOR_RETAINER"
+msgstr "Müfettişin Adamı"
+
+msgid "BACKGROUND_NPC_ROLE_SHIPWRIGHT"
+msgstr "Tersane Ustası"
+
+msgid "BACKGROUND_NPC_ROLE_SALT_STEWARD"
+msgstr "Tuz Deposu Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_FISHERMAN"
+msgstr "Balıkçı"
+
+msgid "BACKGROUND_NPC_ROLE_PEARL_DIVER"
+msgstr "İnci Avcısı"
+
+msgid "BACKGROUND_NPC_ROLE_CHART_PEDDLER"
+msgstr "Deniz Haritacısı"
+
+msgid "BACKGROUND_NPC_ROLE_PORT_TAX_COLLECTOR"
+msgstr "Liman Vergi Memuru"
+
+msgid "BACKGROUND_NPC_ROLE_SHIP_CAPTAIN"
+msgstr "Kaptan"
+
+msgid "BACKGROUND_NPC_ROLE_POST_STATION_MASTER"
+msgstr "Menzilci"
+
+msgid "BACKGROUND_NPC_ROLE_MINE_FOREMAN"
+msgstr "Maden Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_MINER"
+msgstr "Maden İşçisi"
+
+msgid "BACKGROUND_NPC_ROLE_ORE_APPRAISER"
+msgstr "Maden Eksperi"
+
+msgid "BACKGROUND_NPC_ROLE_MOUNTAIN_PEDDLER"
+msgstr "Dağ Malları Satıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_GINSENG_GATHERER"
+msgstr "Ginseng Toplayıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_LUMBERJACK"
+msgstr "Oduncu"
+
+msgid "BACKGROUND_NPC_ROLE_BEAST_KEEPER"
+msgstr "Ruh Canavarı Bakıcısı"
+
+msgid "BACKGROUND_NPC_ROLE_FORGE_ARTISAN"
+msgstr "Hazine Atölyesi Ustası"
+
+msgid "BACKGROUND_NPC_ROLE_SECT_COOK"
+msgstr "Tarikat Aşçısı"
+
+msgid "BACKGROUND_NPC_ROLE_SWEEPER_CHILD"
+msgstr "Süpürgeci Çocuk"
+
+msgid "BACKGROUND_NPC_ROLE_VASSAL_STEWARD"
+msgstr "Bağlı Ailenin Kâhyası"
+
+msgid "BACKGROUND_NPC_ROLE_LETTER_SERVANT"
+msgstr "Haberci"

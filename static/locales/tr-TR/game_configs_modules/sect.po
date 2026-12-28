@@ -1,0 +1,356 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. sect.csv: SECT_10_DESC
+msgid "SECT_10_DESC"
+msgstr ""
+"Ruh Çalan Ses Tarikatı, Yankı Vadisi'ne yerleşmiştir. Guqin kuleleri, davul "
+"kürsüleri, ses deneme koridorları ve ruh çalan dizilim alanları dağın yamacı"
+" boyunca açılır. Vadi rüzgârı bir esti mi en ince tel sesi bile büyüyüp can "
+"alan bir silaha döner. Tarikat yanıltan ses, öldüren ses ve ruh yatıştıran "
+"ses diye üç kola ayrılır. Müritler yalnızca musiki ve sanat öğrenmez, ritmi,"
+" nefesi, duygu yönlendirmeyi ve ruha hâkim olmayı da öğrenir. Burası "
+"dışarıdan zarif görünür ama havası son derece tehlikelidir. Pek çok kişi "
+"bütün gün gülüşlerle ve qin sesiyle birbirinin içini yoklar. O yüzden bu "
+"tarikatta en korkuncu öfke değil, yumuşacık inen o ezgidir."
+
+#. sect.csv: SECT_10_NAME
+msgid "SECT_10_NAME"
+msgstr "Ruh Çalan Ses Tarikatı"
+
+#. sect.csv: SECT_10_RULE_DESC
+msgid "SECT_10_RULE_DESC"
+msgstr ""
+"Dış düşman büyülenebilir. Kendini kaybedip tarikat kardeşinin ruhunu çalmak "
+"ve tarikatın temelini sarsmak yasaktır. Bu yüzden tarikatın adını lekeleyip "
+"kendine çekidüzen vermeyen, dağ kapısından kovulur."
+
+#. sect.csv: SECT_11_DESC
+msgid "SECT_11_DESC"
+msgstr ""
+"Gök Hesabı Dizilim Tarikatı, Yitik İz Göğü'nde kuruludur. Tek bir dorukta "
+"sayısız katlanmış mekân saklıdır. Gök Hesabı Kürsüsü, On Bin Dizilim "
+"Koridoru, dizilim deneme vadisi ve yer damarı kuyuları iç içe geçer. Dizilim"
+" çizimlerini bilmeyen mürit kendi evinin yolunu bile şaşırabilir. Tarikat "
+"kabaca gök hesabı, yer damarı, aletli dizilim ve savunma kollarına ayrılır. "
+"Müritler dizilim çizimi hesaplamakta ustadır, ayrıca dizilim diskiyle ruh "
+"toprağında, tarikatta, madende, ilaç bahçesinde ve canavar bölgesinde yer "
+"damarını geçici olarak çekip ruh toplama, dağ koruma, şifa ve zihin açıklığı"
+" gibi dizilimler kurabilirler. Küçük bir dizilim kurmaktan bir diyarın "
+"dağını ırmağını değiştirmeye kadar her işte kesinlik ve düzen ararlar. "
+"Yapıya ve kurala tutkun olanları en çok burası çeker. İnsan ilişkilerini de "
+"birer değişken gibi hesaplayan soğuk dizilim ustaları en kolay burada "
+"yetişir."
+
+#. sect.csv: SECT_11_NAME
+msgid "SECT_11_NAME"
+msgstr "Gök Hesabı Dizilim Tarikatı"
+
+#. sect.csv: SECT_11_RULE_DESC
+msgid "SECT_11_RULE_DESC"
+msgstr ""
+"Dizilimle ölümlü şehirlerin başına bela açmak ve tarikat kardeşine zarar "
+"vermek yasaktır. Kötü yola düşüp hâlâ ayılmayan, tarikattan kovulur."
+
+#. sect.csv: SECT_12_DESC
+msgid "SECT_12_DESC"
+msgstr ""
+"Sönmez Işık Sarayı, en kuzeyin bitmeyen gecesindeki Kutup Işığı Göğü'ndedir."
+" Sönmez Işık Salonu, kutsal ateş sunağı, ilik yıkama havuzu ve parlak zırh "
+"talim alanı yıl boyu kutup ışığıyla aydınlanır. Buz ile ateş yan yana durur,"
+" bütün saray şehrine mucizeyi andıran bir ağırbaşlılık verir. Saraydaki "
+"yetişimcilerin çoğu beden tavlama, can koruma ve uzun ömür yollarını tutar. "
+"Yumruğa ve silaha da şifalı banyolara, gizli sanatlara ve yaşamın özünü "
+"kavramaya da önem verirler. Burada ışık, dayanıklılık ve süreklilik "
+"yüceltilir. Müritlerin sorumluluk duygusu ve öz denetimi çoğunlukla çok "
+"güçlüdür ama kendilerini sönmek bilmeyen bir kandile de çevirebilir, her "
+"şeyi sessizce tek başlarına yüklenmeye alışırlar."
+
+#. sect.csv: SECT_12_NAME
+msgid "SECT_12_NAME"
+msgstr "Sönmez Işık Sarayı"
+
+#. sect.csv: SECT_12_RULE_DESC
+msgid "SECT_12_RULE_DESC"
+msgstr ""
+"Beden tavlamak için halka zarar vermek ve ışığın doğru yolunu lekelemek "
+"yasaktır. Kötü yetişimci olup defalarca uyarıldığı hâlde değişmeyen, "
+"saraydan kovulur."
+
+#. sect.csv: SECT_13_DESC
+msgid "SECT_13_DESC"
+msgstr ""
+"Yüce Erdem Akademisi, Bilgeler Ormanı'nda kuruludur. Ders salonu, Yasa "
+"Salonu, dikilitaş ormanındaki kitaplık ve yüreğe soru soran taş yol "
+"ağaçların arasına dağılır. Sabah çanı çalmadan okuma sesleri yükselir, gelip"
+" geçen müritlerin çoğunun üstü başı düzgün, sözü ölçülüdür. Akademide klasik"
+" metinler, hukuk, yönetim ve edebiyat kolları vardır. Burada yalnızca okuyup"
+" Qi beslenmez, siyaset konuşulur, akıl yürütülür, insan kendini eğitir, "
+"öğrenci yetiştirir. Pek çok büyük âlim ömrü boyunca sözüyle yaptığını bir "
+"kılmaya çalışır. En çok dik duruşa, onura ve ustadan öğrenciye geçen "
+"geleneğe değer verilir. O yüzden dünyayı dert edinen erdemli insanlar da "
+"yetişir, bildiğinden şaşmayan, kolay kolay boyun eğmeyen inatçılar da."
+
+#. sect.csv: SECT_13_NAME
+msgid "SECT_13_NAME"
+msgstr "Yüce Erdem Akademisi"
+
+#. sect.csv: SECT_13_RULE_DESC
+msgid "SECT_13_RULE_DESC"
+msgstr ""
+"Ustayı aldatmak, halka zarar vermek ve iblis yoluna girmek yasaktır. Kanıtı "
+"kesin olup pişmanlık duymayan, akademiden kovulur."
+
+#. sect.csv: SECT_14_DESC
+msgid "SECT_14_DESC"
+msgstr ""
+"Rakşasa Kan Tarikatı, Asura Kan Havuzu'nun üstüne çöreklenmiştir. Kan ırmağı"
+" sunağı, savaş başarısı salonu, kemik arıtma mağarası ve öz çalma kürsüsü "
+"gece gündüz durmadan işler. Havada yıl boyu kan sisi, ilaç ve pas kokusu "
+"asılıdır. Tarikat kabaca kan savaşı, kurban yetişimi, yağma ve beden tavlama"
+" kollarına ayrılır. Kaynak dağıtımı çoğunlukla doğrudan savaş sonucuna, "
+"sunulan adağa ve kişinin korkutucu ününe bakar. Güçlü hızla yükselir, zayıf "
+"hızla yutulur. Burada gücün en çıplak düzeni yüceltilir. Müritlerin çoğu dik"
+" başlı ve acımasızdır, bundan da yalnızca güce inanan, boş söze inanmayan "
+"zalim bir dürüstlük doğar."
+
+#. sect.csv: SECT_14_NAME
+msgid "SECT_14_NAME"
+msgstr "Rakşasa Kan Tarikatı"
+
+#. sect.csv: SECT_14_RULE_DESC
+msgid "SECT_14_RULE_DESC"
+msgstr ""
+"Kapışmak ve yağmalamak serbesttir. Kan Tarikatı'na ihanet etmek, ganimeti "
+"kendine saklamak ve kötü sanatlarla tarikata zarar vermek yasaktır. Bu ağır "
+"yasağı çiğneyen kovulur."
+
+#. sect.csv: SECT_1_DESC
+msgid "SECT_1_DESC"
+msgstr ""
+"Yüce Gök Kılıç Tarikatı, Bulut Kesen Doruklar'da kurulu. Dağ kapısı, kılıç "
+"köşkleri ve kılıç sınama kürsüleri kat kat yükselir, yıl boyu sert rüzgârlar"
+" uğuldar, yukarı çıktıkça kılıç yetişimcisinin iradesi daha çok sınanır. "
+"Tarikatta kılıç sürme, yıldırım kılıcı ve kılıç besleme kolları yan yana "
+"durur. Müritler sabah akşam uçuruma tırmanıp kılıca danışır, kavradıklarını "
+"kılıç dikilitaşlarının önünde sınar. Burada keskinlik ve saflık yüceltilir, "
+"ün de kişinin kavrayışı da önemsenir. Tek dövüşle adını duyuran dâhiler de "
+"çok çıkar, takıntısına hapsolmuş mağrur yalnızlar da."
+
+#. sect.csv: SECT_1_NAME
+msgid "SECT_1_NAME"
+msgstr "Yüce Gök Kılıç Tarikatı"
+
+#. sect.csv: SECT_1_RULE_DESC
+msgid "SECT_1_RULE_DESC"
+msgstr ""
+"Kötülerle iş birliği yapmak ve ölümlülere kıymak yasaktır. Kötü yola sapıp "
+"defalarca uyarıldığı hâlde düzelmeyen, dağ kapısından kovulur."
+
+#. sect.csv: SECT_2_DESC
+msgid "SECT_2_DESC"
+msgstr ""
+"On Bin Canavar İblis Dağı, Yüz Bin Dağ'ın bağrında gizlidir. Doksan dokuz "
+"katlı mağaralarında düşük kademe ruh canavarlarından azılı yao krallarına "
+"kadar koca bir sürü tutulur. Ahırlar, kanlı yem meydanları ve ruh sözleşmesi"
+" sunakları gün boyu susmaz. Müritler çoğunlukla canavar sürme, canavar "
+"yetiştirme ve kan arıtma diye üç yola ayrılır. Yao canavarlarını yoldaş "
+"bilen de vardır, harcanacak güç sayan da. Dağın havası ilkel ve serttir. "
+"Burada canavarlara güçle boyun eğdirmek ve o hayvanlıktan kendi hayatta "
+"kalma yasasını çıkarmak öğretilir."
+
+#. sect.csv: SECT_2_NAME
+msgid "SECT_2_NAME"
+msgstr "On Bin Canavar İblis Dağı"
+
+#. sect.csv: SECT_2_RULE_DESC
+msgid "SECT_2_RULE_DESC"
+msgstr ""
+"Çekişmek ve öldürmek serbesttir. Dağ kapısına ihanet etmek, dış düşmanla "
+"gizlice anlaşmak ve tarikat kardeşine diş geçirmek yasaktır. Bu büyük yasağı"
+" çiğneyen kovulur."
+
+#. sect.csv: SECT_3_DESC
+msgid "SECT_3_DESC"
+msgstr ""
+"Dalga Dinleyen Köşk, Sessiz Deniz Yarı'nın dik kayalıklarında durur. Buz ruh"
+" yeşiminden yapılmış köşklerine gelgit ve yıldız ışığı vurur. Buranın en "
+"değerli şeyi silahlar değil, Deniz Seyir Yeşimi, gelgit seyir kürsüsü ve "
+"kehanet yıldız haritasıdır. Müritler yıldız okumayı, dalga dinlemeyi, fal "
+"bakmayı öğrenir. Az konuşur, az kıpırdar ama rüzgârın yönünden, dalganın "
+"sesinden, insan yüreğinin en ince yerinden değişimi sezerler. Hava soğuk ve "
+"mesafelidir, herkes dünyaya bir sis perdesinin ardından bakıyor gibidir. Bu "
+"yüzden dünyadan el çekmiş bilgeler de çıkar, göğün sırrına fazla kapılıp "
+"saplantıya düşenler de."
+
+#. sect.csv: SECT_3_NAME
+msgid "SECT_3_NAME"
+msgstr "Dalga Dinleyen Köşk"
+
+#. sect.csv: SECT_3_RULE_DESC
+msgid "SECT_3_RULE_DESC"
+msgstr ""
+"Kişisel çıkar için köşkün kehanetlerini karıştırmak ve tarikatın gök "
+"sırlarını satmak yasaktır. Suçu çok ağır olan kovulur."
+
+#. sect.csv: SECT_4_DESC
+msgid "SECT_4_DESC"
+msgstr ""
+"Dokuz Karanlık Sarı Pınar Yolu, Ölü Sessizlik Denizi'nin adalarına "
+"yerleşmiştir. Dağ kapıları arasında Ruh Çağırma Salonu, Ruh Geçiren Köprü, "
+"Ceset Bastırma Mahzeni ve hayalet fenerli uzun koridorlar uzanır. Deniz sisi"
+" yıl boyu dağılmaz, gelip gitmek yaşamla ölümün arasındaki yarıkta yürümek "
+"gibidir. Tarikatta ruh arıtma, ölüleri karşıya geçirme ve yin sanatları "
+"kolları vardır. Müritler ölü ruhları, ceset kuklaları ve yeraltı ırmağının "
+"Qi'siyle bir arada yetişir, yaşam ve ölüm döngüsünü sıradan insanlardan "
+"başka türlü anlar. Düzen sıkı, hava ürperticidir. Müritlerin çoğu sessiz ve "
+"ölçülüdür. Tam da bu yüzden, her şeyi ödenecek bir bedel olarak gören buz "
+"gibi insanlar kolayca yetişir."
+
+#. sect.csv: SECT_4_NAME
+msgid "SECT_4_NAME"
+msgstr "Dokuz Karanlık Sarı Pınar Yolu"
+
+#. sect.csv: SECT_4_RULE_DESC
+msgid "SECT_4_RULE_DESC"
+msgstr ""
+"Yin sanatları çalışılabilir. Ustanın emrine karşı gelmek ve izinsiz ruh "
+"çekip tarikat kardeşine zarar vermek yasaktır. Bu ağır yasağı çiğneyen "
+"kovulur."
+
+#. sect.csv: SECT_5_DESC
+msgid "SECT_5_DESC"
+msgstr ""
+"Bin Düzenek Tarikatı, Bin Düzenek Vadisi'nin derinlerine gizlenmiştir. "
+"Dışarıdan bakınca yapılar ince işli ve gösterişlidir ama içerisi düzenekli "
+"koridorlar, kukla atölyeleri, zehirli alet depoları, gizli geçit ve odalarla"
+" doludur. Her tuğlanın, her kiremidin ardında ölüm saklı olabilir. Müritler "
+"kabaca düzenek ustası, kukla ustası, zehir ustası, gu ustası ve gizlice "
+"sızan casus diye ayrılır. Hem yapmayı hem pusu kurmayı bilmeleri, böcekler, "
+"zehirli aletler ve gizli yollarla sessizce sağ kalmayı öğrenmeleri gerekir. "
+"Gu ustaları sanatlarını gu araçlarıyla uygular, zihne çöken, kan emen, özü "
+"kemiren ve kalbi bulandıran gularla rakibi karanlıktan etkiler. Tutarsa "
+"etkisi uzun süre kesilmez, tutmazsa izi ortaya çıkabilir. Burada verim, "
+"gizlilik ve sonuç önemlidir, iş birliği çoğunlukla ortak çıkara dayanır. O "
+"yüzden hesap adamı dâhiler en kolay burada yetişir, herkesin birbirini "
+"yokladığı karışık ilişkiler de en çok burada görülür."
+
+#. sect.csv: SECT_5_NAME
+msgid "SECT_5_NAME"
+msgstr "Bin Düzenek Tarikatı"
+
+#. sect.csv: SECT_5_RULE_DESC
+msgid "SECT_5_RULE_DESC"
+msgstr ""
+"Gizli düzenek çizimlerini sızdırmak ve tarikattan birine izinsiz suikast "
+"düzenlemek yasaktır. Doğru yolla gizlice anlaşıp tarikata sırtını dönen "
+"kovulur."
+
+#. sect.csv: SECT_6_DESC
+msgid "SECT_6_DESC"
+msgstr ""
+"Sarhoş Düş Köşkü, kalabalık bir çarşının içindeki gizli mağarada "
+"kurulmuştur. Kokulu köşkler, su kıyısı çardakları, musiki evleri ve hayal "
+"havuzları birbirine bağlanır. Gündüz şarkı ve dans kesilmez, gece fenerler "
+"akşam kızıllığı gibi yanar. Dışarıdan bakınca insan dünyasının en gösterişli"
+" eğlence yeridir. Buradaki yetişim yalnızca çift yetişime dayanmaz. Koku "
+"sanatına, musikiye, dansa, pazarlığa ve insanın yüzünü okumaya da önem "
+"verilir, müritler çoğunlukla cazibe, musiki ve istihbaratı bir arada "
+"yürütür. Dünya arzularını yetişim azığına çevirmeyi en iyi burası bilir, "
+"insan ilişkilerinin sıcağını soğuğunu da en iyi burası anlar. Bu yüzden "
+"müritler kıvrak zekâlı, her şeyi gören biri olarak da yaşayabilir, gerçekle "
+"sahte duygu arasında gittikçe batabilir de."
+
+#. sect.csv: SECT_6_NAME
+msgid "SECT_6_NAME"
+msgstr "Sarhoş Düş Köşkü"
+
+#. sect.csv: SECT_6_RULE_DESC
+msgid "SECT_6_RULE_DESC"
+msgstr ""
+"Dünya zevklerine dalmak serbesttir. Özünü emerek can almak, ustayı aldatıp "
+"ataları hiçe saymak yasaktır. Bu ağır yasağı çiğneyen kovulur."
+
+#. sect.csv: SECT_7_DESC
+msgid "SECT_7_DESC"
+msgstr ""
+"Sumeru Zen Tapınağı, Fırtına Denizi'ndeki Kurtuluş Adası'nda durur. "
+"Merkezinde Elmas Kule vardır, İblis Bastırma Salonu, çan dinleme kürsüsü, "
+"çile uçurumu ve şifalı hamamlar dört yana dizilir. Çan çalmaya başlayınca "
+"bütün ada görünmez bir Buda ışığıyla yatışmış gibi olur. Tapınakta "
+"meditasyon, dövüş ve koruyuculuk diye üç yol vardır. Müritler hem kutsal "
+"metin okur hem beden tavlar, sık sık denizdeki kötü yaoları bastırmaya ve "
+"darda kalanları karşılamaya gönderilir. Dışarısı ağırbaşlı ve ciddidir ama "
+"içi katı değildir. Keşişlerin çoğu dünyaya karışıp insanlara yardım etme "
+"niyeti taşır. O yüzden tapınakta merhamet de vardır, sert bir güç de."
+
+#. sect.csv: SECT_7_NAME
+msgid "SECT_7_NAME"
+msgstr "Sumeru Zen Tapınağı"
+
+#. sect.csv: SECT_7_RULE_DESC
+msgid "SECT_7_RULE_DESC"
+msgstr ""
+"Ölümlüleri gelişigüzel öldürmek, kötü ruhlarla iş birliği yapmak ve tarikat "
+"kardeşine zarar vermek kesinlikle yasaktır. Suçu ağır olup pişman olmayan "
+"kovulur."
+
+#. sect.csv: SECT_8_DESC
+msgid "SECT_8_DESC"
+msgstr ""
+"Gölge İblisi Salonu, Karanlık Gölge Bataklığı'nın derinlerinde pusuya "
+"yatmıştır. Ağaçların tepesinde gizli kuleler, çamurun altında gizli yollar "
+"vardır. Gölge zindanları, gizlenme alanları, zehirli buğu havuzları ve "
+"istihbarat noktaları iç içe geçer, dışarıdan biri buranın gerçek sınırlarını"
+" kolay kolay çözemez. Müritler çoğunlukla suikast, kaçış, iz sürme ve ceset "
+"toplayıp ortalığı temizleme kollarına ayrılır. Kapıdan girdikleri günden "
+"itibaren gizlenmeyi, iz bırakmamayı ve çıkışsız yerden kurtulmayı "
+"öğrenirler. Burada fazladan sıcaklık yoktur, herkes gözlemeye ve "
+"kuşkulanmaya alışkındır. Yine de bundan, yalnızca ölümle yaşamın kıyısında "
+"görünen sessiz bir uyum doğmuştur."
+
+#. sect.csv: SECT_8_NAME
+msgid "SECT_8_NAME"
+msgstr "Gölge İblisi Salonu"
+
+#. sect.csv: SECT_8_RULE_DESC
+msgid "SECT_8_RULE_DESC"
+msgstr ""
+"Suikasta izin vardır. Salonu sırtından bıçaklamak ve gizli yerleri ele "
+"vermek yasaktır. Doğru yola geçip tarikat kardeşlerini satan kovulur."
+
+#. sect.csv: SECT_9_DESC
+msgid "SECT_9_DESC"
+msgstr ""
+"On Bin Hazine Ölümsüzler Birliği, Bol Hazine Yüzen Adaları'nın üstüne "
+"kurulmuştur. Müzayede salonu, Bin Ocak Kulesi, bulut gemisi limanı, ana "
+"hazine ve türlü ticarethane birbirine açılır. Uçan gemiler gece gündüz "
+"durmaz, tarikat hiç kapanmayan bir ölümsüzler şehrine benzer. Birliğin "
+"yetişimcileri hem yetişim hem ticaret yapar. Alet dövme, hazine eksperliği, "
+"gemicilik, muhasebe ve dış ticaret kolları vardır. Pek çok mürit küçük "
+"yaştan değer biçmeyi, pazarlık etmeyi, sözleşme yapmayı ve ticaret yolunu "
+"ayakta tutmayı öğrenir. Burada en çok dolaşıma ve verime önem verilir, "
+"kaynağın nasıl güce döndüğünü herkes bilir. O yüzden hava sıradan "
+"tarikatlardan çok daha gerçekçidir, düzene ve güvenilirliğe de daha çok özen"
+" gösterilir."
+
+#. sect.csv: SECT_9_NAME
+msgid "SECT_9_NAME"
+msgstr "On Bin Hazine Ölümsüzler Birliği"
+
+#. sect.csv: SECT_9_RULE_DESC
+msgid "SECT_9_RULE_DESC"
+msgstr ""
+"Kâr peşinde koşmak serbesttir. Tarikat hazinesini zimmete geçirmek ve "
+"düşmanla anlaşıp birliği satmak yasaktır. Suçu ağır olan kovulur."

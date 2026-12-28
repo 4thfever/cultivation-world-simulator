@@ -1,0 +1,534 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"Evil alignment follows the principles of survival of the fittest, "
+"prioritizing self-interest above all, disdaining rules, and venerating power"
+" and fear. Acts ruthlessly, often resorting to murder and plunder."
+msgstr ""
+"Kötü Yol'un anlayışı şudur: güçlü zayıfı yer. Kendi çıkarını her şeyin "
+"önünde tutar, kuralı hiçe sayar, güce ve korkuya tapar. Acımasızdır, hazine "
+"için cana kıyması sık görülür."
+
+msgid ""
+"Neutral alignment follows the principles of going with the flow, seeking "
+"benefit and avoiding harm, valuing self-cultivation and balance, and not "
+"easily taking sides."
+msgstr ""
+"Tarafsızların anlayışı şudur: akışa uy, çıkarını kolla, zarardan kaç. "
+"Kendini kurtarmaya ve dengeye değer verir, kolay kolay taraf tutmaz."
+
+msgid ""
+"Righteous alignment follows the principles of helping the weak, maintaining "
+"order, and vanquishing evil."
+msgstr ""
+"Doğru Yol'un anlayışı şudur: zayıfın elinden tut, düzeni koru, şeytanları "
+"yok edip doğruluğu savun."
+
+# Action Short Names (for legal_actions)
+msgid "action_dualcultivation_short_name"
+msgstr "Çift Yetişim"
+
+msgid "action_educate_short_name"
+msgstr "Halkı Eğit"
+
+msgid "action_meditate_short_name"
+msgstr "Meditasyon"
+
+# Action: Play Extended
+msgid "action_reading"
+msgstr "Okuma"
+
+msgid "action_reading_desc"
+msgstr "Kadim kitapları okuyup görgü ve bilgiyi artırmak."
+
+msgid "action_respire_short_name"
+msgstr "Qi Soluma"
+
+msgid "action_tea_party"
+msgstr "Çay Sohbeti"
+
+msgid "action_tea_party_desc"
+msgstr "Dostlarla çay içmek."
+
+msgid "action_tea_party_story_prompt"
+msgstr "İki kişi zarif bir çay sohbetinde."
+
+msgid "action_tea_tasting"
+msgstr "Çay Tadımı"
+
+msgid "action_tea_tasting_desc"
+msgstr "İyi çayın tadına varıp gönlü dinlendirmek."
+
+msgid "action_temper_short_name"
+msgstr "Beden Sertleştirme"
+
+msgid "sect_mission_action_name"
+msgstr "Tarikat Görevi"
+
+msgid "sect_mission_description"
+msgstr ""
+"Kendi tarikat merkezinde kalıp devriye, nöbet ve iç işler gibi görevler al. "
+"Sonuç ve ödül birkaç ay sonra belli olur."
+
+msgid "sect_mission_requirements"
+msgstr ""
+"O tarikatın müridi olmalı ve şu an kendi tarikat merkezinde bulunmalı."
+
+msgid "sect_mission_hq_only"
+msgstr "Tarikat görevi yalnızca kendi tarikat merkezinde alınabilir."
+
+msgid "sect_mission_members_only"
+msgstr "Tarikat görevini yalnızca tarikat müritleri alabilir."
+
+msgid "sect_mission_no_task_available"
+msgstr "Şu an âlemine uygun bir tarikat görevi yok."
+
+msgid "sect_mission_start_headquarter"
+msgstr ""
+"{avatar}, {sect_name} merkezinde \"{title}\" görevini aldı. {duration} ay "
+"sürmesi bekleniyor."
+
+msgid "sect_mission_start_member_request"
+msgstr ""
+"{avatar}, tarikat yoldaşı {issuer} rica edince \"{title}\" görevini aldı. "
+"{duration} ay sürmesi bekleniyor."
+
+msgid "sect_mission_result_success"
+msgstr ""
+"{avatar} \"{title}\" görevini başardı. {stones} ruh taşı ve {contribution} "
+"tarikat katkısı kazandı."
+
+msgid "sect_mission_result_fail"
+msgstr ""
+"{avatar} \"{title}\" görevi sırasında yaralandı, {damage} can kaybetti. "
+"Kalan can: {current}/{max}."
+
+msgid "sect_mission_result_fail_death_append"
+msgstr " Yaraları ağırdı, oracıkta can verdi."
+
+msgid "sect_mission_story_prompt_success"
+msgstr ""
+"Hikâyeyi bu tarikat görevinin başlığı etrafında kur. Görevin ayrıntılarını, "
+"çıkan aksilikleri ve tarikatın havasını anlat, sonunda görev başarıyla "
+"bitsin. Görev hâlâ tarikat merkezinde ve ona bağlı yerlerde geçiyor."
+
+msgid "sect_mission_story_prompt_fail"
+msgstr ""
+"Hikâyeyi bu tarikat görevinin başlığı etrafında kur. Görevin ayrıntılarını, "
+"çıkan aksilikleri ve beklenmedik gelişmeleri anlat, sonunda görev başarısız "
+"olsun, karakter ağır yaralansın, hatta ölümle burun buruna gelsin. Görev "
+"hâlâ tarikat merkezinde ve ona bağlı yerlerde geçiyor."
+
+msgid "action_traveling"
+msgstr "Yolculuk"
+
+msgid "action_traveling_desc"
+msgstr "Dört bir yanı gezip göğü ve yeri kavramak."
+
+msgid "action_zither_playing"
+msgstr "Guqin Çalma"
+
+msgid "action_zither_playing_desc"
+msgstr "Guqin çalıp ruhunu inceltmek."
+
+msgid "evil"
+msgstr "Kötü Yol"
+
+msgid "failed"
+msgstr "başarısız"
+
+msgid "neutral"
+msgstr "Tarafsız"
+
+# Action: Play
+msgid "play_action_name"
+msgstr "Keyif"
+
+msgid "play_description"
+msgstr "Bedeni ve gönlü dinlendiren uğraşlar"
+
+msgid "play_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+msgid "succeeded"
+msgstr "başarılı"
+
+msgid ""
+"{attacker} initiates battle against {target} (Power: {attacker} {att_power} "
+"vs {target} {def_power})"
+msgstr ""
+"{attacker}, {target}~e saldırdı (Güç: {attacker} {att_power}, {target} "
+"{def_power})"
+
+msgid "{avatar} begins leisure activities"
+msgstr "{avatar} keyfine bakmaya başladı"
+
+msgid ""
+"{avatar} failed to cast {realm}-tier treasure, all materials turned to ash"
+msgstr ""
+"{avatar} {realm} kademesinde bir hazine dövmeyi başaramadı, bütün malzemeler"
+" kül oldu"
+
+msgid ""
+"{avatar} failed to refine {realm}-tier elixir, all materials turned to ash"
+msgstr ""
+"{avatar} {realm} kademesinde bir iksir yapmayı başaramadı, bütün malzemeler "
+"kül oldu"
+
+msgid ""
+"{avatar} finished nurturing {weapon}, proficiency increased to "
+"{proficiency}%"
+msgstr "{avatar} silahını besledi: {weapon}. Ustalığı %{proficiency} oldu"
+
+msgid "{avatar} finished {action}."
+msgstr "{avatar} tamamladı: {action}."
+
+msgid ""
+"{avatar} had an epiphany during meditation! Cultivation increased "
+"significantly (+{exp})."
+msgstr ""
+"{avatar} meditasyonda aydınlandı! Yetişimi büyük ölçüde arttı (+{exp})."
+
+msgid ""
+"{avatar} nurturing {old_weapon}, the weapon's spirituality greatly "
+"increased, evolved into {new_weapon}!"
+msgstr ""
+"{avatar} silahını besledi: {old_weapon}. Silahın ruhu öyle güçlendi ki "
+"{new_weapon} hâline geldi!"
+
+msgid ""
+"{avatar} successfully tamed spirit beast, {realm} realm {beast} became their"
+" spirit beast"
+msgstr ""
+"{avatar} bir ruh canavarını evcilleştirdi. {realm} âlemindeki {beast} artık "
+"onun ruh canavarı"
+
+msgid "{root_name} ({elements})"
+msgstr "{root_name} ({elements})"
+
+msgid "An anonymous passerby (extra)"
+msgstr "Adsız bir yolcu"
+
+msgid "Current world celestial phenomenon: {name}"
+msgstr "Dünyadaki gök olayı: {name}"
+
+msgid "sect_task_title_sect_task_patrol_gate"
+msgstr "Dağ Kapısında Devriye"
+
+msgid "sect_task_title_sect_task_watch_storehouse"
+msgstr "Ambarda Nöbet"
+
+msgid "sect_task_title_sect_task_tend_herb_garden"
+msgstr "Ot Bahçesine Bakım"
+
+msgid "sect_task_title_sect_task_assist_deacon"
+msgstr "Kâhyaya Yardım"
+
+msgid "sect_task_title_sect_task_calm_spirit_beast"
+msgstr "Azgınlaşan Ruh Canavarını Yatıştırma"
+
+msgid "sect_task_title_sect_task_escort_supplies"
+msgstr "Tarikat İçi Erzak Taşıma"
+
+msgid "sect_task_title_sect_task_receive_returnees"
+msgstr "Dönen Müritleri Karşılama"
+
+msgid "sect_task_title_sect_task_maintain_array_node"
+msgstr "Dizilim Gözünü Koruma"
+
+msgid "sect_task_title_sect_task_inspect_restrictions"
+msgstr "Mühürlerin Denetimi"
+
+msgid "sect_task_title_sect_task_guard_scripture_pavilion"
+msgstr "Kutsal Metinler Köşkünde Nöbet"
+
+msgid "sect_task_title_sect_task_investigate_night_anomaly"
+msgstr "Geceki Tuhaflığın Araştırılması"
+
+msgid "sect_task_title_sect_task_host_law_hall"
+msgstr "Yasa Salonunda Düzeni Sağlama"
+
+msgid "sect_task_title_sect_task_clean_training_grounds"
+msgstr "Talim Alanındaki Mühür Kalıntılarını Temizleme"
+
+msgid "sect_task_title_sect_task_watch_reception_platform"
+msgstr "Karşılama Meydanında Nöbet"
+
+msgid "sect_task_title_sect_task_sort_low_tier_scrolls"
+msgstr "Alt Kademe Metinleri Düzenleme"
+
+msgid "sect_task_title_sect_task_count_outer_supplies"
+msgstr "Dış Tarikat Erzakını Sayma"
+
+msgid "sect_task_title_sect_task_maintain_irrigation_channels"
+msgstr "Ruh Tarlası Su Yollarının Bakımı"
+
+msgid "sect_task_title_sect_task_feed_spirit_beasts"
+msgstr "Alt Kademe Ruh Canavarlarını Besleme"
+
+msgid "sect_task_title_sect_task_register_new_disciples"
+msgstr "Yeni Müritlerin Kaydı"
+
+msgid "sect_task_title_sect_task_search_lost_tokens"
+msgstr "Kayıp Künyeleri Arama"
+
+msgid "sect_task_title_sect_task_patrol_restriction_barrier"
+msgstr "Dağ Kapısı Mühürlerinde Devriye"
+
+msgid "sect_task_title_sect_task_guard_pill_hall"
+msgstr "İksir Odasında Nöbet"
+
+msgid "sect_task_title_sect_task_escort_message_jade"
+msgstr "Haberci Yeşimleri Taşıma"
+
+msgid "sect_task_title_sect_task_mediate_disciple_dispute"
+msgstr "Müritler Arasında Arabuluculuk"
+
+msgid "sect_task_title_sect_task_inspect_market_order"
+msgstr "Tarikat Çarşısında Düzeni Denetleme"
+
+msgid "sect_task_title_sect_task_search_missing_outer_disciple"
+msgstr "Kayıp Dış Müritleri Arama"
+
+msgid "sect_task_title_sect_task_repair_field_barrier"
+msgstr "Ruh Tarlası Koruma Dizilimini Onarma"
+
+msgid "sect_task_title_sect_task_assist_apprentice_trial"
+msgstr "Kıdemlinin Çırak Sınavına Yardım"
+
+msgid "sect_task_title_sect_task_inspect_grand_array_nodes"
+msgstr "Büyük Koruma Dizilimi Düğümlerinin Denetimi"
+
+msgid "sect_task_title_sect_task_guard_seclusion_cave"
+msgstr "İnziva Mağarası Çevresinde Nöbet"
+
+msgid "sect_task_title_sect_task_track_infiltrator"
+msgstr "Sızan Casusun Peşinde"
+
+msgid "sect_task_title_sect_task_investigate_leyline_fluctuation"
+msgstr "Qi Damarındaki Dalgalanmanın Araştırılması"
+
+msgid "sect_task_title_sect_task_escort_secret_treasury"
+msgstr "Gizli Depodaki Değerli Malzemeleri Taşıma"
+
+msgid "sect_task_title_sect_task_suppress_earthfire"
+msgstr "Yer Ateşi Sızıntısını Bastırma"
+
+msgid "sect_task_title_sect_task_investigate_forbidden_art"
+msgstr "Saklanan Yasak Sanatların Araştırılması"
+
+msgid "sect_task_title_sect_task_guard_forbidden_area"
+msgstr "Yasak Bölge Girişinde Nöbet"
+
+msgid "sect_task_title_sect_task_oversee_grand_array_core"
+msgstr "Büyük Koruma Dizilimi Çekirdeğinin Gözetimi"
+
+msgid "sect_task_title_sect_task_review_treasury_irregularities"
+msgstr "Hazine Dağıtımındaki Usulsüzlüğü Gizlice Araştırma"
+
+msgid "sect_task_title_sect_task_secure_sect_ceremony"
+msgstr "Tarikat Töreninin Güvenliği"
+
+msgid "sect_task_title_sect_task_trial_major_rule_case"
+msgstr "Ağır Kural İhlali Davası"
+
+msgid "sect_task_title_sect_task_screen_core_promotion"
+msgstr "Çekirdek Mürit Sınavlarının Değerlendirilmesi"
+
+msgid "sect_task_title_sect_task_coordinate_border_defense"
+msgstr "Sınır Savunmasını Düzenleme"
+
+msgid "sect_task_title_sect_task_investigate_internal_traitor"
+msgstr "Düşmanla İş Tutan Haini Araştırma"
+
+msgid "action_setformation_short_name"
+msgstr "Dizilim Kur"
+
+msgid "set_formation_action_name"
+msgstr "Dizilim Kurma"
+
+msgid "set_formation_description"
+msgstr ""
+"Bulunulan bölgede dizilim kur. Kuşanılmış bir dizilim diski gerekir, ruh "
+"taşı harcar. Bir bölgede aynı anda tek dizilim etkin olabilir, yenisi "
+"eskisinin yerine geçer. Ruh Toplama Dizilimi solumayla kazanılan yetişimi "
+"artırır, yetişim bölgelerine ve tarikat merkezlerine uygundur. Dağ Koruma "
+"Dizilimi içindekilerin dövüş gücünü artırır, tarikat merkezlerine ve yetişim"
+" bölgelerine uygundur. Şifa Dizilimi iyileşmeyi hızlandırır, tarikat "
+"merkezlerine, yetişim bölgelerine ve şehirlere uygundur. Gönül Durultma "
+"Dizilimi inzivayı ve atılımı daha güvenli kılar, yetişim bölgelerine ve "
+"tarikat merkezlerine uygundur. Damar Arama Dizilimi madencilik kazancını "
+"artırır, maden bulunan sıradan bölgelere uygundur. Bitki Büyütme Dizilimi "
+"toplama kazancını artırır, bitki bulunan sıradan bölgelere uygundur. Canavar"
+" Sürme Dizilimi av kazancını artırır, hayvan bulunan sıradan bölgelere "
+"uygundur."
+
+msgid "set_formation_requirements"
+msgstr ""
+"Kuşanılmış bir dizilim diski, seçilen dizilime uygun bir yer ve yeterli ruh "
+"taşı gerekir."
+
+msgid "formation_spirit_gathering_name"
+msgstr "Ruh Toplama Dizilimi"
+
+msgid "formation_mountain_guard_name"
+msgstr "Dağ Koruma Dizilimi"
+
+msgid "formation_healing_name"
+msgstr "Şifa Dizilimi"
+
+msgid "formation_clarity_name"
+msgstr "Gönül Durultma Dizilimi"
+
+msgid "formation_vein_seeking_name"
+msgstr "Damar Arama Dizilimi"
+
+msgid "formation_wood_growth_name"
+msgstr "Bitki Büyütme Dizilimi"
+
+msgid "formation_beast_driving_name"
+msgstr "Canavar Sürme Dizilimi"
+
+msgid "Missing formation disk"
+msgstr "Dizilim diski yok"
+
+msgid "Invalid formation type"
+msgstr "Geçersiz dizilim türü"
+
+msgid "Current location cannot set formation"
+msgstr "Bulunulan yerde dizilim kurulamaz"
+
+msgid "Formation cannot be set in current region"
+msgstr "Bu bölgede dizilim kurulamaz"
+
+msgid "Not enough spirit stones"
+msgstr "Ruh taşı yetersiz"
+
+msgid "Current region"
+msgstr "Bulunulan bölge"
+
+msgid "{avatar} begins setting {formation} in {region}."
+msgstr "{avatar} dizilim kurmaya başladı: {formation}. Yer: {region}."
+
+msgid "{avatar} set {formation} in {region}."
+msgstr "{avatar} dizilimi kurdu: {formation}. Yer: {region}."
+
+msgid ""
+"{avatar} set {formation} in {region}; the original formation in this region "
+"was replaced."
+msgstr ""
+"{avatar} dizilimi kurdu: {formation}. Yer: {region}. Bölgedeki eski "
+"dizilimin yerini aldı."
+
+msgid "action_inflictgu_short_name"
+msgstr "Gu Salma"
+
+msgid "inflict_gu_action_name"
+msgstr "Gu Salma"
+
+msgid "inflict_gu_description"
+msgstr "Hedefe Gu sal. Tutarsa etkisi her ay işler."
+
+msgid "inflict_gu_requirements"
+msgstr "Kuşanılmış bir Gu aracı gerekir."
+
+msgid "gu_qianxin_name"
+msgstr "Gönül Çeken Gu"
+
+msgid "gu_shixue_name"
+msgstr "Kan Emen Gu"
+
+msgid "gu_shiyuan_name"
+msgstr "Öz Kemiren Gu"
+
+msgid "gu_luanxin_name"
+msgstr "Zihin Bulandıran Gu"
+
+msgid "Missing Gu tool"
+msgstr "Gu aracı yok"
+
+msgid "Invalid Gu type"
+msgstr "Geçersiz Gu türü"
+
+msgid "Cannot inflict Gu on self"
+msgstr "Kendine Gu salamazsın"
+
+msgid "{caster} attempts to inflict {gu_name} on {target}."
+msgstr "{caster}, {target}~e Gu salmayı deniyor: {gu_name}."
+
+msgid "{caster} successfully inflicted {gu_name} on {target}."
+msgstr "{caster}, {target}~e Gu salmayı başardı: {gu_name}."
+
+msgid "{caster} failed to inflict {gu_name} on {target}."
+msgstr "{caster}, {target}~e Gu salmayı başaramadı: {gu_name}."
+
+msgid ""
+"{caster} failed to inflict {gu_name} on {target}; the attempt was detected."
+msgstr "{caster}, {target}~e Gu salmayı başaramadı ve fark edildi: {gu_name}."
+
+msgid "{target}'s {gu_name} took effect, losing {amount} HP."
+msgstr "{target}~in içindeki Gu işledi ({gu_name}), {amount} can kaybetti."
+
+msgid ""
+"{target}'s {gu_name} took effect, losing {amount} cultivation experience."
+msgstr ""
+"{target}~in içindeki Gu işledi ({gu_name}), {amount} yetişim deneyimi "
+"kaybetti."
+
+# Grave POI action
+msgid "dig_grave_action_name"
+msgstr "Mezar Kazma"
+
+msgid "dig_grave_description"
+msgstr ""
+"Bulunduğun yerdeki bilinen bir mezardan silah ya da yardımcı eşya çıkarmayı "
+"dene. Eli boş çıkabilir, yaralanabilirsin, şansın da biraz azalır."
+
+msgid "dig_grave_requirements"
+msgstr "Bilinen bir mezarın başında olmalı."
+
+msgid "Cannot resolve grave: {poi}"
+msgstr "Mezar bulunamadı: {poi}"
+
+msgid "Grave has expired"
+msgstr "Mezar artık yok"
+
+msgid "Grave is unknown"
+msgstr "Mezar bilinmiyor"
+
+msgid "Must be at the grave to dig"
+msgstr "Kazmak için mezarın başında olmalı"
+
+msgid "{avatar} dug at {grave}, but found no usable relics."
+msgstr "{avatar} mezarı kazdı ama işe yarar bir şey bulamadı: {grave}."
+
+msgid "{avatar} disturbed {grave}, but the relic inside had already decayed."
+msgstr "{avatar} mezarı açtı ama içindeki eşya çoktan çürümüştü: {grave}."
+
+msgid "{avatar} failed to dig up useful relics from {grave}."
+msgstr "{avatar} mezardan işe yarar bir şey çıkaramadı: {grave}."
+
+msgid ""
+"{avatar} triggered lingering grave restrictions at {grave} and was injured "
+"for {damage} HP."
+msgstr ""
+"{avatar} mezarda kalmış mühürleri tetikledi ve yaralandı, {damage} can "
+"kaybetti: {grave}."
+
+msgid "{avatar} dug up {item} from {grave}."
+msgstr "{avatar} mezardan şunu çıkardı: {item} ({grave})."
+
+msgid "{avatar} dug up {item} from {grave}. {result}"
+msgstr "{avatar} mezardan şunu çıkardı: {item} ({grave}). {result}"

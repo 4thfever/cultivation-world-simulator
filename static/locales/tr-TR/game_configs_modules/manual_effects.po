@@ -1,0 +1,46 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "condition_has_spirit_animal"
+msgstr "Ruh canavarı varken"
+
+msgid "condition_level_ge_30"
+msgstr "Seviye 30'a ulaşınca"
+
+msgid "condition_realm_early"
+msgstr "Qi Arıtma ya da Temel Kurma'dayken"
+
+# Celestial Phenomenon
+msgid "condition_realm_high"
+msgstr "Ruh Dönüşümü'nde ve üstündeyken"
+
+msgid "condition_realm_late"
+msgstr "Altın Çekirdek ya da Yeni Doğan Ruh'tayken"
+
+msgid "condition_realm_low"
+msgstr "Ruh Dönüşümü'nün altındayken"
+
+# Personas
+msgid "condition_unarmed"
+msgstr "Silahsızken"
+
+# Weapons
+msgid "effect_god_slaying_spear_desc"
+msgstr "Mızrak yatkınlığına göre dövüş gücünü artırır"
+
+# Auxiliary
+msgid "effect_ten_thousand_souls_banner_desc"
+msgstr ""
+"Şehirdeki ölümlüleri yutarak ruh biriktirir. Ruh sayısına göre dövüş gücünü "
+"kademe kademe artırır, en fazla +8"

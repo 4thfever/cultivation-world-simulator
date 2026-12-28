@@ -1,0 +1,56 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "CITY_REGION_301_DESC"
+msgstr ""
+"Kalabalık, canlı bir büyük şehir, tüccarlar burada toplanır. Göğün ve yerin "
+"değerli malzemelerini alıp satmak ve kısmet aramak için önemli bir yerdir."
+
+msgid "CITY_REGION_301_NAME"
+msgstr "Mavi Bulut Kenti"
+
+msgid "CITY_REGION_302_DESC"
+msgstr ""
+"Çöldeki vahada küçük bir ticaret şehri. Kervanların ardı arkası kesilmez. "
+"Yetişimcilerin erzak alıp görüştüğü önemli bir duraktır."
+
+msgid "CITY_REGION_302_NAME"
+msgstr "Kum Eyaleti Kenti"
+
+msgid "CITY_REGION_303_DESC"
+msgstr ""
+"Ormanın derinlerinde bir yetişimci kasabası. Ünlü başkentler kadar canlı "
+"değildir ama pek çok yetişimci burada yaşar. Yetişim ve hazine dövmek için "
+"birebirdir."
+
+msgid "CITY_REGION_303_NAME"
+msgstr "Zümrüt Orman Kenti"
+
+msgid "CITY_REGION_304_DESC"
+msgstr ""
+"Büyük ırmağın denize döküldüğü yerde kurulu, gelişmiş bir büyük şehir. Bütün"
+" sular burada denize kavuşur, su taşımacılığı canlıdır. Su yolundaki "
+"yetişimcilerin toplandığı değerli bir yerdir."
+
+msgid "CITY_REGION_304_NAME"
+msgstr "Engin Dalga Kenti"
+
+msgid "CITY_REGION_305_DESC"
+msgstr ""
+"Bitmeyen dağların tepesinde küçük bir dağ şehri. Yıl boyu bulut ve sis "
+"içindedir, Qi'si tertemizdir. Çile çeken yetişimcilerin göğün Dao'sunu "
+"kavraması için eşsiz bir yerdir."
+
+msgid "CITY_REGION_305_NAME"
+msgstr "Ay Kucaklayan Kent"

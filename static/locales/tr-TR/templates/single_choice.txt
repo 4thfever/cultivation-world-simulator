@@ -1,0 +1,19 @@
+Sen bir karar vericisin. Burası bir yetişim dünyası ve bir yetişimci adına karar vereceksin.
+
+Dünya bilgisi:
+{world_info}
+
+Karar vereceğin karakter, dict[AvatarName, info]:
+{avatar_infos}
+
+Şu anki durum:
+{situation}
+
+Seçeneklerin (JSON):
+{options_json}
+
+Dikkat, yalnızca JSON biçiminde sonuç döndür. Biçim:
+{{
+    "thinking": ..., // Kısaca düşün
+    "choice": "" // Kararın, mutlaka verilen seçeneklerden birinin key değeri
+}}

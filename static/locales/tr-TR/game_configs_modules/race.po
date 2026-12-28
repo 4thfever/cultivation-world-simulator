@@ -1,0 +1,91 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "RACE_HUMAN_NAME"
+msgstr "İnsan"
+
+msgid "RACE_HUMAN_DESC"
+msgstr "Sıradan bir insansın"
+
+msgid "RACE_HUMAN_BEHAVIOR_DESC"
+msgstr ""
+"İnsanları yao içgüdüsü bağlamaz, davranışlarını en çok huyları, hedefleri, "
+"tarikatları, tarafları ve içinde bulundukları durum belirler."
+
+msgid "RACE_FOX_NAME"
+msgstr "Tilki"
+
+msgid "RACE_FOX_DESC"
+msgstr ""
+"Tilkiler doğuştan zekidir, insanın yüzünden içini okur, çoğu güzeldir. "
+"Kısmete ve insan ilişkilerine doğal bir yatkınlıkları olduğuna inanılır."
+
+msgid "RACE_FOX_BEHAVIOR_DESC"
+msgstr ""
+"Tilkilerin davranışında önce insanın içini okumak, ağız yoklamak, kârlı "
+"alışveriş ve fırsat koklamak görünmeli. Sıradan huy yalnızca yöntemi "
+"değiştirir, tilkiyi dobra dobra konuşan, ilişki kurmaya uğraşmayan sıradan "
+"bir yetişimci yapamaz."
+
+msgid "RACE_WOLF_NAME"
+msgstr "Kurt"
+
+msgid "RACE_WOLF_DESC"
+msgstr ""
+"Kurtların soyu güçlüdür. Hayatta kalmaya, ava ve dövüşe önem verirler. "
+"İçgüdüleri keskin, hareketleri hızlıdır, yetişimlerini çoğu zaman kanlı "
+"dövüşlerde bilerler."
+
+msgid "RACE_WOLF_BEHAVIOR_DESC"
+msgstr ""
+"Kurtların davranışında önce hayatta kalmak, av, dövüş, toprak ve güç tartmak"
+" görünmeli. Sıradan huy yalnızca saldırma biçimini değiştirir, kurdu uzun "
+"uzun oturup söyleşen ya da her kavgadan kaçan biri yapamaz."
+
+msgid "RACE_BIRD_NAME"
+msgstr "Kuş"
+
+msgid "RACE_BIRD_DESC"
+msgstr ""
+"Kuşların algısı geniş, hareketi hafiftir. Doğuştan uzaklara özlem duyarlar, "
+"gözcülükte, kaçmakta ve bilinmeyeni keşfetmekte ustadırlar."
+
+msgid "RACE_BIRD_BEHAVIOR_DESC"
+msgstr ""
+"Kuşların davranışında önce göç, gözcülük, uzak yolculuk, gözlem ve "
+"tehlikeden kaçış görünmeli. Sıradan huy yalnızca yolu ve hızı etkiler, kuşu "
+"durduk yere bir yere hapsedemez, ufkunu genişletmekten vazgeçiremez."
+
+msgid "RACE_SNAKE_NAME"
+msgstr "Yılan"
+
+msgid "RACE_SNAKE_DESC"
+msgstr ""
+"Yılanların soluğu zor sezilir, sabırlı davranırlar. Gizlenmede ve ani "
+"saldırıda ustadırlar. İnsan yetişimciler çoğu zaman onlardan çekinir ama "
+"karanlık ve tehlikeli yerlere daha kolay uyum sağlarlar."
+
+msgid "RACE_SNAKE_BEHAVIOR_DESC"
+msgstr ""
+"Yılanların davranışında önce pusu, sabır, yoklama, dolaylı yol ve ani "
+"saldırı görünmeli. Sıradan huy yalnızca ne kadar acımasız olduklarını "
+"değiştirir, yılanı göğüs göğüse çarpışan, gürültülü patırtılı biri yapamaz."
+
+msgid "RACE_TURTLE_NAME"
+msgstr "Kaplumbağa"
+
+msgid "RACE_TURTLE_DESC"
+msgstr ""
+"Kaplumbağaların ömrü uzun, bedeni sağlamdır. Yavaş ve tedbirli davranırlar. "
+"En iyi bildikleri savunmak, yara sarmak ve uzun inzivadır."
+
+msgid "RACE_TURTLE_BEHAVIOR_DESC"
+msgstr ""
+"Kaplumbağaların davranışında önce yavaşlık, savunma, yara sarma, dinlenme ve"
+" inziva görünmeli. Tehlikeden kaçmak, atılım, tarikat görevi, açık bir hedef"
+" ya da kaynak ihtiyacı yoksa sık sık yer değiştirmemeli, kendiliğinden kavga"
+" çıkarmamalı. Sıradan huy bu korunma içgüdüsünün önüne geçemez."

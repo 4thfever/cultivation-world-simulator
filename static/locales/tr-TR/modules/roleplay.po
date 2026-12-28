@@ -1,0 +1,98 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+
+msgid "World is not initialized yet"
+msgstr "Dünya henüz kurulmadı"
+
+msgid "Target avatar does not exist"
+msgstr "Hedef karakter yok"
+
+msgid "{avatar_name} needs a new command"
+msgstr "{avatar_name} yeni bir komut bekliyor"
+
+msgid "World paused and waiting for your roleplay command."
+msgstr "Dünya durdu, rol komutunu bekliyor."
+
+msgid "There is already a pending roleplay request"
+msgstr "Zaten bekleyen bir rol isteği var"
+
+msgid "{avatar_name} needs to make a choice"
+msgstr "{avatar_name} bir seçim yapmalı"
+
+msgid ""
+"The other party falls silent for a moment and does not reply immediately."
+msgstr "Karşı taraf bir an susuyor, hemen cevap vermiyor."
+
+msgid "{target_avatar_name} pauses to think and responds to the topic."
+msgstr "{target_avatar_name} durup düşünüyor ve konuya karşılık veriyor."
+
+msgid ""
+"{avatar_name} and {target_avatar_name} talked for {turns} turns and both "
+"gained a new impression of the topic at hand."
+msgstr ""
+"{avatar_name} ile {target_avatar_name} karşılıklı {turns} kez konuştu, ikisi"
+" de konuya başka bir gözle bakar oldu."
+
+msgid "{avatar_name} is talking with {target_avatar_name}"
+msgstr "{avatar_name}, {target_avatar_name} ile konuşuyor"
+
+msgid ""
+"World paused and waiting for you to continue speaking as {avatar_name} with "
+"{target_avatar_name}."
+msgstr ""
+"Dünya durdu. {avatar_name} olarak {target_avatar_name} ile konuşmayı "
+"sürdürmeni bekliyor."
+
+msgid "There is already another avatar under roleplay control"
+msgstr "Şu an canlandırılan başka bir karakter var"
+
+msgid "Roleplay target does not match"
+msgstr "Rol hedefi uyuşmuyor"
+
+msgid "The current request is not waiting for a roleplay command"
+msgstr "Şu anki istek bir rol komutu beklemiyor"
+
+msgid "Roleplay request does not exist or has expired"
+msgstr "Rol isteği yok ya da süresi dolmuş"
+
+msgid "Please enter a roleplay command"
+msgstr "Bir rol komutu yaz"
+
+msgid "Failed to generate a valid action plan from this command"
+msgstr "Bu komuttan geçerli bir eylem planı çıkarılamadı"
+
+msgid "Roleplay command submitted"
+msgstr "Rol komutu gönderildi"
+
+msgid "The current request is not waiting for a roleplay choice"
+msgstr "Şu anki istek bir seçim beklemiyor"
+
+msgid "Roleplay choice state is invalid, please trigger it again"
+msgstr "Seçim durumu geçersiz, yeniden başlat"
+
+msgid "This roleplay choice has already been handled"
+msgstr "Bu seçim zaten yapıldı"
+
+msgid "Roleplay choice submitted"
+msgstr "Seçim gönderildi"
+
+msgid "The current request is not in a roleplay conversation"
+msgstr "Şu anki istek bir rol konuşması değil"
+
+msgid "Roleplay conversation request does not exist or has expired"
+msgstr "Konuşma isteği yok ya da süresi dolmuş"
+
+msgid "Roleplay conversation session does not exist or has expired"
+msgstr "Konuşma oturumu yok ya da süresi dolmuş"
+
+msgid "Please enter dialogue content"
+msgstr "Söyleyeceğini yaz"
+
+msgid "Conversation updated"
+msgstr "Konuşma güncellendi"
+
+msgid "Conversation ended"
+msgstr "Konuşma bitti"

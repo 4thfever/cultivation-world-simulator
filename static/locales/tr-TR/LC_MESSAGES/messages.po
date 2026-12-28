@@ -1,0 +1,5135 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"Evil alignment follows the principles of survival of the fittest, "
+"prioritizing self-interest above all, disdaining rules, and venerating power"
+" and fear. Acts ruthlessly, often resorting to murder and plunder."
+msgstr ""
+"Kötü Yol'un anlayışı şudur: güçlü zayıfı yer. Kendi çıkarını her şeyin "
+"önünde tutar, kuralı hiçe sayar, güce ve korkuya tapar. Acımasızdır, hazine "
+"için cana kıyması sık görülür."
+
+msgid ""
+"Neutral alignment follows the principles of going with the flow, seeking "
+"benefit and avoiding harm, valuing self-cultivation and balance, and not "
+"easily taking sides."
+msgstr ""
+"Tarafsızların anlayışı şudur: akışa uy, çıkarını kolla, zarardan kaç. "
+"Kendini kurtarmaya ve dengeye değer verir, kolay kolay taraf tutmaz."
+
+msgid ""
+"Righteous alignment follows the principles of helping the weak, maintaining "
+"order, and vanquishing evil."
+msgstr ""
+"Doğru Yol'un anlayışı şudur: zayıfın elinden tut, düzeni koru, şeytanları "
+"yok edip doğruluğu savun."
+
+# Action Short Names (for legal_actions)
+msgid "action_dualcultivation_short_name"
+msgstr "Çift Yetişim"
+
+msgid "action_educate_short_name"
+msgstr "Halkı Eğit"
+
+msgid "action_meditate_short_name"
+msgstr "Meditasyon"
+
+# Action: Play Extended
+msgid "action_reading"
+msgstr "Okuma"
+
+msgid "action_reading_desc"
+msgstr "Kadim kitapları okuyup görgü ve bilgiyi artırmak."
+
+msgid "action_respire_short_name"
+msgstr "Qi Soluma"
+
+msgid "action_tea_party"
+msgstr "Çay Sohbeti"
+
+msgid "action_tea_party_desc"
+msgstr "Dostlarla çay içmek."
+
+msgid "action_tea_party_story_prompt"
+msgstr "İki kişi zarif bir çay sohbetinde."
+
+msgid "action_tea_tasting"
+msgstr "Çay Tadımı"
+
+msgid "action_tea_tasting_desc"
+msgstr "İyi çayın tadına varıp gönlü dinlendirmek."
+
+msgid "action_temper_short_name"
+msgstr "Beden Sertleştirme"
+
+msgid "sect_mission_action_name"
+msgstr "Tarikat Görevi"
+
+msgid "sect_mission_description"
+msgstr ""
+"Kendi tarikat merkezinde kalıp devriye, nöbet ve iç işler gibi görevler al. "
+"Sonuç ve ödül birkaç ay sonra belli olur."
+
+msgid "sect_mission_requirements"
+msgstr ""
+"O tarikatın müridi olmalı ve şu an kendi tarikat merkezinde bulunmalı."
+
+msgid "sect_mission_hq_only"
+msgstr "Tarikat görevi yalnızca kendi tarikat merkezinde alınabilir."
+
+msgid "sect_mission_members_only"
+msgstr "Tarikat görevini yalnızca tarikat müritleri alabilir."
+
+msgid "sect_mission_no_task_available"
+msgstr "Şu an âlemine uygun bir tarikat görevi yok."
+
+msgid "sect_mission_start_headquarter"
+msgstr ""
+"{avatar}, {sect_name} merkezinde \"{title}\" görevini aldı. {duration} ay "
+"sürmesi bekleniyor."
+
+msgid "sect_mission_start_member_request"
+msgstr ""
+"{avatar}, tarikat yoldaşı {issuer} rica edince \"{title}\" görevini aldı. "
+"{duration} ay sürmesi bekleniyor."
+
+msgid "sect_mission_result_success"
+msgstr ""
+"{avatar} \"{title}\" görevini başardı. {stones} ruh taşı ve {contribution} "
+"tarikat katkısı kazandı."
+
+msgid "sect_mission_result_fail"
+msgstr ""
+"{avatar} \"{title}\" görevi sırasında yaralandı, {damage} can kaybetti. "
+"Kalan can: {current}/{max}."
+
+msgid "sect_mission_result_fail_death_append"
+msgstr " Yaraları ağırdı, oracıkta can verdi."
+
+msgid "sect_mission_story_prompt_success"
+msgstr ""
+"Hikâyeyi bu tarikat görevinin başlığı etrafında kur. Görevin ayrıntılarını, "
+"çıkan aksilikleri ve tarikatın havasını anlat, sonunda görev başarıyla "
+"bitsin. Görev hâlâ tarikat merkezinde ve ona bağlı yerlerde geçiyor."
+
+msgid "sect_mission_story_prompt_fail"
+msgstr ""
+"Hikâyeyi bu tarikat görevinin başlığı etrafında kur. Görevin ayrıntılarını, "
+"çıkan aksilikleri ve beklenmedik gelişmeleri anlat, sonunda görev başarısız "
+"olsun, karakter ağır yaralansın, hatta ölümle burun buruna gelsin. Görev "
+"hâlâ tarikat merkezinde ve ona bağlı yerlerde geçiyor."
+
+msgid "action_traveling"
+msgstr "Yolculuk"
+
+msgid "action_traveling_desc"
+msgstr "Dört bir yanı gezip göğü ve yeri kavramak."
+
+msgid "action_zither_playing"
+msgstr "Guqin Çalma"
+
+msgid "action_zither_playing_desc"
+msgstr "Guqin çalıp ruhunu inceltmek."
+
+msgid "evil"
+msgstr "Kötü Yol"
+
+msgid "failed"
+msgstr "başarısız"
+
+msgid "neutral"
+msgstr "Tarafsız"
+
+# Action: Play
+msgid "play_action_name"
+msgstr "Keyif"
+
+msgid "play_description"
+msgstr "Bedeni ve gönlü dinlendiren uğraşlar"
+
+msgid "play_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+msgid "succeeded"
+msgstr "başarılı"
+
+msgid ""
+"{attacker} initiates battle against {target} (Power: {attacker} {att_power} "
+"vs {target} {def_power})"
+msgstr ""
+"{attacker}, {target}~e saldırdı (Güç: {attacker} {att_power}, {target} "
+"{def_power})"
+
+msgid "{avatar} begins leisure activities"
+msgstr "{avatar} keyfine bakmaya başladı"
+
+msgid ""
+"{avatar} failed to cast {realm}-tier treasure, all materials turned to ash"
+msgstr ""
+"{avatar} {realm} kademesinde bir hazine dövmeyi başaramadı, bütün malzemeler"
+" kül oldu"
+
+msgid ""
+"{avatar} failed to refine {realm}-tier elixir, all materials turned to ash"
+msgstr ""
+"{avatar} {realm} kademesinde bir iksir yapmayı başaramadı, bütün malzemeler "
+"kül oldu"
+
+msgid ""
+"{avatar} finished nurturing {weapon}, proficiency increased to "
+"{proficiency}%"
+msgstr "{avatar} silahını besledi: {weapon}. Ustalığı %{proficiency} oldu"
+
+msgid "{avatar} finished {action}."
+msgstr "{avatar} tamamladı: {action}."
+
+msgid ""
+"{avatar} had an epiphany during meditation! Cultivation increased "
+"significantly (+{exp})."
+msgstr ""
+"{avatar} meditasyonda aydınlandı! Yetişimi büyük ölçüde arttı (+{exp})."
+
+msgid ""
+"{avatar} nurturing {old_weapon}, the weapon's spirituality greatly "
+"increased, evolved into {new_weapon}!"
+msgstr ""
+"{avatar} silahını besledi: {old_weapon}. Silahın ruhu öyle güçlendi ki "
+"{new_weapon} hâline geldi!"
+
+msgid ""
+"{avatar} successfully tamed spirit beast, {realm} realm {beast} became their"
+" spirit beast"
+msgstr ""
+"{avatar} bir ruh canavarını evcilleştirdi. {realm} âlemindeki {beast} artık "
+"onun ruh canavarı"
+
+msgid "{root_name} ({elements})"
+msgstr "{root_name} ({elements})"
+
+msgid "An anonymous passerby (extra)"
+msgstr "Adsız bir yolcu"
+
+msgid "Current world celestial phenomenon: {name}"
+msgstr "Dünyadaki gök olayı: {name}"
+
+msgid "sect_task_title_sect_task_patrol_gate"
+msgstr "Dağ Kapısında Devriye"
+
+msgid "sect_task_title_sect_task_watch_storehouse"
+msgstr "Ambarda Nöbet"
+
+msgid "sect_task_title_sect_task_tend_herb_garden"
+msgstr "Ot Bahçesine Bakım"
+
+msgid "sect_task_title_sect_task_assist_deacon"
+msgstr "Kâhyaya Yardım"
+
+msgid "sect_task_title_sect_task_calm_spirit_beast"
+msgstr "Azgınlaşan Ruh Canavarını Yatıştırma"
+
+msgid "sect_task_title_sect_task_escort_supplies"
+msgstr "Tarikat İçi Erzak Taşıma"
+
+msgid "sect_task_title_sect_task_receive_returnees"
+msgstr "Dönen Müritleri Karşılama"
+
+msgid "sect_task_title_sect_task_maintain_array_node"
+msgstr "Dizilim Gözünü Koruma"
+
+msgid "sect_task_title_sect_task_inspect_restrictions"
+msgstr "Mühürlerin Denetimi"
+
+msgid "sect_task_title_sect_task_guard_scripture_pavilion"
+msgstr "Kutsal Metinler Köşkünde Nöbet"
+
+msgid "sect_task_title_sect_task_investigate_night_anomaly"
+msgstr "Geceki Tuhaflığın Araştırılması"
+
+msgid "sect_task_title_sect_task_host_law_hall"
+msgstr "Yasa Salonunda Düzeni Sağlama"
+
+msgid "sect_task_title_sect_task_clean_training_grounds"
+msgstr "Talim Alanındaki Mühür Kalıntılarını Temizleme"
+
+msgid "sect_task_title_sect_task_watch_reception_platform"
+msgstr "Karşılama Meydanında Nöbet"
+
+msgid "sect_task_title_sect_task_sort_low_tier_scrolls"
+msgstr "Alt Kademe Metinleri Düzenleme"
+
+msgid "sect_task_title_sect_task_count_outer_supplies"
+msgstr "Dış Tarikat Erzakını Sayma"
+
+msgid "sect_task_title_sect_task_maintain_irrigation_channels"
+msgstr "Ruh Tarlası Su Yollarının Bakımı"
+
+msgid "sect_task_title_sect_task_feed_spirit_beasts"
+msgstr "Alt Kademe Ruh Canavarlarını Besleme"
+
+msgid "sect_task_title_sect_task_register_new_disciples"
+msgstr "Yeni Müritlerin Kaydı"
+
+msgid "sect_task_title_sect_task_search_lost_tokens"
+msgstr "Kayıp Künyeleri Arama"
+
+msgid "sect_task_title_sect_task_patrol_restriction_barrier"
+msgstr "Dağ Kapısı Mühürlerinde Devriye"
+
+msgid "sect_task_title_sect_task_guard_pill_hall"
+msgstr "İksir Odasında Nöbet"
+
+msgid "sect_task_title_sect_task_escort_message_jade"
+msgstr "Haberci Yeşimleri Taşıma"
+
+msgid "sect_task_title_sect_task_mediate_disciple_dispute"
+msgstr "Müritler Arasında Arabuluculuk"
+
+msgid "sect_task_title_sect_task_inspect_market_order"
+msgstr "Tarikat Çarşısında Düzeni Denetleme"
+
+msgid "sect_task_title_sect_task_search_missing_outer_disciple"
+msgstr "Kayıp Dış Müritleri Arama"
+
+msgid "sect_task_title_sect_task_repair_field_barrier"
+msgstr "Ruh Tarlası Koruma Dizilimini Onarma"
+
+msgid "sect_task_title_sect_task_assist_apprentice_trial"
+msgstr "Kıdemlinin Çırak Sınavına Yardım"
+
+msgid "sect_task_title_sect_task_inspect_grand_array_nodes"
+msgstr "Büyük Koruma Dizilimi Düğümlerinin Denetimi"
+
+msgid "sect_task_title_sect_task_guard_seclusion_cave"
+msgstr "İnziva Mağarası Çevresinde Nöbet"
+
+msgid "sect_task_title_sect_task_track_infiltrator"
+msgstr "Sızan Casusun Peşinde"
+
+msgid "sect_task_title_sect_task_investigate_leyline_fluctuation"
+msgstr "Qi Damarındaki Dalgalanmanın Araştırılması"
+
+msgid "sect_task_title_sect_task_escort_secret_treasury"
+msgstr "Gizli Depodaki Değerli Malzemeleri Taşıma"
+
+msgid "sect_task_title_sect_task_suppress_earthfire"
+msgstr "Yer Ateşi Sızıntısını Bastırma"
+
+msgid "sect_task_title_sect_task_investigate_forbidden_art"
+msgstr "Saklanan Yasak Sanatların Araştırılması"
+
+msgid "sect_task_title_sect_task_guard_forbidden_area"
+msgstr "Yasak Bölge Girişinde Nöbet"
+
+msgid "sect_task_title_sect_task_oversee_grand_array_core"
+msgstr "Büyük Koruma Dizilimi Çekirdeğinin Gözetimi"
+
+msgid "sect_task_title_sect_task_review_treasury_irregularities"
+msgstr "Hazine Dağıtımındaki Usulsüzlüğü Gizlice Araştırma"
+
+msgid "sect_task_title_sect_task_secure_sect_ceremony"
+msgstr "Tarikat Töreninin Güvenliği"
+
+msgid "sect_task_title_sect_task_trial_major_rule_case"
+msgstr "Ağır Kural İhlali Davası"
+
+msgid "sect_task_title_sect_task_screen_core_promotion"
+msgstr "Çekirdek Mürit Sınavlarının Değerlendirilmesi"
+
+msgid "sect_task_title_sect_task_coordinate_border_defense"
+msgstr "Sınır Savunmasını Düzenleme"
+
+msgid "sect_task_title_sect_task_investigate_internal_traitor"
+msgstr "Düşmanla İş Tutan Haini Araştırma"
+
+msgid "action_setformation_short_name"
+msgstr "Dizilim Kur"
+
+msgid "set_formation_action_name"
+msgstr "Dizilim Kurma"
+
+msgid "set_formation_description"
+msgstr ""
+"Bulunulan bölgede dizilim kur. Kuşanılmış bir dizilim diski gerekir, ruh "
+"taşı harcar. Bir bölgede aynı anda tek dizilim etkin olabilir, yenisi "
+"eskisinin yerine geçer. Ruh Toplama Dizilimi solumayla kazanılan yetişimi "
+"artırır, yetişim bölgelerine ve tarikat merkezlerine uygundur. Dağ Koruma "
+"Dizilimi içindekilerin dövüş gücünü artırır, tarikat merkezlerine ve yetişim"
+" bölgelerine uygundur. Şifa Dizilimi iyileşmeyi hızlandırır, tarikat "
+"merkezlerine, yetişim bölgelerine ve şehirlere uygundur. Gönül Durultma "
+"Dizilimi inzivayı ve atılımı daha güvenli kılar, yetişim bölgelerine ve "
+"tarikat merkezlerine uygundur. Damar Arama Dizilimi madencilik kazancını "
+"artırır, maden bulunan sıradan bölgelere uygundur. Bitki Büyütme Dizilimi "
+"toplama kazancını artırır, bitki bulunan sıradan bölgelere uygundur. Canavar"
+" Sürme Dizilimi av kazancını artırır, hayvan bulunan sıradan bölgelere "
+"uygundur."
+
+msgid "set_formation_requirements"
+msgstr ""
+"Kuşanılmış bir dizilim diski, seçilen dizilime uygun bir yer ve yeterli ruh "
+"taşı gerekir."
+
+msgid "formation_spirit_gathering_name"
+msgstr "Ruh Toplama Dizilimi"
+
+msgid "formation_mountain_guard_name"
+msgstr "Dağ Koruma Dizilimi"
+
+msgid "formation_healing_name"
+msgstr "Şifa Dizilimi"
+
+msgid "formation_clarity_name"
+msgstr "Gönül Durultma Dizilimi"
+
+msgid "formation_vein_seeking_name"
+msgstr "Damar Arama Dizilimi"
+
+msgid "formation_wood_growth_name"
+msgstr "Bitki Büyütme Dizilimi"
+
+msgid "formation_beast_driving_name"
+msgstr "Canavar Sürme Dizilimi"
+
+msgid "Missing formation disk"
+msgstr "Dizilim diski yok"
+
+msgid "Invalid formation type"
+msgstr "Geçersiz dizilim türü"
+
+msgid "Current location cannot set formation"
+msgstr "Bulunulan yerde dizilim kurulamaz"
+
+msgid "Formation cannot be set in current region"
+msgstr "Bu bölgede dizilim kurulamaz"
+
+msgid "Not enough spirit stones"
+msgstr "Ruh taşı yetersiz"
+
+msgid "Current region"
+msgstr "Bulunulan bölge"
+
+msgid "{avatar} begins setting {formation} in {region}."
+msgstr "{avatar} dizilim kurmaya başladı: {formation}. Yer: {region}."
+
+msgid "{avatar} set {formation} in {region}."
+msgstr "{avatar} dizilimi kurdu: {formation}. Yer: {region}."
+
+msgid ""
+"{avatar} set {formation} in {region}; the original formation in this region "
+"was replaced."
+msgstr ""
+"{avatar} dizilimi kurdu: {formation}. Yer: {region}. Bölgedeki eski "
+"dizilimin yerini aldı."
+
+msgid "action_inflictgu_short_name"
+msgstr "Gu Salma"
+
+msgid "inflict_gu_action_name"
+msgstr "Gu Salma"
+
+msgid "inflict_gu_description"
+msgstr "Hedefe Gu sal. Tutarsa etkisi her ay işler."
+
+msgid "inflict_gu_requirements"
+msgstr "Kuşanılmış bir Gu aracı gerekir."
+
+msgid "gu_qianxin_name"
+msgstr "Gönül Çeken Gu"
+
+msgid "gu_shixue_name"
+msgstr "Kan Emen Gu"
+
+msgid "gu_shiyuan_name"
+msgstr "Öz Kemiren Gu"
+
+msgid "gu_luanxin_name"
+msgstr "Zihin Bulandıran Gu"
+
+msgid "Missing Gu tool"
+msgstr "Gu aracı yok"
+
+msgid "Invalid Gu type"
+msgstr "Geçersiz Gu türü"
+
+msgid "Cannot inflict Gu on self"
+msgstr "Kendine Gu salamazsın"
+
+msgid "{caster} attempts to inflict {gu_name} on {target}."
+msgstr "{caster}, {target}~e Gu salmayı deniyor: {gu_name}."
+
+msgid "{caster} successfully inflicted {gu_name} on {target}."
+msgstr "{caster}, {target}~e Gu salmayı başardı: {gu_name}."
+
+msgid "{caster} failed to inflict {gu_name} on {target}."
+msgstr "{caster}, {target}~e Gu salmayı başaramadı: {gu_name}."
+
+msgid ""
+"{caster} failed to inflict {gu_name} on {target}; the attempt was detected."
+msgstr "{caster}, {target}~e Gu salmayı başaramadı ve fark edildi: {gu_name}."
+
+msgid "{target}'s {gu_name} took effect, losing {amount} HP."
+msgstr "{target}~in içindeki Gu işledi ({gu_name}), {amount} can kaybetti."
+
+msgid ""
+"{target}'s {gu_name} took effect, losing {amount} cultivation experience."
+msgstr ""
+"{target}~in içindeki Gu işledi ({gu_name}), {amount} yetişim deneyimi "
+"kaybetti."
+
+# Grave POI action
+msgid "dig_grave_action_name"
+msgstr "Mezar Kazma"
+
+msgid "dig_grave_description"
+msgstr ""
+"Bulunduğun yerdeki bilinen bir mezardan silah ya da yardımcı eşya çıkarmayı "
+"dene. Eli boş çıkabilir, yaralanabilirsin, şansın da biraz azalır."
+
+msgid "dig_grave_requirements"
+msgstr "Bilinen bir mezarın başında olmalı."
+
+msgid "Cannot resolve grave: {poi}"
+msgstr "Mezar bulunamadı: {poi}"
+
+msgid "Grave has expired"
+msgstr "Mezar artık yok"
+
+msgid "Grave is unknown"
+msgstr "Mezar bilinmiyor"
+
+msgid "Must be at the grave to dig"
+msgstr "Kazmak için mezarın başında olmalı"
+
+msgid "{avatar} dug at {grave}, but found no usable relics."
+msgstr "{avatar} mezarı kazdı ama işe yarar bir şey bulamadı: {grave}."
+
+msgid "{avatar} disturbed {grave}, but the relic inside had already decayed."
+msgstr "{avatar} mezarı açtı ama içindeki eşya çoktan çürümüştü: {grave}."
+
+msgid "{avatar} failed to dig up useful relics from {grave}."
+msgstr "{avatar} mezardan işe yarar bir şey çıkaramadı: {grave}."
+
+msgid ""
+"{avatar} triggered lingering grave restrictions at {grave} and was injured "
+"for {damage} HP."
+msgstr ""
+"{avatar} mezarda kalmış mühürleri tetikledi ve yaralandı, {damage} can "
+"kaybetti: {grave}."
+
+msgid "{avatar} dug up {item} from {grave}."
+msgstr "{avatar} mezardan şunu çıkardı: {item} ({grave})."
+
+msgid "{avatar} dug up {item} from {grave}. {result}"
+msgstr "{avatar} mezardan şunu çıkardı: {item} ({grave}). {result}"
+
+# Action: Assassinate
+msgid "assassinate_action_name"
+msgstr "Suikast"
+
+msgid "assassinate_description"
+msgstr "Hedefe suikast düzenle. Başarısız olursa dövüşe döner"
+
+msgid "assassinate_requirements"
+msgstr "Kısıtlama yok, bekleme süresi dolmuş olmalı"
+
+msgid "assassinate_story_prompt_fail"
+msgstr ""
+"Konu başarısız bir suikast. Suikastçı hedefi öldürmek istedi ama hedef "
+"durumu sezdi. Ardından ikisi yüz yüze, kıyasıya bir dövüşe tutuştu. Can "
+"değerlerinden söz etme."
+
+msgid "assassinate_story_prompt_success"
+msgstr ""
+"Konu başarılı bir suikast. Dövüşü anlatmana gerek yok. Suikastçının nasıl "
+"pusuya yattığını, nasıl yaklaştığını ve o sessiz, öldürücü darbeyi nasıl "
+"indirdiğini anlat. Hedef ne olduğunu anlayamadan can verdi."
+
+# Action: Attack
+msgid "attack_action_name"
+msgstr "Saldır"
+
+msgid "attack_description"
+msgstr "Hedefe saldırıp dövüşe gir"
+
+msgid "attack_requirements"
+msgstr "Kısıtlama yok"
+
+msgid "attack_story_prompt"
+msgstr ""
+"Can, hasar puanı ya da herhangi bir sayı verme. Dövüş iki tarafın "
+"tekniklerini, âlemlerini ve ekipmanını yansıtsın."
+
+# Action: Catch
+msgid "catch_action_name"
+msgstr "Canavar Evcilleştirme"
+
+msgid "catch_description"
+msgstr ""
+"Bir ruh canavarını evcilleştirip kendine bağlamayı dene. Tek bir ruh "
+"canavarın olabilir ama elindekini daha üst kademe biriyle değiştirebilirsin"
+
+msgid "catch_requirements"
+msgstr ""
+"Yalnızca On Bin Canavar İblis Dağı müritleri yapabilir. Hayvan bulunan "
+"sıradan bir bölgede olmalı, hedef hayvanın âlemi karakterinkini aşmamalı"
+
+# Action: DevourPeople
+msgid "devour_people_action_name"
+msgstr "Canlı Yutma"
+
+msgid "devour_people_description"
+msgstr "Canlıları yutup dövüş gücünü hayli artır"
+
+msgid "devour_people_requirements"
+msgstr "On Bin Ruh Sancağı gerekir"
+
+# Action: Escape
+msgid "escape_action_name"
+msgstr "Kaçma"
+
+msgid "escape_description"
+msgstr "Rakipten kaç (başarı ihtimaline bağlı)"
+
+msgid "escape_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: Hunt
+msgid "hunt_action_name"
+msgstr "Avlanma"
+
+msgid "hunt_description"
+msgstr "Bulunulan bölgede hayvan avlayıp malzeme topla"
+
+msgid "hunt_requirements"
+msgstr ""
+"Hayvan bulunan sıradan bir bölgede olmalı, karakterin âlemi hayvanınkinden "
+"düşük olmamalı"
+
+# Action: PlunderPeople
+msgid "plunder_people_action_name"
+msgstr "Halkı Yağmalama"
+
+msgid "plunder_people_description"
+msgstr "Şehir halkını soyup az miktarda ruh taşı al"
+
+msgid "plunder_people_requirements"
+msgstr "Yalnızca şehirlerde ve yalnızca Kötü Yol'dakiler yapabilir"
+
+msgid "{avatar} assassinated successfully! {target} fell without any defense."
+msgstr "{avatar} suikastı başardı! Hazırlıksız yakalanan {target} can verdi."
+
+msgid "{avatar} begins devouring people in town"
+msgstr "{avatar} şehirde canlıları yutmaya başladı"
+
+msgid "{avatar} begins plundering people in town"
+msgstr "{avatar} şehirde halkı yağmalamaya başladı"
+
+msgid "{avatar} failed to tame spirit beast"
+msgstr "{avatar} ruh canavarını evcilleştiremedi"
+
+msgid "{avatar} lurks in the shadows, attempting to assassinate {target}..."
+msgstr "{avatar} gölgelere sindi, {target}~e suikast için fırsat kolluyor..."
+
+msgid "breakthrough probability increased by {val:.1%}"
+msgstr "Gönlü olgunlaştı, atılım ihtimali {val:.1%} arttı."
+
+# Action: Breakthrough
+msgid "breakthrough_action_name"
+msgstr "Atılım"
+
+msgid "breakthrough_description"
+msgstr ""
+"Âlem atılımını dene (başarırsan ömrün uzar, başaramazsan kısalır. Âlem "
+"yükseldikçe ihtimal düşer)"
+
+msgid "breakthrough_requirements"
+msgstr "Karakter darboğazda olmalı, art arda yapılamaz"
+
+# Action: Cast
+msgid "cast_action_name"
+msgstr "Hazine Dövme"
+
+msgid "cast_description"
+msgstr ""
+"Malzeme harcayıp hazine dövmeyi dene (target_realm: QI_REFINEMENT, "
+"FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
+
+msgid "cast_requirements"
+msgstr "Aynı âlemden 5 malzeme gerekir"
+
+# Action: DualCultivation
+msgid "dual_cultivation_action_name"
+msgstr "Çift Yetişim"
+
+msgid "dual_cultivation_description"
+msgstr ""
+"Sevgi üzerinden Dao'ya varılan çift yetişim sanatı. Karşı taraf kabul de "
+"edebilir, reddedebilir de"
+
+msgid "dual_cultivation_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "dual_cultivation_story_prompt"
+msgstr ""
+"İki yetişimci çift yetişim sırasında birbirine bağlanıyor. Zarif, üstü "
+"kapalı ve duygulu bir sahne anlat. Kişiliklerini, âlem farkını ve "
+"aralarındaki tatlı anları yansıt. Deneyim puanı ya da sayı verme."
+
+# Action: Educate
+msgid "educate_action_name"
+msgstr "Halkı Eğitme"
+
+msgid "educate_description"
+msgstr "Konfüçyüsçü yetişim. Şehirde halkı eğiterek sevap ve şans biriktir."
+
+msgid "educate_requirements"
+msgstr "Konfüçyüsçü öğretiden olmalı ve bir şehirde bulunmalı"
+
+msgid "govern_action_name"
+msgstr "Yöneticilik"
+
+msgid "govern_description"
+msgstr ""
+"Bir şehirde saray adına yöneticilik yapıp saray itibarı ve maaş kazan."
+
+msgid "govern_requirements"
+msgstr "Bir şehirde olmalı. Üç ay sürer."
+
+msgid "excellent progress"
+msgstr "çok iyi gidiyor"
+
+msgid "gained {val} cultivation"
+msgstr "Bir şeyler kavradı, yetişimi {val} arttı."
+
+# Action: Harvest
+msgid "harvest_action_name"
+msgstr "Bitki Toplama"
+
+msgid "harvest_description"
+msgstr "Bulunulan bölgede bitki toplayıp malzeme edin"
+
+msgid "harvest_requirements"
+msgstr ""
+"Bitki bulunan sıradan bir bölgede olmalı, karakterin âlemi bitkininkinden "
+"düşük olmamalı"
+
+# Action: Meditate
+msgid "meditate_action_name"
+msgstr "Meditasyon"
+
+msgid "meditate_description"
+msgstr ""
+"Budist yetişim. Zen meditasyonuyla gönlü durult. Aydınlanma gelirse yetişim "
+"birden çok artar."
+
+msgid "meditate_requirements"
+msgstr "Budist öğretiden olmalı"
+
+# Action: NurtureWeapon
+msgid "nurture_weapon_action_name"
+msgstr "Silah Besleme"
+
+msgid "nurture_weapon_description"
+msgstr "Silahını besleyip ustalığını artır"
+
+msgid "nurture_weapon_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: Refine
+msgid "refine_action_name"
+msgstr "İksir Yapımı"
+
+msgid "refine_description"
+msgstr ""
+"Malzeme harcayıp iksir yapmayı dene (target_realm: QI_REFINEMENT, "
+"FOUNDATION_ESTABLISHMENT, CORE_FORMATION, NASCENT_SOUL)"
+
+msgid "refine_requirements"
+msgstr "Aynı âlemden 3 malzeme gerekir"
+
+# Action: Respire
+msgid "respire_action_name"
+msgstr "Qi Soluma"
+
+msgid "respire_description"
+msgstr ""
+"Göksel Dao'ya uyup Qi solu. Ruhsal enerji ne kadar yoğunsa o kadar iyi "
+"işler."
+
+msgid "respire_requirements"
+msgstr "Daocu öğretiden ya da gezgin yetişimci olmalı"
+
+msgid "respire_sect_hq_members_only"
+msgstr "Tarikat merkezinde yalnızca o tarikatın müritleri Qi soluyabilir."
+
+msgid "respire_efficiency_sect_hq"
+msgstr "düzenli ilerliyor (tarikat merkezi)"
+
+# Action: SelfHeal
+msgid "self_heal_action_name"
+msgstr "İyileşme"
+
+msgid "self_heal_description"
+msgstr ""
+"Meditasyonla yaralarını sar. Tarikat merkezinde tamamen iyileşebilirsin"
+
+msgid "self_heal_requirements"
+msgstr "Can dolu olmamalı"
+
+msgid "slow progress (essence mismatch)"
+msgstr "yavaş ilerliyor (Qi uymuyor)"
+
+msgid "slow progress (sparse essence)"
+msgstr "yavaş ilerliyor (Qi seyrek)"
+
+# Action: Temper
+msgid "temper_action_name"
+msgstr "Beden Sertleştirme"
+
+msgid "temper_description"
+msgstr ""
+"Dışarıdan yardım almadan, ruhsal Qi'ye de güvenmeden bedenini en ağır "
+"talimle sertleştir."
+
+msgid "temper_requirements"
+msgstr "Dövüş öğretisinden olmalı"
+
+msgid "{avatar} begins Zen Meditation."
+msgstr "{avatar} Zen meditasyonuna oturdu."
+
+msgid "{avatar} begins attempting breakthrough"
+msgstr "{avatar} atılımı denemeye başladı"
+
+msgid "{avatar} begins attempting to cast {realm}-tier treasure"
+msgstr "{avatar} {realm} kademesinde bir hazine dövmeye girişti"
+
+msgid "{avatar} begins attempting to refine {realm}-tier elixir"
+msgstr "{avatar} {realm} kademesinde bir iksir yapmaya girişti"
+
+msgid "{avatar} begins educating people in {city}."
+msgstr "{avatar} halkı eğitmeye başladı. Yer: {city}."
+
+msgid "{avatar} begins governing in {city}."
+msgstr "{avatar} yöneticiliğe başladı. Yer: {city}."
+
+msgid "{avatar} begins tempering body strength"
+msgstr "{avatar} Beden Sertleştirmeye başladı"
+
+msgid "{avatar} completed meditation with a peaceful mind."
+msgstr "{avatar} meditasyonu huzur içinde bitirdi."
+
+msgid "{avatar} finished educating people. Merit accumulated (+{exp})."
+msgstr "{avatar} halkı eğitmeyi bitirdi. Sevap kazandı (+{exp})."
+
+msgid ""
+"{avatar} governed effectively in {city}. Court reputation +{reputation}, "
+"salary +{salary} spirit stones."
+msgstr ""
+"{avatar} şehri iyi yönetti: {city}. Saray itibarı +{reputation}, maaş "
+"+{salary} ruh taşı."
+
+msgid ""
+"{avatar} was promoted from {old_rank} to {new_rank} for distinguished "
+"governance."
+msgstr "{avatar} üstün hizmetiyle terfi etti: {old_rank} → {new_rank}."
+
+msgid "{avatar} was governing in {city}."
+msgstr "{avatar} yöneticilik yapıyordu. Yer: {city}."
+
+msgid ""
+"{avatar} completed a round of governance, and new ripples spread through "
+"court and countryside."
+msgstr ""
+"{avatar} bir dönem yöneticiliği tamamladı, sarayda da halk arasında da yeni "
+"dalgalar yayıldı."
+
+msgid "{avatar} healing completed (recovered {amount} HP, current HP {hp})"
+msgstr "{avatar} iyileşti ({amount} can kazandı, şimdiki can {hp})"
+
+msgid "{avatar} successfully cast {realm}-tier {label} '{item}'"
+msgstr "{avatar} {realm} kademesinde bir {label} dövmeyi başardı: \"{item}\""
+
+msgid "{avatar} successfully refined {realm}-tier elixir '{item}'"
+msgstr "{avatar} {realm} kademesinde bir iksir yapmayı başardı: \"{item}\""
+
+msgid "{initiator} invites {target} for dual cultivation"
+msgstr "{initiator}, {target}~e çift yetişim teklif etti"
+
+msgid "Must be in a City to govern."
+msgstr "Yöneticilik için bir şehirde olmalı."
+
+msgid "bought"
+msgstr "satın aldı"
+
+msgid "bought and consumed"
+msgstr "satın alıp içti"
+
+msgid "bought and equipped"
+msgstr "satın alıp kuşandı"
+
+# Action: Buy
+msgid "buy_action_name"
+msgstr "Satın Alma"
+
+msgid "buy_description"
+msgstr "Şehirde eşya, ekipman ya da iksir al"
+
+msgid "buy_requirements"
+msgstr "Şehirde olmalı ve parası yetmeli"
+
+# Action: HelpPeople
+msgid "help_people_action_name"
+msgstr "Halka Yardım"
+
+msgid "help_people_description"
+msgstr "Şehir halkına yardım et, az miktarda ruh taşı harcar"
+
+msgid "help_people_requirements"
+msgstr "Yalnızca şehirlerde yapılır, yeterli ruh taşı gerekir"
+
+# Action: Mine
+msgid "mine_action_name"
+msgstr "Madencilik"
+
+msgid "mine_description"
+msgstr "Bulunulan bölgedeki damarlardan cevher çıkar"
+
+msgid "mine_requirements"
+msgstr ""
+"Maden damarı bulunan sıradan bir bölgede olmalı, karakterin âlemi "
+"damarınkinden düşük olmamalı"
+
+# Action: Move (Base)
+msgid "move_action_name"
+msgstr "Hareket"
+
+# Action: MoveAwayFromAvatar
+msgid "move_away_from_avatar_action_name"
+msgstr "Birinden Uzaklaşma"
+
+msgid "move_away_from_avatar_description"
+msgstr "Belirtilen karakterden sürekli uzaklaş"
+
+msgid "move_away_from_avatar_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: MoveAwayFromRegion
+msgid "move_away_from_region_action_name"
+msgstr "Bölgeden Ayrılma"
+
+msgid "move_away_from_region_description"
+msgstr "Belirtilen bölgeden ayrıl"
+
+msgid "move_away_from_region_requirements"
+msgstr "Kısıtlama yok"
+
+msgid "move_description"
+msgstr "Göreli bir konuma git"
+
+# Action: MoveToAvatar
+msgid "move_to_avatar_action_name"
+msgstr "Birine Gitme"
+
+msgid "move_to_avatar_description"
+msgstr "Belirtilen karakterin yanına git"
+
+msgid "move_to_avatar_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: MoveToDirection
+msgid "move_to_direction_action_name"
+msgstr "Gez ve Keşfet"
+
+msgid "move_to_direction_description"
+msgstr "Bir yöne doğru bilinmeyen yerleri keşfet"
+
+msgid "move_to_direction_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: MoveToRegion
+msgid "move_to_region_action_name"
+msgstr "Bölgeye Gitme"
+
+msgid "move_to_region_description"
+msgstr "Belirtilen bölgeye git"
+
+msgid "move_to_region_requirements"
+msgstr "Kısıtlama yok"
+
+# Action: Sell
+msgid "sell_action_name"
+msgstr "Satma"
+
+msgid "sell_description"
+msgstr "Şehirde bir tür eşyanın tamamını ya da üzerindeki ekipmanı sat"
+
+msgid "sell_requirements"
+msgstr "Şehirde olmalı, satılacak eşya ya da ekipmanı bulunmalı"
+
+msgid "wilderness"
+msgstr "yaban"
+
+msgid "{avatar} attempted to move but target is invalid"
+msgstr "{avatar} gitmek istedi ama hedef geçersiz"
+
+msgid "{avatar} begins helping people in town"
+msgstr "{avatar} şehirde halka yardım etmeye başladı"
+
+msgid "{avatar} sold {item} in town"
+msgstr "{avatar} şehirde bir şey sattı: {item}"
+
+msgid "plant_action_name"
+msgstr "Ekin Ekme"
+
+msgid "plant_description"
+msgstr "Ekin ekip az miktarda ruh taşı kazan. 6 ay sürer."
+
+msgid "plant_requirements"
+msgstr "Sıradan bir bölgede olmalı"
+
+msgid "{avatar} begins planting at {location}"
+msgstr "{avatar} ekin ekmeye başladı. Yer: {location}"
+
+msgid "{avatar} finished planting, earned {stones} Spirit Stones"
+msgstr "{avatar} hasadı kaldırdı, {stones} ruh taşı kazandı"
+
+# POI actions
+msgid "move_to_poi_action_name"
+msgstr "Bir Yere Gitme"
+
+msgid "move_to_poi_description"
+msgstr "Bilinen bir yere git"
+
+msgid "move_to_poi_requirements"
+msgstr "O yeri bilmesi gerekir"
+
+msgid "{avatar} begins moving toward {poi}"
+msgstr "{avatar} yola çıktı. Hedef: {poi}"
+
+msgid "Cannot resolve point of interest: {poi}"
+msgstr "Yer bulunamadı: {poi}"
+
+msgid "Point of interest has expired"
+msgstr "O yer artık yok"
+
+msgid "Point of interest is unknown"
+msgstr "O yer bilinmiyor"
+
+msgid "Point of interest is out of bounds"
+msgstr "O yer harita dışında"
+
+# Alignment
+msgid "righteous"
+msgstr "Doğru Yol"
+
+# Auxiliary System - Auxiliaries
+msgid " Devoured Souls: {count}"
+msgstr " Yutulan Ruh: {count}"
+
+msgid " Devoured Souls: {count}, Battle Bonus: +{bonus}"
+msgstr " Yutulan Ruh: {count}, Dövüş Bonusu: +{bonus}"
+
+msgid "A rogue cultivator {name} has appeared in the world."
+msgstr "Dünyaya yeni bir gezgin yetişimci geldi: {name}."
+
+msgid ""
+"A rogue cultivator {name} appeared, but their lifespan was already "
+"exhausted."
+msgstr "Bir gezgin yetişimci ortaya çıktı ama ömrü çoktan tükenmişti: {name}."
+
+msgid ""
+"{name} awakened spiritual roots, but their lifespan was already exhausted."
+msgstr "{name} ruhsal kökünü uyandırdı ama ömrü çoktan tükenmişti."
+
+msgid "Age"
+msgstr "Yaş"
+
+msgid "Alignment"
+msgstr "Taraf"
+
+msgid "Appearance"
+msgstr "Görünüş"
+
+msgid "Auxiliary"
+msgstr "Yardımcı"
+
+msgid "Backstory"
+msgstr "Geçmişi"
+
+msgid "Backstory: {backstory}"
+msgstr "Geçmişi: {backstory}"
+
+msgid "Fate"
+msgstr "Kaderi"
+
+msgid "Fate Revelation"
+msgstr "Kaderin Tecellisi"
+
+msgid "Current Action"
+msgstr "Şu Anki Eylem"
+
+msgid "Current Action: {action}"
+msgstr "Şu Anki Eylem: {action}"
+
+msgid "Current Effects"
+msgstr "Etkin Etkiler"
+
+msgid "Emotion"
+msgstr "Duygu"
+
+msgid "Gender"
+msgstr "Cinsiyet"
+
+msgid "HP"
+msgstr "Can"
+
+msgid "Long-term Goal"
+msgstr "Uzun Vadeli Hedef"
+
+msgid "Major Events"
+msgstr "Büyük Olaylar"
+
+msgid "Materials"
+msgstr "Malzemeler"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Nearby Avatars"
+msgstr "Yakındaki Karakterler"
+
+msgid "Nickname"
+msgstr "Lakap"
+
+msgid "{desc} (Devoured Souls: {souls})"
+msgstr "{desc} (Yutulan Ruh: {souls})"
+
+msgid "{desc} (Devoured Souls: {souls}, Battle Bonus: +{bonus})"
+msgstr "{desc} (Yutulan Ruh: {souls}, Dövüş Bonusu: +{bonus})"
+
+# Avatar System
+# Field Labels (info_dict keys)
+msgid "Origin"
+msgstr "Köken"
+
+msgid "Origin: {origin}"
+msgstr "Köken: {origin}"
+
+msgid "Orthodoxy"
+msgstr "Öğreti"
+
+msgid "Ranking"
+msgstr "Sıralama"
+
+msgid "Realm"
+msgstr "Âlem"
+
+msgid "Recent Events"
+msgstr "Son Olaylar"
+
+msgid "Region"
+msgstr "Bölge"
+
+msgid "Relations"
+msgstr "İlişkiler"
+
+msgid "Sect"
+msgstr "Tarikat"
+
+msgid "Short-term Goal"
+msgstr "Kısa Vadeli Hedef"
+
+msgid "Spirit Animal"
+msgstr "Ruh Canavarı"
+
+msgid "Spirit Stones"
+msgstr "Ruh Taşı"
+
+msgid "Technique"
+msgstr "Teknik"
+
+msgid "Traits"
+msgstr "Özellikler"
+
+msgid "Weapon"
+msgstr "Silah"
+
+msgid "appearance_10_desc_female"
+msgstr "Öyle güzelsin ki gören hayran kalıyor, tek bakışta akla kazınıyorsun."
+
+msgid "appearance_10_desc_male"
+msgstr "Öyle güzelsin ki bu dünyanın ekmeğini yememiş gibisin."
+
+msgid "appearance_10_name"
+msgstr "Nefes Kesen"
+
+msgid "appearance_1_desc_female"
+msgstr ""
+"Çok çirkinsin, yüzün orantısız, çevrendekiler çoğu zaman senden kaçıyor."
+
+msgid "appearance_1_desc_male"
+msgstr ""
+"Çok çirkinsin, yüzün orantısız, insanlar seni görünce yolunu değiştiriyor."
+
+# Automatically added missing keys
+msgid "appearance_1_name"
+msgstr "Çok Çirkin"
+
+msgid "appearance_2_desc_female"
+msgstr "Yüz hatların kaba, elmacık kemiklerin çıkık, dudakların biçimsiz."
+
+msgid "appearance_2_desc_male"
+msgstr "Yüz hatların kaba, burnun basık, çenen biraz çıkık."
+
+msgid "appearance_2_name"
+msgstr "Çirkin"
+
+msgid "appearance_3_desc_female"
+msgstr "Kaba bir yüzün var, bakışların biraz huysuz."
+
+msgid "appearance_3_desc_male"
+msgstr "Kaba bir yüzün var, uzun bakınca da göze pek hoş gelmiyor."
+
+msgid "appearance_3_name"
+msgstr "Kaba Saba"
+
+msgid "appearance_4_desc_female"
+msgstr "Sıradan bir yüzün var. Rengin soluk, giyimin sade, göze çarpmıyorsun."
+
+msgid "appearance_4_desc_male"
+msgstr ""
+"Sıradan bir yüzün var. Hatların silik, giyimin gösterişsiz, dikkat "
+"çekmiyorsun."
+
+msgid "appearance_4_name"
+msgstr "Gösterişsiz"
+
+msgid "appearance_5_desc_female"
+msgstr "Kaşın gözün düzgün, baktıkça güzelleşiyorsun."
+
+msgid "appearance_5_desc_male"
+msgstr "Kaşın gözün düzgün, göze hoş geliyorsun."
+
+msgid "appearance_5_name"
+msgstr "Eli Yüzü Düzgün"
+
+msgid "appearance_6_desc_female"
+msgstr "İnce hatların, yumuşak ve zarif bir havan var."
+
+msgid "appearance_6_desc_male"
+msgstr "İnce hatların, ağırbaşlı bir havan var."
+
+msgid "appearance_6_name"
+msgstr "Zarif"
+
+msgid "appearance_7_desc_female"
+msgstr "Çok güzelsin, göz alıyorsun."
+
+msgid "appearance_7_desc_male"
+msgstr "Çok yakışıklısın, yolda herkes dönüp bakıyor."
+
+msgid "appearance_7_name"
+msgstr "Güzel"
+
+msgid "appearance_8_desc_female"
+msgstr "Güzelliğin görenin aklını başından alıyor."
+
+msgid "appearance_8_desc_male"
+msgstr "Göz alıcı bir görünüşün var, nereye gitsen dikkat çekiyorsun."
+
+msgid "appearance_8_name"
+msgstr "Dillere Destan"
+
+msgid "appearance_9_desc_female"
+msgstr "Güzelliğin nefes kesiyor, bir kez görmek unutmamaya yeter."
+
+msgid "appearance_9_desc_male"
+msgstr "Yüzün de havan da en üst düzeyde, insanlar dönüp dönüp bakıyor."
+
+msgid "appearance_9_name"
+msgstr "Eşsiz"
+
+msgid "daughter"
+msgstr "kız"
+
+msgid ""
+"{name} has awakened their spiritual roots and embarked on the path of "
+"cultivation."
+msgstr "{name} ruhsal kökünü uyandırdı ve yetişim yoluna adım attı."
+
+msgid ""
+"(Alignment: {alignment}, Style: {style}, Headquarters: {hq_name}){effect}"
+msgstr "(Taraf: {alignment}, Tarz: {style}, Merkez: {hq_name}){effect}"
+
+msgid "(Unknown technique)"
+msgstr "(Bilinmeyen teknik)"
+
+msgid "Current World Phenomenon"
+msgstr "Dünyadaki Gök Olayı"
+
+msgid "Drops: {materials}"
+msgstr "Düşürdükleri: {materials}"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Unknown character"
+msgstr "Bilinmeyen karakter"
+
+msgid "When alignment is {align}"
+msgstr "Tarafı {align} ise"
+
+msgid "When using {weapon_type}"
+msgstr "{weapon_type} kullanırken"
+
+msgid "Wilderness"
+msgstr "Yaban"
+
+msgid "[{name}] ({realm})"
+msgstr "[{name}] ({realm})"
+
+# Additional (New)
+msgid "action_thinking"
+msgstr "Düşünüyor"
+
+msgid "battle"
+msgstr "Dövüşte öldü"
+
+msgid "date_format_year_month"
+msgstr "{year}. Yıl {month}. Ay"
+
+# Battle - action descriptions
+msgid "defeated"
+msgstr "yendi"
+
+msgid "old_age"
+msgstr "Yaşlılık"
+
+msgid "phenomenon_format"
+msgstr "{name}: {desc}"
+
+msgid "sect_headquarters_desc_format"
+msgstr "({sect_name} Merkezi)"
+
+msgid "serious_injury"
+msgstr "Ağır Yara"
+
+msgid "son"
+msgstr "erkek"
+
+msgid "{alignment}: {description}"
+msgstr "{alignment}: {description}"
+
+msgid "{name} ({attribute}) {grade}"
+msgstr "{name} ({attribute}) {grade}"
+
+msgid "{name} ({attribute}) {grade} {desc}{effect}"
+msgstr "{name} ({attribute}) {grade} {desc}{effect}"
+
+msgid "{name} ({attribute}·{grade})"
+msgstr "{name} ({attribute}·{grade})"
+
+msgid "{name} ({desc}{effect})"
+msgstr "{name} ({desc}{effect})"
+
+msgid "{name} ({realm})"
+msgstr "{name} ({realm})"
+
+msgid "{name} ({type}·{realm}, {desc}){effect}"
+msgstr "{name} ({type}·{realm}, {desc}){effect}"
+
+msgid "{name} has ascended to a cultivator."
+msgstr "{name} artık bir yetişimci."
+
+msgid "{name}: {desc}"
+msgstr "{name}: {desc}"
+
+msgid "{name}: {desc} ({realm})"
+msgstr "{name}: {desc} ({realm})"
+
+msgid "{p1} and {p2} gave birth to a {gender} named {child}."
+msgstr "{p1} ile {p2} bir {gender} çocuk sahibi oldu. Adı {child}."
+
+msgid "{realm} {stage} (Level {level}) {status}"
+msgstr "{realm} {stage} (Seviye {level}) {status}"
+
+msgid "{realm} {stage} (Level {level}). At bottleneck: {status}"
+msgstr "{realm} {stage} (Seviye {level}). Darboğazda: {status}"
+
+# Battle messages
+msgid ""
+"{winner} defeated {loser}, dealing {damage} damage. {loser} was fatally "
+"wounded and perished."
+msgstr ""
+"{winner}, {loser}~i yendi ve {damage} hasar verdi. {loser} ölümcül yara alıp"
+" can verdi."
+
+msgid ""
+"{winner} defeated {loser}. {loser} took {loser_dmg} damage, {winner} also "
+"took {winner_dmg} damage."
+msgstr ""
+"{winner}, {loser}~i yendi. {loser} {loser_dmg}, {winner} {winner_dmg} hasar "
+"aldı."
+
+msgid " (and sold old {item} at reduced price)"
+msgstr " (eskisini ucuza sattı: {item})"
+
+msgid "Animal realms in current area exceed character realm"
+msgstr "Bu bölgedeki hayvanların âlemi karakterinkini aşıyor"
+
+msgid "Assassination failed! Both sides engaged in fierce battle."
+msgstr "Suikast başarısız! İkisi kıyasıya dövüşe tutuştu."
+
+msgid "Breakthrough failed"
+msgstr "Atılım başarısız"
+
+msgid "Breakthrough succeeded"
+msgstr "Atılım başarılı"
+
+msgid "Can only execute in city areas"
+msgstr "Yalnızca şehirlerde yapılabilir"
+
+msgid "Cannot resolve region: {region}"
+msgstr "Bölge bulunamadı: {region}"
+
+msgid "Cannot sell this type: {name}"
+msgstr "Bu tür satılamaz: {name}"
+
+msgid "Casting succeeded! Obtained {realm} {label} '{item}'"
+msgstr "Dövme başarılı! {realm} kademesinde {label} elde edildi: \"{item}\""
+
+msgid "Cultivation has reached bottleneck, cannot continue cultivating"
+msgstr "Yetişim darboğaza vardı, daha fazla ilerleyemez"
+
+msgid "Current HP is full"
+msgstr "Can zaten dolu"
+
+msgid "Current area {region} has no animals"
+msgstr "Bu bölgede hayvan yok: {region}"
+
+msgid "Do not possess equipment: {name}"
+msgstr "Bu ekipman sende yok: {name}"
+
+msgid "Do not possess item/equipment: {name}"
+msgstr "Bu eşya ya da ekipman sende yok: {name}"
+
+msgid "Do not possess material: {name}"
+msgstr "Bu malzeme sende yok: {name}"
+
+msgid ""
+"Forbidden illegal action (missing Ten Thousand Souls Banner or permission)"
+msgstr "Yasak eylem (On Bin Ruh Sancağı ya da izin yok)"
+
+msgid ""
+"Insufficient materials, need {cost} {realm}-tier materials, currently have "
+"{count}"
+msgstr ""
+"Malzeme yetersiz. {realm} kademesinden {cost} malzeme gerekiyor, elindeki "
+"{count}"
+
+msgid "Insufficient spirit stones"
+msgstr "Ruh taşı yetersiz"
+
+msgid "Invalid direction: {direction}"
+msgstr "Geçersiz yön: {direction}"
+
+msgid "Invalid realm: {realm}"
+msgstr "Geçersiz âlem: {realm}"
+
+msgid "Missing HP information"
+msgstr "Can bilgisi eksik"
+
+msgid "Missing target parameter"
+msgstr "Hedef belirtilmemiş"
+
+msgid "Must be in a City to educate people."
+msgstr "Halkı eğitmek için bir şehirde olmalı."
+
+msgid "Not at bottleneck, cannot breakthrough"
+msgstr "Darboğazda değil, atılım yapamaz"
+
+msgid "Not currently in normal area"
+msgstr "Şu an sıradan bir bölgede değil"
+
+msgid "Only evil alignment can execute"
+msgstr "Yalnızca Kötü Yol'dakiler yapabilir"
+
+msgid "Only righteous alignment can execute"
+msgstr "Yalnızca Doğru Yol'dakiler yapabilir"
+
+msgid "Refining succeeded! Obtained {realm} elixir '{item}'"
+msgstr "İksir oldu! {realm} kademesinde iksir elde edildi: \"{item}\""
+
+msgid "Syncing language setting: {lang}..."
+msgstr "Dil ayarı eşitleniyor: {lang}..."
+
+msgid "Target does not exist"
+msgstr "Hedef yok"
+
+msgid "Target is already dead"
+msgstr "Hedef zaten ölü"
+
+msgid "Target realm not specified"
+msgstr "Hedef âlem belirtilmemiş"
+
+msgid "The population of {city} has increased due to {avatar}'s teachings."
+msgstr "{avatar} halkı eğitti, şehrin nüfusu arttı: {city}."
+
+msgid "This area has no shop"
+msgstr "Bu bölgede dükkân yok"
+
+msgid "This cave dwelling has been occupied by {name}, cannot respire"
+msgstr "Bu inziva mağarasının sahibi {name}, burada Qi soluyamazsın"
+
+msgid "Unknown item: {name}"
+msgstr "Bilinmeyen eşya: {name}"
+
+msgid "Your orthodoxy does not support Body Tempering."
+msgstr "Öğretin Beden Sertleştirmeye uygun değil."
+
+msgid "Your orthodoxy does not support Confucian Education."
+msgstr "Öğretin halk eğitimine uygun değil."
+
+msgid "Your orthodoxy does not support Qi Respiration."
+msgstr "Öğretin Qi solumaya uygun değil."
+
+msgid "Your orthodoxy does not support Zen Meditation."
+msgstr "Öğretin Zen meditasyonuna uygun değil."
+
+msgid ""
+"[{region}] is another sect's territory, you are not a disciple of that sect"
+msgstr ""
+"[{region}] başka bir tarikatın toprağı, sen o tarikatın müridi değilsin"
+
+msgid "action_chess"
+msgstr "Satranç"
+
+msgid "action_chess_desc"
+msgstr "Zihnini keskinleştirmek için satranç oynamak."
+
+msgid "action_chess_story_prompt"
+msgstr "İki kişi satranç oynuyor."
+
+msgid "action_devourpeople_short_name"
+msgstr "Canlı Yutma"
+
+msgid "Prefers male cultivators"
+msgstr "Erkek yetişimcileri tercih eder"
+
+msgid "Prefers female cultivators"
+msgstr "Kadın yetişimcileri tercih eder"
+
+msgid "Prefers righteous cultivators"
+msgstr "Doğru Yol'dakileri tercih eder"
+
+msgid "Prefers evil cultivators"
+msgstr "Kötü Yol'dakileri tercih eder"
+
+msgid "Prefers neutral cultivators"
+msgstr "Tarafsız yetişimcileri tercih eder"
+
+msgid "Prefers Confucian cultivators"
+msgstr "Konfüçyüsçü yetişimcileri tercih eder"
+
+msgid "Prefers Daoist cultivators"
+msgstr "Daocu yetişimcileri tercih eder"
+
+msgid "Prefers Buddhist cultivators"
+msgstr "Budist yetişimcileri tercih eder"
+
+msgid "Prefers martial cultivators"
+msgstr "Dövüş yolundakileri tercih eder"
+
+msgid "Prefers worldly cultivators"
+msgstr "Dünya işlerine karışan yetişimcileri tercih eder"
+
+msgid "Prefers orthodox gentlemen"
+msgstr "Geleneğe bağlı âlimleri tercih eder"
+
+msgid "Prefers secluded cultivators"
+msgstr "İnzivadaki yetişimcileri tercih eder"
+
+msgid "Prefers solitary mountain cultivators"
+msgstr "Dağda bayırda tek başına yaşayan yetişimcileri tercih eder"
+
+msgid "Prefers {value}"
+msgstr "Tercihi: {value}"
+
+msgid "official_rank_none"
+msgstr "Makamsız"
+
+msgid "official_rank_county_magistrate"
+msgstr "İlçe Kaymakamı"
+
+msgid "official_rank_commandery_governor"
+msgstr "Sancak Beyi"
+
+msgid "official_rank_provincial_governor"
+msgstr "Eyalet Valisi"
+
+msgid "official_rank_grand_chancellor"
+msgstr "Başvezir"
+
+msgid "dynasty_style_law_and_arms"
+msgstr "Yasa ve Ordu"
+
+msgid "dynasty_style_pure_discourse_and_orthodoxy"
+msgstr "Söyleşi ve Gelenek"
+
+msgid "dynasty_style_civil_governance"
+msgstr "Kalemle Yönetim"
+
+msgid "dynasty_style_elegant_courtly_rule"
+msgstr "Zarif ve Hoşgörülü Yönetim"
+
+msgid "dynasty_style_wild_marches"
+msgstr "Dağ ve Bataklık Töresi"
+
+msgid "dynasty_style_pragmatic_commerce"
+msgstr "Gerçekçilik ve Ticaret"
+
+msgid "dynasty_style_stoic_frontier_guard"
+msgstr "Metin Sınır Bekçiliği"
+
+msgid "dynasty_style_horsemanship_and_arms"
+msgstr "At, Yay ve Savaş"
+
+msgid "dynasty_style_strict_law_and_central_power"
+msgstr "Sıkı Yasa, Güçlü Merkez"
+
+msgid "dynasty_style_pragmatic_conservatism"
+msgstr "Temele Bağlı, Eldekini Koruyan"
+
+msgid "dynasty_style_flexible_statecraft"
+msgstr "Yumuşak Yönetim, Kıvrak Akıl"
+
+msgid "dynasty_style_endure_and_strike_late"
+msgstr "Dayan ve Sonunda Vur"
+
+msgid "dynasty_title_format"
+msgstr "{name} Hanedanı"
+
+msgid "dynasty_royal_house_format"
+msgstr "{surname} Ailesi"
+
+msgid "Action on cooldown, {remain} month(s) remaining"
+msgstr "Eylem beklemede, {remain} ay kaldı"
+
+msgid ""
+"Focus on governance affairs, malevolent incidents, local strongmen, and "
+"political rivals creating obstacles."
+msgstr ""
+"Konu yönetim işleri, kötü ruhlarla karşılaşma, yerel zorbalar ve ayak bağı "
+"olan siyasi rakipler etrafında dönsün."
+
+# Condition Translation
+msgid "Conditional effect"
+msgstr "Koşullu etki"
+
+msgid "Has [{trait}] trait"
+msgstr "[{trait}] özelliği varsa"
+
+msgid "When {condition}"
+msgstr "{condition} olduğunda"
+
+msgid "[{condition}] {effects}"
+msgstr "[{condition}] {effects}"
+
+msgid "condition_confucian_orthodoxy"
+msgstr "Konfüçyüsçü öğretideyse"
+
+msgid "Died from severe injuries"
+msgstr "Ağır yaralardan öldü"
+
+msgid "Died of old age"
+msgstr "Yaşlılıktan öldü"
+
+# Cultivation System - Realm
+# Realm Status
+msgid "Needs breakthrough"
+msgstr "Atılım gerekiyor"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Not at bottleneck, no breakthrough needed"
+msgstr "Darboğazda değil, atılım gerekmiyor"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "{realm}{stage}(Level {level}). At bottleneck: {status}"
+msgstr "{realm}{stage} (Seviye {level}). Darboğazda: {status}"
+
+msgid "{realm}{stage}(Level {level}){status}"
+msgstr "{realm}{stage} (Seviye {level}){status}"
+
+msgid "cultivation_alias.profile.dao"
+msgstr "Daocu"
+
+msgid "cultivation_alias.profile.sanxiu"
+msgstr "Gezgin Yetişimci"
+
+msgid "cultivation_alias.profile.wu"
+msgstr "Dövüş Yolu"
+
+msgid "cultivation_alias.profile.confucianism"
+msgstr "Konfüçyüsçü Yol"
+
+msgid "cultivation_alias.profile.buddhism"
+msgstr "Budist Yol"
+
+msgid "cultivation_alias.profile.yao"
+msgstr "Yao"
+
+msgid "cultivation_alias.dao.realm.qi_refinement"
+msgstr "Qi Arıtma"
+
+msgid "cultivation_alias.dao.realm.foundation_establishment"
+msgstr "Temel Kurma"
+
+msgid "cultivation_alias.dao.realm.core_formation"
+msgstr "Altın Çekirdek"
+
+msgid "cultivation_alias.dao.realm.nascent_soul"
+msgstr "Yeni Doğan Ruh"
+
+msgid "cultivation_alias.dao.stage.early"
+msgstr " Erken Evre"
+
+msgid "cultivation_alias.dao.stage.middle"
+msgstr " Orta Evre"
+
+msgid "cultivation_alias.dao.stage.late"
+msgstr " Geç Evre"
+
+msgid "cultivation_alias.wu.realm.qi_refinement"
+msgstr "Beden Tavlama"
+
+msgid "cultivation_alias.wu.realm.foundation_establishment"
+msgstr "Kiriş Dönüşümü"
+
+msgid "cultivation_alias.wu.realm.core_formation"
+msgstr "Büyük Usta"
+
+msgid "cultivation_alias.wu.realm.nascent_soul"
+msgstr "Dövüş Azizi"
+
+msgid "cultivation_alias.wu.stage.early"
+msgstr ", İlk Eriş"
+
+msgid "cultivation_alias.wu.stage.middle"
+msgstr ", Orta Eriş"
+
+msgid "cultivation_alias.wu.stage.late"
+msgstr ", Büyük Eriş"
+
+msgid "cultivation_alias.confucianism.realm.qi_refinement"
+msgstr "Qi Besleme"
+
+msgid "cultivation_alias.confucianism.realm.foundation_establishment"
+msgstr "Hakikati Kavrama"
+
+msgid "cultivation_alias.confucianism.realm.core_formation"
+msgstr "Kaderi Belirleme"
+
+msgid "cultivation_alias.confucianism.realm.nascent_soul"
+msgstr "Büyük Âlim"
+
+msgid "cultivation_alias.confucianism.stage.early"
+msgstr ", Erken Evre"
+
+msgid "cultivation_alias.confucianism.stage.middle"
+msgstr ", Orta Evre"
+
+msgid "cultivation_alias.confucianism.stage.late"
+msgstr ", Tam Eriş"
+
+msgid "cultivation_alias.buddhism.realm.qi_refinement"
+msgstr "Çömez Keşiş"
+
+msgid "cultivation_alias.buddhism.realm.foundation_establishment"
+msgstr "Keşiş"
+
+msgid "cultivation_alias.buddhism.realm.core_formation"
+msgstr "Arhat"
+
+msgid "cultivation_alias.buddhism.realm.nascent_soul"
+msgstr "Bodhisattva"
+
+msgid "cultivation_alias.buddhism.stage.early"
+msgstr ", Erken Evre"
+
+msgid "cultivation_alias.buddhism.stage.middle"
+msgstr ", Orta Evre"
+
+msgid "cultivation_alias.buddhism.stage.late"
+msgstr ", Tam Eriş"
+
+msgid "cultivation_alias.yao.realm.qi_refinement"
+msgstr "Ruh Uyanışı"
+
+msgid "cultivation_alias.yao.realm.foundation_establishment"
+msgstr "Biçim Değiştirme"
+
+msgid "cultivation_alias.yao.realm.core_formation"
+msgstr "Yao Çekirdeği"
+
+msgid "cultivation_alias.yao.realm.nascent_soul"
+msgstr "Yao Kralı"
+
+msgid "cultivation_alias.yao.stage.early"
+msgstr " Erken Evre"
+
+msgid "cultivation_alias.yao.stage.middle"
+msgstr " Orta Evre"
+
+msgid "cultivation_alias.yao.stage.late"
+msgstr " Geç Evre"
+
+msgid "custom_content.category.technique"
+msgstr "teknik"
+
+msgid "custom_content.category.weapon"
+msgstr "silah"
+
+msgid "custom_content.category.auxiliary_equipment"
+msgstr "yardımcı ekipman"
+
+msgid "custom_content.label.name"
+msgstr "Ad"
+
+msgid "custom_content.label.description"
+msgstr "Açıklama"
+
+msgid "custom_content.label.attribute"
+msgstr "Element"
+
+msgid "custom_content.label.grade"
+msgstr "Derece"
+
+msgid "custom_content.label.weapon_type"
+msgstr "Silah Türü"
+
+msgid "custom_content.label.realm"
+msgstr "Âlem"
+
+msgid "custom_content.label.effect_summary"
+msgstr "Etki Özeti"
+
+msgid "custom_content.label.effects"
+msgstr "etkiler"
+
+msgid "custom_content.label.value_type"
+msgstr "değer türü"
+
+msgid "custom_content.label.example"
+msgstr "örnek"
+
+msgid "custom_content.label.magnitude_guidance"
+msgstr "büyüklük kılavuzu"
+
+msgid "custom_content.reference.same_category"
+msgstr "Aynı türden örnek eşyalar:"
+
+msgid "custom_content.reference.same_category_realm"
+msgstr "Aynı türden ve aynı âlemden örnek eşyalar:"
+
+msgid "custom_content.scope.without_realm"
+msgstr "Bu yeni bir {category_label}. Âlem belirtmen gerekmiyor."
+
+msgid "custom_content.scope.with_realm"
+msgstr "Bu, \"{realm}\" kademesinde bir {category_label}."
+
+msgid "small"
+msgstr "küçük"
+
+msgid "medium"
+msgstr "orta"
+
+msgid "large"
+msgstr "büyük"
+
+msgid "cap"
+msgstr "üst sınır"
+
+msgid "very high"
+msgstr "çok yüksek"
+
+msgid "base chance"
+msgstr "temel ihtimal"
+
+msgid "base value"
+msgstr "temel değer"
+
+msgid "ordinary"
+msgstr "sıradan"
+
+msgid "fortunate"
+msgstr "şanslı"
+
+msgid "protagonist-tier"
+msgstr "başkahraman düzeyi"
+
+msgid "unlucky"
+msgstr "şanssız"
+
+msgid "tanky"
+msgstr "dayanıklı"
+
+msgid "profit-focused"
+msgstr "kazanç odaklı"
+
+msgid "safer"
+msgstr "daha güvenli"
+
+msgid "riskier"
+msgstr "daha riskli"
+
+msgid "talent-tier"
+msgstr "dahi düzeyi"
+
+msgid "final multiplier >= 1.0"
+msgstr "son çarpan >= 1.0"
+
+# Death reasons
+msgid "Killed by {killer}"
+msgstr "{killer} öldürdü"
+
+# Relation & Root & Appearance & Sect (Refined)
+msgid "Unknown reason"
+msgstr "Nedeni bilinmiyor"
+
+msgid "{name} (Deceased: {reason})"
+msgstr "{name} (Öldü: {reason})"
+
+# Decision Description
+msgid ""
+"Current {label}: {old_info}\n"
+"{new_desc}"
+msgstr ""
+"Şu anki {label}: {old_info}\n"
+"{new_desc}"
+
+msgid "Disciple"
+msgstr "Mürit"
+
+# Default Values
+msgid "None"
+msgstr "Yok"
+
+msgid "Rogue Cultivator"
+msgstr "Gezgin Yetişimci"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "east"
+msgstr "Doğu"
+
+msgid "Someone"
+msgstr "Biri"
+
+msgid "Auxiliary [{name}]"
+msgstr "Yardımcı [{name}]"
+
+msgid "Elixir [{name}]"
+msgstr "İksir [{name}]"
+
+msgid "Heaven and Earth Phenomenon"
+msgstr "Gök Olayı"
+
+# Direction names
+msgid "north"
+msgstr "Kuzey"
+
+msgid "south"
+msgstr "Güney"
+
+msgid "west"
+msgstr "Batı"
+
+# Effect Source Labels
+msgid "Sect [{name}]"
+msgstr "Tarikat [{name}]"
+
+msgid "Official Rank [{name}]"
+msgstr "Makam [{name}]"
+
+msgid "Special effect (dynamic)"
+msgstr "Özel etki (değişken)"
+
+msgid "Spirit Animal [{name}]"
+msgstr "Ruh Canavarı [{name}]"
+
+msgid "Spirit Root"
+msgstr "Ruhsal Kök"
+
+msgid "Technique [{name}]"
+msgstr "Teknik [{name}]"
+
+msgid "Trait [{name}]"
+msgstr "Özellik [{name}]"
+
+msgid "Weapon [{name}]"
+msgstr "Silah [{name}]"
+
+msgid "effect_source_cultivation_realm"
+msgstr "Yetişim Âlemi"
+
+msgid "effect_source_breakthrough_failure"
+msgstr "Başarısız Atılım"
+
+msgid "effect_source_retreat_failure"
+msgstr "Başarısız İnziva"
+
+msgid "effect_source_persistent_effect"
+msgstr "Kalıcı Etki"
+
+msgid "effect_source_help_people_karma"
+msgstr "Ölümlülere Yardım"
+
+msgid "effect_source_plunder_people_karma"
+msgstr "Ölümlüleri Yağmalama"
+
+msgid "effect_source_devour_people_karma"
+msgstr "Ölümlüleri Yutma"
+
+# Effect Formatting
+msgid "action_list_separator"
+msgstr ", "
+
+msgid "effect_damage_reduction"
+msgstr "Hasar Azaltma"
+
+msgid "effect_extra_assassinate_success_rate"
+msgstr "Suikast Başarısı"
+
+msgid "effect_extra_battle_strength_points"
+msgstr "Dövüş Gücü"
+
+msgid "effect_extra_breakthrough_success_rate"
+msgstr "Atılım Başarısı"
+
+msgid "effect_extra_cast_success_rate"
+msgstr "Dövme Başarısı"
+
+msgid "effect_extra_catch_success_rate"
+msgstr "Evcilleştirme Başarısı"
+
+msgid "effect_extra_dual_cultivation_exp"
+msgstr "Çift Yetişim Deneyimi"
+
+msgid "effect_extra_educate_efficiency"
+msgstr "Halk Eğitimi Verimi"
+
+msgid "effect_extra_educate_population_prob"
+msgstr "Eğitimle Nüfus Artışı İhtimali"
+
+msgid "effect_extra_govern_reputation_gain_multiplier"
+msgstr "Yöneticilikten Gelen İtibar"
+
+msgid "effect_extra_epiphany_probability"
+msgstr "Aydınlanma İhtimali"
+
+msgid "effect_extra_luck"
+msgstr "Şans"
+
+msgid "Luck"
+msgstr "Şans"
+
+msgid "effect_extra_escape_success_rate"
+msgstr "Kaçma Başarısı"
+
+msgid "effect_extra_fortune_probability"
+msgstr "Kısmet İhtimali"
+
+msgid "effect_extra_harvest_materials"
+msgstr "Toplanan Malzeme"
+
+msgid "effect_extra_hidden_domain_danger_prob"
+msgstr "Gizli Diyar Tehlikesi"
+
+msgid "effect_extra_hidden_domain_drop_prob"
+msgstr "Gizli Diyar Kısmeti"
+
+# Effect System
+# Effect Names
+msgid "effect_extra_hp_recovery_rate"
+msgstr "Can Yenilenmesi"
+
+msgid "effect_extra_hunt_materials"
+msgstr "Avdan Gelen Malzeme"
+
+msgid "effect_extra_item_sell_price_multiplier"
+msgstr "Eşya Satış Fiyatı"
+
+msgid "effect_extra_max_hp"
+msgstr "En Yüksek Can"
+
+msgid "effect_extra_max_lifespan"
+msgstr "En Uzun Ömür"
+
+msgid "effect_extra_appearance"
+msgstr "Görünüş"
+
+msgid "effect_extra_mine_materials"
+msgstr "Madenden Gelen Malzeme"
+
+msgid "effect_extra_misfortune_probability"
+msgstr "Talihsizlik İhtimali"
+
+msgid "effect_extra_move_step"
+msgstr "Hareket Mesafesi"
+
+msgid "effect_extra_observation_radius"
+msgstr "Algı Menzili"
+
+msgid "effect_extra_plunder_multiplier"
+msgstr "Yağma Kazancı"
+
+msgid "effect_extra_refine_success_rate"
+msgstr "İksir Yapma Başarısı"
+
+msgid "effect_extra_sect_mission_success_rate"
+msgstr "Tarikat Görevi Başarısı"
+
+msgid "effect_extra_respire_exp"
+msgstr "Qi Soluma Deneyimi"
+
+msgid "effect_extra_respire_exp_multiplier"
+msgstr "Qi Soluma Deneyim Çarpanı"
+
+msgid "effect_extra_retreat_success_rate"
+msgstr "İnziva Başarısı"
+
+msgid "effect_extra_temper_exp_multiplier"
+msgstr "Beden Sertleştirme Verimi"
+
+msgid "effect_extra_weapon_proficiency_gain"
+msgstr "Silah Ustalığı Kazancı"
+
+msgid "effect_extra_weapon_upgrade_chance"
+msgstr "Silah Gelişme İhtimali"
+
+msgid "effect_legal_actions"
+msgstr "Özel Yetenekler"
+
+msgid "effect_realm_suppression_bonus"
+msgstr "Âlem Baskısı"
+
+msgid "effect_respire_duration_reduction"
+msgstr "Qi Soluma Süresinde Kısalma"
+
+msgid "effect_separator"
+msgstr "; "
+
+msgid "effect_shop_buy_price_reduction"
+msgstr "Alışveriş İndirimi"
+
+msgid "effect_temper_duration_reduction"
+msgstr "Beden Sertleştirme Süresinde Kısalma"
+
+msgid "play_benefit"
+msgstr "Keyif Getirisi"
+
+msgid "effect_extra_plant_income"
+msgstr "Ek Ekin Geliri"
+
+msgid "effect_extra_income_per_tile"
+msgstr "Kare Başına Ek Gelir (yıllık)"
+
+msgid "effect_extra_formation_power"
+msgstr "Dizilim Gücü"
+
+msgid "effect_extra_formation_duration_months"
+msgstr "Dizilim Süresi"
+
+msgid "effect_formation_cost_reduction"
+msgstr "Dizilim Maliyeti"
+
+msgid "effect_extra_gu_success_rate"
+msgstr "Gu Salma Başarısı"
+
+msgid "effect_extra_gu_duration_months"
+msgstr "Gu Süresi (ay)"
+
+msgid "effect_extra_gu_resistance_rate"
+msgstr "Gu Direnci"
+
+msgid "effect_source_gu_qianxin"
+msgstr "Gönül Çeken Gu"
+
+msgid "effect_source_gu_shixue"
+msgstr "Kan Emen Gu"
+
+msgid "effect_source_gu_shiyuan"
+msgstr "Öz Kemiren Gu"
+
+msgid "effect_source_gu_luanxin"
+msgstr "Zihin Bulandıran Gu"
+
+msgid "earth_essence"
+msgstr "Toprak"
+
+# Elixir System - Elixirs
+msgid "elixir_type_breakthrough"
+msgstr "Atılım"
+
+msgid "elixir_type_burn_blood"
+msgstr "Kan Yakma"
+
+msgid "elixir_type_heal"
+msgstr "Şifa"
+
+msgid "elixir_type_lifespan"
+msgstr "Ömür"
+
+msgid "fire_essence"
+msgstr "Ateş"
+
+msgid ""
+"At the auction, {winner_name} acquired {item_name} for {price} spirit "
+"stones."
+msgstr "Müzayedede {winner_name} {price} ruh taşına şunu aldı: {item_name}."
+
+# Essence Type
+msgid "gold_essence"
+msgstr "Metal"
+
+msgid "water_essence"
+msgstr "Su"
+
+msgid "wood_essence"
+msgstr "Ağaç"
+
+# Event Content
+msgid ""
+"In the auction for {item_name}, {winner_name} outbid {runner_up_name} with "
+"{price} spirit stones and won the item."
+msgstr ""
+"{item_name} müzayedesinde {winner_name} {price} ruh taşıyla "
+"{runner_up_name}~i geride bıraktı ve eşyayı aldı."
+
+msgid "Retreat Bonus"
+msgstr "İnziva Kavrayışı"
+
+# Additional Missing Translations
+msgid "Unsupported item type: {item_type}"
+msgstr "Desteklenmeyen eşya türü: {item_type}"
+
+msgid "retreat_action_name"
+msgstr "İnziva"
+
+msgid "retreat_death_append"
+msgstr " İnzivada son nefesini de tüketip can verdi."
+
+msgid "retreat_desc"
+msgstr ""
+"Kendini aşmak için inzivaya çekil. Çok tehlikelidir, yalnızca iradesi sağlam"
+" olanlara göredir."
+
+msgid "retreat_fail"
+msgstr ""
+"İnziva başarısız! Yaşam gücü ağır zarar gördü, {years} yıllık ömür gitti."
+
+msgid "retreat_requirements"
+msgstr "Kısıtlama yok, bekleme süresi dolmuş olmalı"
+
+msgid "retreat_start"
+msgstr "{avatar} inzivaya çekildi. Ne zaman çıkacağı belli değil."
+
+msgid "retreat_story_prompt_fail"
+msgstr ""
+"Konu başarısız bir inziva. Yetişimcinin iç şeytanlarıyla ve kendinden "
+"şüphesiyle nasıl boğuştuğunu, sonunda nasıl geri tepmeye uğradığını anlat. "
+"Dövüş anlatmana gerek yok."
+
+msgid "retreat_story_prompt_success"
+msgstr ""
+"Konu başarılı bir inziva. Yetişimcinin yalnızlığı nasıl yendiğini, Göksel "
+"Dao'yu nasıl kavradığını ve sonunda gönlündeki engeli nasıl aştığını anlat. "
+"Dövüş anlatmana gerek yok."
+
+msgid "retreat_success"
+msgstr ""
+"İnziva başarıyla bitti! Yetişimi arttı, Göksel Dao'yu daha derinden kavradı."
+
+msgid "{avatar_name} abandoned {item_name}."
+msgstr "{avatar_name} şundan vazgeçti: {item_name}."
+
+msgid ""
+"{avatar_name} sold newly obtained {item_name}, gained {price} spirit stones."
+msgstr ""
+"{avatar_name} yeni bulduğu eşyayı sattı: {item_name}. {price} ruh taşı "
+"kazandı."
+
+msgid "game.sect_update_event"
+msgstr ""
+"{sect_name} yıllık hesabı: gelir {income} ruh taşı, ödenen maaş {upkeep} ruh"
+" taşı, kalan {net_change} ruh taşı."
+
+msgid ""
+"War weariness adjusted to {weariness_after} (active wars: "
+"{active_war_count}, yearly recovery: 3, previous: {weariness_before})."
+msgstr ""
+"Savaş yorgunluğu {weariness_after} oldu (süren savaş: {active_war_count}, "
+"yıllık toparlanma: 3, önceki: {weariness_before})."
+
+msgid "game.sect_thinking_event"
+msgstr "{sect_name} şöyle düşünüyor: {thinking}"
+
+msgid ""
+"{winner} won the martial tournament championship and earned {amount} sect "
+"contribution for {sect_name}."
+msgstr ""
+"{winner} dövüş turnuvasında birinci oldu, {sect_name} {amount} katkı "
+"kazandı."
+
+msgid ""
+"{teacher_name} taught and guided others at the preaching conference, earning"
+" {amount} sect contribution for {sect_name}."
+msgstr ""
+"{teacher_name} ders meclisinde müritlere yol gösterdi, {sect_name} {amount} "
+"katkı kazandı."
+
+msgid ""
+"{winner_name} distinguished themselves in sect war and earned {amount} sect "
+"contribution for {sect_name}."
+msgstr ""
+"{winner_name} tarikat savaşında kendini gösterdi, {sect_name} {amount} katkı"
+" kazandı."
+
+msgid "Game automatically saved"
+msgstr "Oyun otomatik kaydedildi"
+
+msgid ""
+"{avatar_name} made a name in the cultivation world and came to be known as "
+"\"{nickname}\"."
+msgstr ""
+"{avatar_name} yetişim dünyasında ün saldı, artık \"{nickname}\" lakabıyla "
+"anılıyor."
+
+msgid "{avatar} self-created technique '{item}'"
+msgstr "{avatar} kendi tekniğini yarattı: \"{item}\"."
+
+msgid "{avatar} self-created weapon '{item}'"
+msgstr "{avatar} kendi silahını yarattı: \"{item}\"."
+
+msgid "{avatar} self-created auxiliary equipment '{item}'"
+msgstr "{avatar} kendi yardımcı ekipmanını yarattı: \"{item}\"."
+
+msgid ""
+"Equipped newly created {kind} '{item}', sold old equipment '{old_item}' for "
+"{refund} spirit stones"
+msgstr ""
+"Yeni yaratılan {kind} kuşanıldı: \"{item}\". Eskisi {refund} ruh taşına "
+"satıldı: \"{old_item}\"."
+
+msgid "Equipped newly created {kind} '{item}'"
+msgstr "Yeni yaratılan {kind} kuşanıldı: \"{item}\"."
+
+# POI discovery
+msgid "{avatar} discovered a grave at {location}: {poi}"
+msgstr "{avatar} bir mezar buldu: {poi}. Yer: {location}"
+
+msgid "{avatar} discovered a point of interest at {location}: {poi}"
+msgstr "{avatar} yeni bir yer keşfetti: {poi}. Yer: {location}"
+
+# Execution Results
+msgid "{avatar_name} {done} {grade} {label}『{item_name}』."
+msgstr "{avatar_name}, {grade} {label} \"{item_name}\" {done}."
+
+msgid "{avatar} failed retreat and lost {years} years of lifespan."
+msgstr "{avatar} inzivada başarısız oldu, {years} yıllık ömrünü kaybetti."
+
+msgid "{avatar} finished retreat successfully."
+msgstr "{avatar} inzivayı başarıyla bitirdi, yetişimi çok arttı."
+
+msgid "{avatar} gained cultivation experience +{exp} points"
+msgstr "{avatar} +{exp} yetişim deneyimi kazandı"
+
+msgid "{winner} defeated {loser}"
+msgstr "{winner}, {loser}~i yendi"
+
+msgid ""
+"\n"
+"--- Current Effects Detail ---"
+msgstr ""
+"\n"
+"--- Etkin Etkilerin Ayrıntısı ---"
+
+msgid "Contains elements: {elements}"
+msgstr "Elementleri: {elements}"
+
+msgid "Identity: {identity}"
+msgstr "Kimlik: {identity}"
+
+msgid "No additional effects"
+msgstr "Ek etki yok"
+
+msgid "Performing {action}"
+msgstr "Yaptığı: {action}"
+
+msgid "Realm: {realm}"
+msgstr "Âlem: {realm}"
+
+# Feedback labels
+msgid "feedback_accept"
+msgstr "Kabul Et"
+
+msgid "feedback_attack"
+msgstr "Kal ve Dövüş"
+
+msgid "feedback_escape"
+msgstr "Kaç"
+
+msgid "feedback_move_away_from_avatar"
+msgstr "Uzaklaşmaya Çalış"
+
+msgid "feedback_move_away_from_region"
+msgstr "Buradan Ayrıl"
+
+msgid "feedback_reject"
+msgstr "Reddet"
+
+msgid "Goldfinger"
+msgstr "Altın Parmak"
+
+msgid "{avatar} attempted to escape from {target}: {result}"
+msgstr "{avatar}, {target}~den kaçmayı denedi: {result}"
+
+msgid "{avatar} attempts to escape from {target}"
+msgstr "{avatar}, {target}~den kaçmaya çalışıyor"
+
+msgid "{avatar} attempts to tame spirit beast at {location}"
+msgstr ""
+"{avatar} bir ruh canavarını evcilleştirmeye çalışıyor. Yer: {location}"
+
+msgid "{avatar} begins harvesting at {location}"
+msgstr "{avatar} bitki toplamaya başladı. Yer: {location}"
+
+msgid "{avatar} begins hunting at {location}"
+msgstr "{avatar} avlanmaya başladı. Yer: {location}"
+
+msgid "{avatar} begins leaving {region}"
+msgstr "{avatar} bölgeden ayrılıyor: {region}"
+
+msgid "{avatar} begins mining at {location}"
+msgstr "{avatar} maden kazmaya başladı. Yer: {location}"
+
+msgid "{avatar} begins moving away from {target}"
+msgstr "{avatar}, {target}~den uzaklaşmaya başladı"
+
+msgid "{avatar} begins moving toward {direction}"
+msgstr "{avatar} yola çıktı. Yön: {direction}"
+
+msgid "{avatar} begins moving toward {region}"
+msgstr "{avatar} yola çıktı. Hedef: {region}"
+
+msgid "{avatar} begins moving toward {target}"
+msgstr "{avatar}, {target}~in yanına gitmek için yola çıktı"
+
+msgid "{avatar} begins nurturing {weapon}"
+msgstr "{avatar} silahını beslemeye başladı: {weapon}"
+
+msgid "{avatar} begins respiring at {location}, {efficiency}"
+msgstr "{avatar} Qi solumaya başladı, {efficiency}. Yer: {location}"
+
+msgid "{avatar} begins resting and healing at {location}"
+msgstr "{avatar} dinlenip yaralarını sarmaya başladı. Yer: {location}"
+
+msgid "{avatar} breakthrough result: {result}"
+msgstr "{avatar} atılımının sonucu: {result}"
+
+msgid "tribulation_inner_demon"
+msgstr "iç şeytan"
+
+msgid "tribulation_lightning_tribulation"
+msgstr "yıldırım"
+
+msgid "tribulation_body_reforging"
+msgstr "beden"
+
+msgid "tribulation_vengeance"
+msgstr "intikam"
+
+msgid "tribulation_love_tribulation"
+msgstr "aşk"
+
+msgid "tribulation_solar_force"
+msgstr "güneş gücü"
+
+msgid "tribulation_thunderflame"
+msgstr "yıldırım ateşi"
+
+msgid "tribulation_wind_disaster"
+msgstr "fırtına"
+
+msgid "tribulation_nether_prison"
+msgstr "yeraltı zindanı"
+
+msgid "tribulation_demonic_tribulation"
+msgstr "şeytani"
+
+msgid "{avatar} encountered {calamity} tribulation, breakthrough {result}"
+msgstr ""
+"{avatar} atılımda bir sınamayla karşılaştı ({calamity}). Atılım {result}"
+
+msgid "{avatar} finished harvesting, obtained: {materials}"
+msgstr "{avatar} toplamayı bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} finished hunting, obtained: {materials}"
+msgstr "{avatar} avı bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} finished mining, obtained: {materials}"
+msgstr "{avatar} madenciliği bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} finished moving toward {direction}"
+msgstr "{avatar} yolunu tamamladı. Yön: {direction}"
+
+msgid "{avatar} spent {price} spirit stones in town, {action} {item}{suffix}"
+msgstr "{avatar} şehirde {price} ruh taşına \"{item}\" {action}{suffix}"
+
+msgid "{avatar} starts {action}"
+msgstr "{avatar} başladı: {action}"
+
+msgid "{label}: {names}"
+msgstr "{label}: {names}"
+
+# Complex Formatted String (get_other_avatar_info)
+msgid ""
+"{name}, Nickname: {nickname}, Realm: {realm}, Relation: {relation}, Sect: "
+"{sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: "
+"{goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, "
+"HP: {hp}"
+msgstr ""
+"{name}, Lakap: {nickname}, Âlem: {realm}, İlişki: {relation}, Tarikat: "
+"{sect}, Taraf: {alignment}, Görünüş: {appearance}, Altın Parmak: "
+"{goldfinger}, Teknik: {technique}, Silah: {weapon}, Yardımcı: {aux}, Can: "
+"{hp}"
+
+msgid "{name}, Realm: {realm}"
+msgstr "{name}, Âlem: {realm}"
+
+msgid "{region} does not sell {item}"
+msgstr "{region} bölgesinde satılmıyor: {item}"
+
+msgid "{sect} {rank}"
+msgstr "{sect} {rank}"
+
+msgid " But you already have '{current_auxiliary}'."
+msgstr " Ama elinde zaten \"{current_auxiliary}\" var."
+
+msgid " But you already have '{current_weapon}'."
+msgstr " Ama elinde zaten \"{current_weapon}\" var."
+
+msgid " But you already have『{auxiliary_name}』."
+msgstr " Ama elinde zaten \"{auxiliary_name}\" var."
+
+msgid " But you already have『{weapon_name}』."
+msgstr " Ama elinde zaten \"{weapon_name}\" var."
+
+msgid " This conflicts with your current technique '{current_technique}'."
+msgstr " Bu, şu anki tekniğin \"{current_technique}\" ile çatışıyor."
+
+msgid " This conflicts with your current technique『{technique_name}』."
+msgstr " Bu, şu anki tekniğin \"{technique_name}\" ile çatışıyor."
+
+msgid "Comprehended technique '{technique}', {exchange_result}"
+msgstr "\"{technique}\" tekniğini kavradı, {exchange_result}"
+
+msgid "Comprehended technique『{technique_name}』, {exchange_text}"
+msgstr "\"{technique_name}\" tekniğini kavradı, {exchange_text}"
+
+msgid "Discovered auxiliary『{auxiliary_name}』, {exchange_text}"
+msgstr "\"{auxiliary_name}\" adlı yardımcı ekipmanı buldu, {exchange_text}"
+
+msgid "Discovered weapon『{weapon_name}』, {exchange_text}"
+msgstr "\"{weapon_name}\" adlı silahı buldu, {exchange_text}"
+
+msgid "Found auxiliary equipment '{auxiliary}', {exchange_result}"
+msgstr "\"{auxiliary}\" adlı yardımcı ekipmanı buldu, {exchange_result}"
+
+msgid "Found weapon '{weapon}', {exchange_result}"
+msgstr "\"{weapon}\" adlı silahı buldu, {exchange_result}"
+
+# Formatted Strings
+msgid "{weapon_name}, Proficiency: {proficiency}%"
+msgstr "{weapon_name}, Ustalık: %{proficiency}"
+
+msgid "【{name}】 {gender} {age} years old"
+msgstr "【{name}】 {gender}, {age} yaşında"
+
+# Fortune Event Text - Technique
+msgid ""
+"You comprehended an upper-grade technique『{technique_name}』in your fortune."
+msgstr "Kısmetinde üst derece bir teknik kavradın: \"{technique_name}\"."
+
+msgid "You comprehended superior technique '{technique}' during the fortune."
+msgstr "Kısmetinde üst derece bir teknik kavradın: \"{technique}\"."
+
+msgid ""
+"You discovered a {realm} auxiliary equipment '{auxiliary}' during the "
+"fortune."
+msgstr ""
+"Kısmetinde {realm} kademesinde bir yardımcı ekipman buldun: \"{auxiliary}\"."
+
+# Fortune Event Text - Auxiliary
+msgid "You discovered a {realm} auxiliary『{auxiliary_name}』in your fortune."
+msgstr ""
+"Kısmetinde {realm} kademesinde bir yardımcı ekipman buldun: "
+"\"{auxiliary_name}\"."
+
+# Fortune - discovery intro messages
+msgid "You discovered a {realm} weapon '{weapon}' during the fortune."
+msgstr "Kısmetinde {realm} kademesinde bir silah buldun: \"{weapon}\"."
+
+# Fortune Event Text - Weapon
+msgid "You discovered a {realm} weapon『{weapon_name}』in your fortune."
+msgstr "Kısmetinde {realm} kademesinde bir silah buldun: \"{weapon_name}\"."
+
+msgid "fortune_dynamic_story_prompt"
+msgstr ""
+"Karakterin şu anki âlemi: {realm}. Az önce bulunduğu yer: {location}. Yaptığı eylem: [{action_desc}]. Sonuç: [{result}].\n"
+"Görev: Karakterin âlemine, geçmişine ve [yaptığı eyleme] bakarak bu kısmet için akla yatkın, tutarlı ve yaratıcı bir sebep bul, eylemin bu sonuca nasıl vardığını göster. Çevreyi ayrıntılı anlat, karakterin iç dünyasını da ver. 100-200 kelime yaz."
+
+# Fortune messages
+msgid "fortune_event_base"
+msgstr "Kısmet buldu ({title}). {result}"
+
+msgid "fortune_title_auxiliary"
+msgstr "Gün Yüzüne Çıkan Hazine"
+
+msgid "fortune_title_cultivation"
+msgstr "Yetişimde İlerleme"
+
+msgid "fortune_title_find_master"
+msgstr "Ustanın Yol Göstermesi"
+
+msgid "fortune_title_mystery"
+msgstr "Gizemli Kısmet"
+
+msgid "fortune_title_spirit_stone"
+msgstr "Havadan Gelen Servet"
+
+msgid "fortune_title_technique"
+msgstr "Teknik Aydınlanması"
+
+msgid "fortune_title_weapon"
+msgstr "Gökten İnen Silah"
+
+msgid "unknown location"
+msgstr "bilinmeyen bir yer"
+
+msgid "wandering aimlessly"
+msgstr "amaçsızca dolaşma"
+
+msgid "{apprentice} became disciple of {master}"
+msgstr "{apprentice}, {master}~in çırağı oldu"
+
+# Fortune Event Text - Other Types
+msgid "{avatar_name} became disciple of {master_name}"
+msgstr "{avatar_name}, {master_name}~in çırağı oldu"
+
+msgid "{avatar_name} gained {exp_gain} cultivation experience"
+msgstr "{avatar_name} {exp_gain} yetişim deneyimi kazandı"
+
+msgid "{avatar_name} obtained {amount} spirit stones"
+msgstr "{avatar_name} {amount} ruh taşı kazandı"
+
+msgid "{name} cultivation increased by {exp} points"
+msgstr "{name} yetişimini {exp} puan artırdı"
+
+msgid "{name} obtained {amount} spirit stones"
+msgstr "{name} {amount} ruh taşı kazandı"
+
+# Gathering System - Auction
+# Status Text
+msgid "Auction is in progress..."
+msgstr "Müzayede sürüyor..."
+
+msgid "epiphany_event_desc"
+msgstr ""
+"Özel Olay: {names} ders sırasında aydınlandı ve doğrudan şu tekniği öğrendi:"
+" {tech_name}!\n"
+
+msgid "female"
+msgstr "Kadın"
+
+msgid "sect_teaching_context_prompt"
+msgstr ""
+"Tarikat: {sect_name}\n"
+"Tarz: {style}\n"
+"Hoca: {teacher_name} ({teacher_realm})\n"
+"{epiphany_text}\n"
+"Tarikatın ve karakterlerin yapısına bakarak hocanın göğü, yeri, dünyayı ve Dao'yu nasıl kavradığını, müritlerin de birbirinden farklı tepkilerini anlat."
+
+msgid "sect_teaching_event_desc"
+msgstr "{teacher_name} kürsüye çıkmış, Dao'yu anlatıyor."
+
+msgid "sect_teaching_exp_gain"
+msgstr "{student_name} {exp} deneyim kazandı."
+
+msgid "sect_teaching_gathering_info"
+msgstr "{sect_name} Ders Meclisi"
+
+# Gathering System - Sect Teaching
+msgid "sect_teaching_story_prompt"
+msgstr ""
+"Bir tarikat ders meclisini anlat. Ortamın havasına, hocanın sözlerindeki "
+"derin Dao yankısına ve müritlerin farklı tepkilerine ağırlık ver. Deneyim "
+"puanı gibi sayılardan söz etme."
+
+msgid "sect_teaching_summary"
+msgstr ""
+"{sect_name} bir ders meclisi düzenledi. Dersi veren: {teacher_name}. "
+"Katılanlar: {student_names}."
+
+msgid ""
+"Event: Hidden Domain Opening\n"
+"Name: {name}\n"
+"Description: {desc}"
+msgstr ""
+"Olay: Gizli Diyar Açılıyor\n"
+"Ad: {name}\n"
+"Açıklama: {desc}"
+
+msgid "Hidden Domain {name} opened! Entry restricted to {realm} only."
+msgstr "Gizli diyar açıldı: {name}! Yalnızca {realm} âlemindekiler girebilir."
+
+msgid ""
+"Hidden Domain {name} opened! Entry restricted to {realm} only. Entrants: "
+"{entrants}"
+msgstr ""
+"Gizli diyar açıldı: {name}! Yalnızca {realm} âlemindekiler girebilir. "
+"Girenler: {entrants}"
+
+msgid ""
+"Hidden Domain {name} opened! Entry restricted to {realm} only. No one "
+"entered."
+msgstr ""
+"Gizli diyar açıldı: {name}! Yalnızca {realm} âlemindekiler girebilir. Kimse "
+"girmedi."
+
+msgid "Hidden Domains opened: {names}"
+msgstr "{names}"
+
+msgid "Perished in a Hidden Domain"
+msgstr "Gizli diyarda can verdi"
+
+msgid "found a treasure"
+msgstr "bir hazine buldu"
+
+# Gender
+msgid "male"
+msgstr "Erkek"
+
+# Hidden Domain
+msgid "hidden_domain_story_prompt"
+msgstr ""
+"Gizli diyarın keşfini anlat. Tek tek yaşananlara ya da kişiler arasındaki "
+"karşılaşma, iş birliği, rekabet, hatta saldırı gibi olaylara ağırlık ver. "
+"Karşılaşılan tehlikeleri, bulunan fırsatları ya da eli boş dönmenin hayal "
+"kırıklığını işle. Gizemli, gergin ya da ne olacağı belirsiz bir hava kur."
+
+msgid "perished"
+msgstr "can verdi"
+
+msgid "{names} returned from {domain} empty-handed."
+msgstr "{names} gizli diyardan eli boş döndü: {domain}."
+
+msgid "{name} found a treasure {loot} in {domain}!"
+msgstr "{name} gizli diyarda bir hazine buldu: {loot} ({domain})!"
+
+msgid "{name} perished in the hidden domain {domain}."
+msgstr "{name} gizli diyarda can verdi: {domain}."
+
+msgid "{}: {}"
+msgstr "{}: {}"
+
+# Item exchange - general
+msgid "decided to equip it"
+msgstr "ekipmanını değiştirmeye karar verdi"
+
+msgid "decided to keep current equipment"
+msgstr "elindekini korumaya karar verdi"
+
+msgid "decided to keep current technique"
+msgstr "şu anki tekniğinde kalmaya karar verdi"
+
+msgid "decided to learn it"
+msgstr "çalışmaya karar verdi"
+
+msgid "item_verb_consume"
+msgstr "iç"
+
+msgid "item_verb_consumed"
+msgstr "içti"
+
+msgid "{name} discarded {item_name}."
+msgstr "{name} şundan vazgeçti: {item_name}."
+
+msgid "{name} equipped {grade}{label} '{item_name}'."
+msgstr "{name}, {grade}{label} \"{item_name}\" kuşandı."
+
+# Item exchange - detailed messages
+msgid "{name} obtained {grade}{label} '{item_name}' and equipped it."
+msgstr "{name}, {grade}{label} \"{item_name}\" bulup kuşandı."
+
+msgid ""
+"{name} sold the newly obtained {item_name}, earning {price} spirit stones."
+msgstr ""
+"{name} yeni bulduğu eşyayı sattı: {item_name}. {price} ruh taşı kazandı."
+
+msgid ""
+"\n"
+"【Related Avatars Information】"
+msgstr ""
+"\n"
+"【İlgili Karakterler】"
+
+msgid "auxiliary"
+msgstr "yardımcı ekipman"
+
+msgid "elixir"
+msgstr "iksir"
+
+msgid "item_label_auxiliary"
+msgstr "Yardımcı Ekipman"
+
+msgid "item_label_elixir"
+msgstr "İksir"
+
+msgid "item_label_technique"
+msgstr "Teknik"
+
+# Item Verbs
+msgid "item_verb_equip"
+msgstr "kuşan"
+
+msgid "item_verb_equipped"
+msgstr "kuşandı"
+
+msgid "item_verb_practice"
+msgstr "çalış"
+
+msgid "item_verb_replace"
+msgstr "değiştir"
+
+msgid "item_verb_switched"
+msgstr "çalışmaya geçti"
+
+# Auto-equip Message
+msgid "{avatar_name} obtained {grade} {label}『{item_name}』and {action}."
+msgstr "{avatar_name}, {grade} {label} \"{item_name}\" buldu ve {action}."
+
+# Item Labels
+msgid "item_label_weapon"
+msgstr "Silah"
+
+msgid "technique"
+msgstr "teknik"
+
+# Labels
+msgid "weapon"
+msgstr "silah"
+
+# Labels
+msgid "【Auction Items Information】"
+msgstr "【Müzayededeki Eşyalar】"
+
+msgid ""
+"\n"
+"Effect: {effect_desc}"
+msgstr ""
+"\n"
+"Etki: {effect_desc}"
+
+msgid " (Distance: {months} months)"
+msgstr " (Uzaklık: {months} ay)"
+
+msgid " (Owner: {owner}, {realm})"
+msgstr " (Sahibi: {owner}, {realm})"
+
+msgid " (Resource Distribution: {species_info})"
+msgstr " (Kaynaklar: {species_info})"
+
+msgid " ({desc})"
+msgstr " ({desc})"
+
+msgid " ({essence_type} Essence: {essence_density})"
+msgstr " ({essence_type} Qi'si: {essence_density})"
+
+msgid " ({store_info})"
+msgstr " ({store_info})"
+
+msgid " | {store_info}"
+msgstr " | {store_info}"
+
+msgid "City Region (can trade)"
+msgstr "Şehir (alışveriş yapılabilir)"
+
+msgid "City Region: {name} - {desc}{desc_part}"
+msgstr "Şehir: {name} - {desc}{desc_part}"
+
+# LLM Prompt
+msgid "auction_story_prompt"
+msgstr ""
+"En ilgi çekici yanı ya da tek bir artırmayı seçip anlat, her şeyi anlatman "
+"gerekmez. Artırma sırasındaki gergin havaya ağırlık ver."
+
+# Map & Region & Others (New)
+msgid "Cultivate Region (can respire to increase cultivation)"
+msgstr "Yetişim Bölgesi (Qi soluyarak yetişim artırılabilir)"
+
+msgid ""
+"Cultivate Region: {name} ({essence_type} Essence: {essence_density}) - "
+"{desc}"
+msgstr ""
+"Yetişim Bölgesi: {name} ({essence_type} Qi'si: {essence_density}) - {desc}"
+
+msgid "No special resources"
+msgstr "Özel kaynak yok"
+
+msgid "Normal Region (can hunt, gather, mine)"
+msgstr "Sıradan Bölge (avlanılabilir, bitki ve maden toplanabilir)"
+
+msgid "Normal Region: {name} - {desc} | Resource Distribution: {species_info}"
+msgstr "Sıradan Bölge: {name} - {desc} | Kaynaklar: {species_info}"
+
+msgid "Sect Headquarters (sect disciples heal faster here)"
+msgstr "Tarikat Merkezi (müritler burada daha hızlı iyileşir)"
+
+msgid "Sell: "
+msgstr "Satılanlar: "
+
+msgid "emotion_angry"
+msgstr "Öfkeli"
+
+msgid "emotion_anticipating"
+msgstr "Hevesli"
+
+msgid "emotion_calm"
+msgstr "Sakin"
+
+msgid "emotion_confused"
+msgstr "Kafası Karışık"
+
+msgid "emotion_disgusted"
+msgstr "Tiksinmiş"
+
+msgid "emotion_fearful"
+msgstr "Korkmuş"
+
+msgid "emotion_happy"
+msgstr "Mutlu"
+
+msgid "emotion_sad"
+msgstr "Üzgün"
+
+msgid "emotion_surprised"
+msgstr "Şaşkın"
+
+msgid "emotion_tired"
+msgstr "Yorgun"
+
+msgid "misfortune_dynamic_story_prompt"
+msgstr ""
+"Karakterin şu anki âlemi: {realm}. Az önce bulunduğu yer: {location}. Yaptığı eylem: [{action_desc}]. Sonuç: [{result}].\n"
+"Görev: Karakterin âlemine, geçmişine ve [yaptığı eyleme] bakarak bu talihsizlik için akla yatkın, tutarlı ve yaratıcı bir sebep bul, eylemin bu sonuca nasıl vardığını göster. Çevreyi ayrıntılı anlat, karakterin iç dünyasını da ver. 100-200 kelime yaz."
+
+msgid "{names} ({price} Spirit Stones)"
+msgstr "{names} ({price} Ruh Taşı)"
+
+msgid "{value} Spirit Stones"
+msgstr "{value} Ruh Taşı"
+
+msgid "MAP_PRESET_CLASSIC_NAME"
+msgstr "Orta Diyar: Dokuz Eyalet"
+
+msgid "MAP_PRESET_CLASSIC_DESC"
+msgstr "Yeryüzü şekilleri dengeli. İlk kez oynayanlara uygundur."
+
+msgid "MAP_PRESET_ISLAND_SEAS_NAME"
+msgstr "Engin Deniz Adaları"
+
+msgid "MAP_PRESET_ISLAND_SEAS_DESC"
+msgstr "Adaları açık denizler ayırır, dünya daha geniş gelir."
+
+msgid "MAP_PRESET_MOUNTAIN_FRONTIER_NAME"
+msgstr "On Bin Dağ Sınırı"
+
+msgid "MAP_PRESET_MOUNTAIN_FRONTIER_DESC"
+msgstr "Sıra sıra dağlar. Mağaralar ve tarikatlar daha sarp yerlere düşer."
+
+msgid "MAP_PRESET_SIZE_MEDIUM"
+msgstr "Orta"
+
+msgid ", defended {region}"
+msgstr ", bölgeyi savundu: {region}"
+
+msgid ", successfully seized {region}"
+msgstr ", bölgeyi ele geçirdi: {region}"
+
+msgid "Already the owner of this cave dwelling"
+msgstr "Bu inziva mağarası zaten senin"
+
+msgid "Cannot drive away in wilderness"
+msgstr "Yabandan kimseyi kovamazsın"
+
+msgid "Cannot find region: {region}"
+msgstr "Bölge bulunamadı: {region}"
+
+msgid "Cannot initiate interaction with self"
+msgstr "Kendinle etkileşime giremezsin"
+
+msgid "Elixirs cannot be gifted"
+msgstr "İksir hediye edilemez"
+
+msgid "Gift you {item}"
+msgstr "Sana hediyem: {item}"
+
+msgid "Insufficient item: {name}"
+msgstr "Yeterince yok: {name}"
+
+msgid "Insufficient spirit stones (current: {current}, need: {need})"
+msgstr "Ruh taşı yetersiz (elindeki: {current}, gereken: {need})"
+
+msgid "Item not equipped: {name}"
+msgstr "Bu eşya kuşanılmamış: {name}"
+
+msgid "Item not found: {name}"
+msgstr "Eşya bulunamadı: {name}"
+
+msgid ""
+"Level difference insufficient, need 20 levels (current gap: {diff} levels)"
+msgstr "Seviye farkı yetersiz, 20 seviye gerekiyor (şu anki fark: {diff})"
+
+msgid "Target is not your apprentice"
+msgstr "Hedef senin çırağın değil"
+
+msgid ""
+"Target is not your disciple, martial grandchild, martial sibling, child, "
+"grandchild, or friend"
+msgstr ""
+"Hedef senin çırağın, çırağının çırağı, tarikat yoldaşın, çocuğun, torunun ya"
+" da dostun değil"
+
+msgid "Target not within interaction range"
+msgstr "Hedef etkileşim menzilinde değil"
+
+# Misfortune messages
+msgid "misfortune_event_base"
+msgstr "Talihsizlik yaşadı ({title}). {result}"
+
+msgid "misfortune_result_backlash"
+msgstr "{name} yetişiminden {amount} puan kaybetti"
+
+msgid "misfortune_result_injury"
+msgstr "{name} {damage} hasar aldı, kalan can {current}/{max}"
+
+msgid "misfortune_result_loss_spirit_stone"
+msgstr "{name} {amount} ruh taşı kaybetti"
+
+msgid "misfortune_title_backlash"
+msgstr "Yetişimde Gerileme"
+
+msgid "misfortune_title_injury"
+msgstr "Kaza Yarası"
+
+msgid "misfortune_title_loss_spirit_stone"
+msgstr "Paradan Olup Beladan Kurtulma"
+
+msgid "misfortune_title_mystery"
+msgstr "Gizemli Talihsizlik"
+
+msgid "{name} cultivation regressed by {amount} points"
+msgstr "{name} yetişiminden {amount} puan kaybetti"
+
+msgid "{name} lost {amount} spirit stones"
+msgstr "{name} {amount} ruh taşı kaybetti"
+
+msgid "{name} took {damage} damage, HP remaining {current}/{max}"
+msgstr "{name} {damage} hasar aldı, kalan can {current}/{max}"
+
+msgid ", sell old {label}『{old_name}』"
+msgstr ", eski {label} \"{old_name}\" satılsın"
+
+msgid ", {replace} old {label}『{old_name}』"
+msgstr ", eski {label} \"{old_name}\" ile {replace}"
+
+msgid "Already lovers"
+msgstr "Zaten Dao eşisiniz"
+
+msgid "Already sworn siblings"
+msgstr "Zaten kan kardeşiler"
+
+# MutualAction: Confess
+msgid "confess_action_name"
+msgstr "Aşkını İtiraf"
+
+msgid "confess_description"
+msgstr ""
+"Etkileşim menzilindeki bir yetişimciye aşkını itiraf et. Kabul ederse Dao "
+"eşi olursunuz."
+
+msgid "confess_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı ve zaten Dao eşi olmamalısınız."
+
+msgid "confess_story_prompt"
+msgstr ""
+"{initiator}~in {target}~e aşkını itiraf edişini anlat. Yüreğinin çarpışını "
+"ve sahnenin havasını ver. Kabul edildiyse iki gönlün bir olup Dao eşi "
+"oluşunu, reddedildiyse incelikle geri çevrilişi ve kalan burukluğu anlat."
+
+# MutualAction: Conversation
+msgid "conversation_action_name"
+msgstr "Sohbet"
+
+msgid "conversation_description"
+msgstr "Biriyle karşılıklı konuş"
+
+msgid "conversation_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+# MutualAction: DriveAway
+msgid "drive_away_action_name"
+msgstr "Kovma"
+
+msgid "drive_away_description"
+msgstr "Gözdağı verip karşındakini buradan uzaklaştır"
+
+msgid "drive_away_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "feedback_talk"
+msgstr "Konuş"
+
+msgid "feedback_yield"
+msgstr "Çekil"
+
+# MutualAction: Gift
+msgid "gift_action_name"
+msgstr "Hediye"
+
+msgid "gift_description"
+msgstr ""
+"Birine ruh taşı ya da eşya hediye et. 'item_id' parametresini kullan: eşya "
+"kimliği (tam sayı) ya da 'SPIRIT_STONE'."
+
+msgid "gift_requirements"
+msgstr ""
+"Eşya hediye edenin elinde olmalı, hedef etkileşim menzilinde olmalı, iksir "
+"hediye edilemez"
+
+# MutualAction: Impart
+msgid "impart_action_name"
+msgstr "Dao Öğretme"
+
+msgid "impart_description"
+msgstr ""
+"Çırağına, çırağının çırağına, tarikat yoldaşına, çocuğuna, torununa ya da "
+"dostuna yetişim deneyimini aktar"
+
+msgid "impart_requirements"
+msgstr ""
+"Hedef çırağın, çırağının çırağı, tarikat yoldaşın, çocuğun, torunun ya da "
+"dostun olmalı. Senin seviyen hedefinkinden 20'den fazla yüksek olmalı. Hedef"
+" etkileşim menzilinde olmalı, art arda yapılamaz"
+
+# MutualAction Base
+msgid "mutual_action_name"
+msgstr "Karşılıklı Eylem"
+
+msgid "mutual_action_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+# MutualAction: Attack
+msgid "mutual_attack_action_name"
+msgstr "Saldırı"
+
+msgid "mutual_attack_description"
+msgstr "Hedefe saldır"
+
+msgid "mutual_attack_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+# MutualAction: Occupy
+msgid "occupy_action_name"
+msgstr "İnziva Mağarası Ele Geçirme"
+
+msgid "occupy_description"
+msgstr ""
+"Bir inziva mağarasına yerleş ya da sahibinden al. Dikkat: mağaranın "
+"sahibiyle dövüş çıkabilir"
+
+msgid "occupy_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "occupy_story_prompt"
+msgstr ""
+"Bu, bir inziva mağarası uğruna dövüş. Can ya da hasar değerlerinden söz "
+"etme."
+
+# MutualAction: Spar
+msgid "spar_action_name"
+msgstr "İdman Dövüşü"
+
+msgid "spar_description"
+msgstr ""
+"Hedefle idman dövüşü yap, tadında bırak (silah ustalığını çok artırır, hasar"
+" vermez)"
+
+msgid "spar_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı, art arda yapılamaz"
+
+msgid "spar_story_prompt"
+msgstr ""
+"Bu, iki kişi arasında dostça bir idman dövüşü. Tadında bırakılıyor, kimse "
+"gerçekten zarar görmüyor. İki tarafın ustalıklı hamlelerine ve birbirlerine "
+"kattıklarına ağırlık ver. Kan ya da ağır yara anlatma."
+
+msgid "spirit stones"
+msgstr "ruh taşı"
+
+msgid "swear_brotherhood_action_name"
+msgstr "Kan Kardeşliği"
+
+msgid "swear_brotherhood_description"
+msgstr ""
+"Etkileşim menzilindeki bir yetişimciye kan kardeşliği teklif et. Kabul "
+"ederse kan kardeşi olursunuz."
+
+msgid "swear_brotherhood_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı ve zaten kan kardeşi olmamalısınız."
+
+msgid "swear_brotherhood_story_prompt"
+msgstr ""
+"Bu, yiğitliğin göğe vardığı bir kan kardeşliği yemini. İkisinin nasıl "
+"kaynaştığını, birlikte yaşayıp birlikte ölmeye nasıl ant içtiğini anlat."
+
+# MutualAction: Talk
+msgid "talk_action_name"
+msgstr "Konuşma"
+
+msgid "talk_description"
+msgstr "Biriyle konuşma başlat, kendinle olmaz"
+
+msgid "talk_requirements"
+msgstr "Hedef etkileşim menzilinde olmalı"
+
+msgid "{avatar1} conversation with {avatar2}: {content}"
+msgstr "{avatar1} ile {avatar2} konuştu: {content}"
+
+msgid "{giver} imparts cultivation knowledge to {receiver}"
+msgstr "{giver}, {receiver}~e Dao'yu öğretiyor"
+
+msgid ""
+"{initiator} attempted to seize {target}'s cave dwelling {region}, {target} "
+"rejected and engaged in battle"
+msgstr ""
+"{initiator}, {target}~in inziva mağarasını almaya kalktı: {region}. {target}"
+" boyun eğmedi, dövüş başladı"
+
+msgid "{initiator} attempts to gift {item} to {target}"
+msgstr "{initiator}, {target}~e bir hediye uzattı: {item}"
+
+msgid "{initiator} attempts to seize {region} from {host}"
+msgstr "{initiator}, {host}~in elindeki bölgeyi almaya çalışıyor: {region}"
+
+msgid "{initiator} begins occupying unclaimed cave dwelling {region}"
+msgstr "{initiator} sahipsiz inziva mağarasına yerleşmeye başladı: {region}"
+
+msgid "{initiator} and {target} enjoyed a tea gathering"
+msgstr "{initiator} ile {target} çay sohbetinde buluştu, ikisi de keyif aldı"
+
+msgid "{initiator} and {target} played a game of chess"
+msgstr "{initiator} ile {target} bir el satranç oynadı"
+
+msgid "{initiator} challenges {target} to spar"
+msgstr "{initiator}, {target}~e idman dövüşü teklif etti"
+
+msgid "{initiator} confesses their love to {target}"
+msgstr "{initiator}, {target}~e aşkını içtenlikle itiraf etti"
+
+msgid "{initiator} forced {target} to yield {region}"
+msgstr ""
+"{initiator} zorla geri adım attırdı, {target} bölgeden çekildi: {region}"
+
+msgid "{initiator} initiates {action} with {target}"
+msgstr "{initiator}, {target} ile bir şeye başladı: {action}"
+
+msgid "{initiator} proposes to become sworn siblings with {target}"
+msgstr "{initiator}, {target}~e kan kardeşi olmayı teklif etti"
+
+msgid "{initiator} successfully gifted {item} to {target}"
+msgstr "{initiator}, {target}~e hediyesini verdi: {item}"
+
+msgid "{master} imparts cultivation knowledge to apprentice {apprentice}"
+msgstr "{master}, çırağı {apprentice}~e Dao'yu öğretiyor"
+
+msgid "{region} is not a cultivation area, cannot occupy"
+msgstr "{region} yetişim bölgesi değil, yerleşilemez"
+
+msgid "{target} accepted {initiator}'s confession, they became lovers"
+msgstr "{target}, {initiator}~in aşkına karşılık verdi, Dao eşi oldular"
+
+msgid "{target} accepted {initiator}'s proposal, they became sworn siblings"
+msgstr "{target}, {initiator}~in teklifini kabul etti, kan kardeşi oldular"
+
+msgid "{target} accepted {initiator}'s talk invitation"
+msgstr "{target}, {initiator}~in konuşma isteğini kabul etti"
+
+msgid "{target} feedback to {initiator}: {feedback}"
+msgstr "{target}~in {initiator}~e karşılığı: {feedback}"
+
+msgid "{avatar} occupied cave dwelling {region}"
+msgstr "{avatar} inziva mağarasına yerleşti: {region}"
+
+msgid "{target} rejected {initiator}'s confession"
+msgstr "{target}, {initiator}~in aşkını incelikle geri çevirdi"
+
+msgid "{target} rejected {initiator}'s proposal to become sworn siblings"
+msgstr "{target}, {initiator}~in kan kardeşliği teklifini geri çevirdi"
+
+msgid "{target} rejected {initiator}'s talk invitation"
+msgstr "{target}, {initiator}~in konuşma isteğini geri çevirdi"
+
+msgid "{target} rejected {initiator}'s gift: {item}"
+msgstr "{target}, {initiator}~in hediyesini geri çevirdi: {item}"
+
+msgid ""
+"{winner} gained slight advantage in sparring, defeated {loser}. ({winner} "
+"proficiency +{w_gain}, {loser} proficiency +{l_gain})"
+msgstr ""
+"{winner} idmanda az farkla üstün geldi ve {loser}~i yendi. ({winner} ustalık"
+" +{w_gain}, {loser} ustalık +{l_gain})"
+
+msgid "nearby"
+msgstr "yakınlarda"
+
+msgid "northeast"
+msgstr "Kuzeydoğu"
+
+msgid "northwest"
+msgstr "Kuzeybatı"
+
+msgid "southeast"
+msgstr "Güneydoğu"
+
+msgid "southwest"
+msgstr "Güneybatı"
+
+msgid "old city"
+msgstr "eski bir şehirde"
+
+msgid "sect territory"
+msgstr "bir tarikat toprağında"
+
+msgid "cave dwelling"
+msgstr "bir inziva mağarasında"
+
+msgid "wilderness place"
+msgstr "yabanda bir yerde"
+
+msgid "unknown place"
+msgstr "bilinmeyen bir yerde"
+
+msgid "unknown realm"
+msgstr "bilinmeyen âlem"
+
+msgid "{realm} cultivator"
+msgstr "{realm} yetişimcisi"
+
+msgid "{realm} {weapon_type} cultivator"
+msgstr "{weapon_type} kullanan bir {realm} yetişimcisi"
+
+msgid "{realm} sect cultivator"
+msgstr "tarikata bağlı bir {realm} yetişimcisi"
+
+msgid ""
+"{avatar_name} felt a stir of fate, sensing a thread of opportunity tied to a"
+" {region_hint} in the {direction}."
+msgstr ""
+"{avatar_name} kaderin kıpırdadığını duydu. Bir fırsatın izini sezdi "
+"({direction}, {region_hint})."
+
+msgid ""
+"{avatar_name} felt a stir of fate, sensing a thread of opportunity tied to a"
+" {target_hint} in the {direction}."
+msgstr ""
+"{avatar_name} kaderin kıpırdadığını duydu. Bir fırsatın izini sezdi "
+"({direction}). Fırsat şuna bağlı: {target_hint}."
+
+msgid "{avatar_name}'s opportunity sense gradually faded away."
+msgstr ""
+"{avatar_name} içindeki fırsat sezgisinin yavaş yavaş dağıldığını duydu, "
+"aradığını bulamadı."
+
+msgid ""
+"{avatar_name}'s opportunity sense suddenly broke, leaving nowhere to seek."
+msgstr ""
+"{avatar_name} içindeki fırsat sezgisinin birden koptuğunu duydu, artık "
+"nereye bakacağını bilmiyor."
+
+msgid ""
+"{avatar_name} followed the opportunity and found an ancient treasure: "
+"{item_name}."
+msgstr ""
+"{avatar_name} fırsatın peşinden gitti ve kadim bir yetişimciden kalma bir "
+"eser buldu: {item_name}."
+
+msgid ""
+"{avatar_name} followed the opportunity and obtained {item_name}. "
+"{exchange_text}"
+msgstr ""
+"{avatar_name} fırsatın peşinden gitti ve şunu elde etti: {item_name}. "
+"{exchange_text}"
+
+msgid ""
+"{avatar_name} followed the opportunity and gained a boon: {boon_title}."
+msgstr ""
+"{avatar_name} fırsatın peşinde bir şeyler kavradı, Qi'si arındı. Kazandığı "
+"destek: {boon_title}."
+
+msgid ""
+"{avatar_name} followed the opportunity, but the spiritual trace faded away."
+msgstr ""
+"{avatar_name} fırsatın peşinden gitti ama vardığında ruhsal iz dağılmıştı, "
+"eli boş kaldı."
+
+msgid ""
+"{avatar_name} followed the feeling, but only found the spiritual trace "
+"already gone."
+msgstr ""
+"{avatar_name} sezgisini izledi ama vardığında ruhsal iz dağılmıştı, eli boş "
+"kaldı."
+
+msgid ""
+"{avatar_name} followed the opportunity, but suffered backlash and was "
+"injured for {damage} HP."
+msgstr ""
+"{avatar_name} fırsatın peşinden gitti ama orada kalmış bir tehlikeye "
+"yakalandı, {damage} can kaybetti."
+
+msgid ""
+"{avatar_name} followed the opportunity, but suffered backlash and perished."
+msgstr ""
+"{avatar_name} fırsatın peşinden gitti ama orada kalmış bir tehlikeye "
+"yakalandı, canıyla birlikte Dao'su da söndü."
+
+msgid "opportunity_boon"
+msgstr "Fırsat Desteği"
+
+msgid "opportunity_story_prompt"
+msgstr ""
+"Bu fırsatın sonucu etrafında kısa bir xianxia hikâyesi yaz. Göğün yol "
+"göstermesine, karakterin içinde bulunduğu duruma ve sonucun kendisine "
+"ağırlık ver. Belli olan gerçekleri değiştirme."
+
+msgid "{years} years and {months} months"
+msgstr "{years} yıl {months} ay"
+
+msgid "{years} years"
+msgstr "{years} yıl"
+
+msgid "{months} months"
+msgstr "{months} ay"
+
+msgid "Opportunity sense: {hint} This sense may last about {remaining}."
+msgstr "Fırsat sezgisi: {hint} Bu sezginin yaklaşık {remaining} ömrü kaldı."
+
+msgid "effect_extra_opportunity_probability"
+msgstr "Fırsat İhtimali +{value}"
+
+msgid "effect_source_opportunity"
+msgstr "Fırsat"
+
+msgid ", keep current『{old_name}』"
+msgstr ", şu anki \"{old_name}\" kalsın"
+
+msgid "Abandon『{new_name}』"
+msgstr "\"{new_name}\" bırakılsın"
+
+# Option A
+msgid "{action} new {label}『{new_name}』"
+msgstr "yeni {label} \"{new_name}\" {action}"
+
+msgid "Mortal"
+msgstr "Ölümlü"
+
+# Option B
+msgid "Sell new {label}『{new_name}』for spirit stones, keep current status"
+msgstr ""
+"yeni {label} \"{new_name}\" ruh taşı karşılığı satılsın, her şey olduğu gibi"
+" kalsın"
+
+msgid "core_formation"
+msgstr "Altın Çekirdek"
+
+msgid "foundation_establishment"
+msgstr "Temel Kurma"
+
+msgid "nascent_soul"
+msgstr "Yeni Doğan Ruh"
+
+msgid "World not initialized"
+msgstr "Dünya henüz kurulmadı"
+
+msgid "Avatar not found"
+msgstr "Karakter bulunamadı"
+
+msgid "Objective set"
+msgstr "Hedef kondu"
+
+msgid "Objective cleared"
+msgstr "Hedef silindi"
+
+msgid "No user objective to clear"
+msgstr "Silinecek bir hedef yok"
+
+msgid "Invalid pic_id for avatar gender"
+msgstr "Seçilen portre bu karakterin cinsiyetine uymuyor"
+
+msgid "Avatar portrait updated"
+msgstr "Karakterin portresi değişti"
+
+msgid "Avatar deleted"
+msgstr "Karakter silindi"
+
+msgid "Finish the active roleplay before deleting this avatar"
+msgstr "Silmeden önce bu karakterin geçtiği rolü ya da konuşmayı bitir"
+
+msgid "Avatar adjustment applied"
+msgstr "Değişiklik uygulandı"
+
+msgid "Invalid pic_id for selected gender"
+msgstr "Seçilen portre seçilen cinsiyete uymuyor"
+
+msgid "Created avatar {avatar_name}"
+msgstr "Karakter oluşturuldu: {avatar_name}"
+
+msgid "Age {age} exceeds the maximum {max_age} for {realm}"
+msgstr "{age} yaş, {realm} için üst sınır olan {max_age} yaşı aşıyor"
+
+msgid "Phenomenon not found"
+msgstr "Gök olayı bulunamadı"
+
+msgid "Phenomenon set to {phenomenon_name}"
+msgstr "Yeni gök olayı: {phenomenon_name}"
+
+msgid "Invalid filename"
+msgstr "Geçersiz dosya adı"
+
+msgid "Game not initialized"
+msgstr "Oyun henüz kurulmadı"
+
+msgid "Invalid save name"
+msgstr "Geçersiz kayıt adı"
+
+msgid "Save failed"
+msgstr "Kaydedilemedi"
+
+msgid "Save deleted"
+msgstr "Kayıt silindi"
+
+msgid "File not found"
+msgstr "Dosya bulunamadı"
+
+msgid "Game loaded"
+msgstr "Oyun yüklendi"
+
+msgid "Load failed: {error}"
+msgstr "Yüklenemedi: {error}"
+
+msgid "Game reset to idle"
+msgstr "Oyun başa döndü"
+
+msgid "Game paused"
+msgstr "Oyun duraklatıldı"
+
+msgid "Game resumed"
+msgstr "Oyun devam ediyor"
+
+msgid "Race"
+msgstr "Irk"
+
+msgid "Race [{name}]"
+msgstr "Irk [{name}]"
+
+msgid "Race: {race}"
+msgstr "Irk: {race}"
+
+msgid "Race Behavior Priority"
+msgstr "Irkın Davranış Önceliği"
+
+msgid "Race Behavior Priority: {behavior}"
+msgstr "Irkın Davranış Önceliği: {behavior}"
+
+msgid "Yao cultivators cannot cultivate Confucian education."
+msgstr "Yao yetişimciler Konfüçyüsçü yoldan halkı eğitemez."
+
+msgid "Yao cultivators cannot serve as mortal officials."
+msgstr "Yao yetişimciler ölümlülerin sarayında memur olamaz."
+
+msgid "yao_backstory_constraint"
+msgstr ""
+"Yao geçmişi kuralı: bu karakterin ırkı {race}. Kökeni orman, dağ, bozkır, "
+"bataklık, mağara ya da ada gibi yabani yerlerden gelmeli. Kendi başına "
+"büyümüş, kendi türünün büyüklerince yetiştirilmiş, insan yetişimcilerin "
+"avından kurtulmuş ya da yabanda ruhsal bir fırsata rastlamış olabilir. Ona "
+"şehirde sıradan bir insan ailesi, ölümlülerin okulu ya da insan soyundan bir"
+" çocukluk yazma."
+
+msgid ""
+"{name}, Nickname: {nickname}, Race: {race}, Realm: {realm}, Relation: "
+"{relation}, Sect: {sect}, Alignment: {alignment}, Appearance: {appearance}, "
+"Goldfinger: {goldfinger}, Technique: {technique}, Weapon: {weapon}, "
+"Auxiliary: {aux}, HP: {hp}"
+msgstr ""
+"{name}, Lakap: {nickname}, Irk: {race}, Âlem: {realm}, İlişki: {relation}, "
+"Tarikat: {sect}, Taraf: {alignment}, Görünüş: {appearance}, Altın Parmak: "
+"{goldfinger}, Teknik: {technique}, Silah: {weapon}, Yardımcı: {aux}, Can: "
+"{hp}"
+
+msgid "apprentice"
+msgstr "Çırak"
+
+msgid "child"
+msgstr "Çocuk"
+
+msgid "enemy"
+msgstr "Düşman"
+
+msgid "friend"
+msgstr "Dost"
+
+msgid "kin"
+msgstr "Akraba"
+
+msgid "lovers"
+msgstr "Dao Eşi"
+
+msgid "master"
+msgstr "Usta"
+
+# Realm
+msgid "qi_refinement"
+msgstr "Qi Arıtma"
+
+msgid "grand_child"
+msgstr "Torun"
+
+msgid "grand_parent"
+msgstr "Büyük Ebeveyn"
+
+msgid "martial_grandchild"
+msgstr "Çırağının Çırağı"
+
+msgid "martial_grandmaster"
+msgstr "Ustasının Ustası"
+
+msgid "martial_sibling"
+msgstr "Tarikat Yoldaşı"
+
+# Relation
+msgid "parent"
+msgstr "Ebeveyn"
+
+msgid "numeric_relation_archenemy"
+msgstr "Nefret"
+
+msgid "numeric_relation_best_friend"
+msgstr "Yakın"
+
+msgid "numeric_relation_disliked"
+msgstr "Hoşnutsuz"
+
+msgid "numeric_relation_friend"
+msgstr "Dostça"
+
+msgid "numeric_relation_stranger"
+msgstr "Yabancı"
+
+msgid "relation_daughter"
+msgstr "Kız Evlat"
+
+# Relations
+msgid "relation_father"
+msgstr "Baba"
+
+msgid "relation_granddaughter"
+msgstr "Kız Torun"
+
+msgid "relation_grandfather"
+msgstr "Dede"
+
+msgid "relation_grandmother"
+msgstr "Büyükanne"
+
+msgid "relation_grandson"
+msgstr "Erkek Torun"
+
+msgid "relation_martial_older_brother"
+msgstr "Kıdemli Erkek Yoldaş"
+
+msgid "relation_martial_older_sister"
+msgstr "Kıdemli Kadın Yoldaş"
+
+msgid "relation_martial_younger_brother"
+msgstr "Kıdemsiz Erkek Yoldaş"
+
+msgid "relation_martial_younger_sister"
+msgstr "Kıdemsiz Kadın Yoldaş"
+
+msgid "relation_mother"
+msgstr "Anne"
+
+msgid "relation_older_brother"
+msgstr "Ağabey"
+
+msgid "relation_older_sister"
+msgstr "Abla"
+
+msgid "relation_rule_apprentice_add"
+msgstr ""
+"[Çırak] Usta ilişkisinin karşılığıdır, genellikle onunla birlikte "
+"kendiliğinden kurulur."
+
+msgid "relation_rule_apprentice_cancel"
+msgstr "[Ustalığa Erme ya da Bağı Koparma] Yukarıdakiyle aynı."
+
+msgid "relation_rule_cancel_title"
+msgstr "[İlişki Bitirme Kuralları]"
+
+msgid "relation_rule_enemy_add"
+msgstr ""
+"[Nefret] Gerçek bir zarar görülmüş olmalı (yaralama, hırsızlık, aşağılama). "
+"Tek bir ağır zarar ya da üst üste gelen küçük sürtüşmeler yeterlidir."
+
+msgid "relation_rule_enemy_cancel"
+msgstr ""
+"[Barışma] Bir taraf iyilikle yaklaşır ve kabul görür, birlikte ölüm kalım "
+"yaşanır ya da kin zamanla söner."
+
+msgid "relation_rule_establish_title"
+msgstr "[İlişki Kurma Kuralları]"
+
+msgid "relation_rule_friend_add"
+msgstr ""
+"[Dostça] Günlük hayattaki her dostça etkileşim (sohbet, çift yetişim, idman,"
+" iyileştirme gibi) ya da tek bir iyi niyet gösterisi yeterlidir. Ciddi bir "
+"çıkar çatışması olmamalı."
+
+msgid "relation_rule_friend_cancel"
+msgstr "[Kopma] Çıkar çatışması, ihanet ya da görüşmeye görüşmeye soğuma."
+
+msgid "relation_rule_lovers_add"
+msgstr ""
+"[Dao Eşi] Karşı cinsten olmalılar. Birbirlerini derinden anlayıp sevmeleri "
+"gerekir."
+
+msgid "relation_rule_lovers_cancel"
+msgstr "[Ayrılık] Kavga, duyguların tükenmesi, ağır ihanet."
+
+msgid "relation_rule_master_add"
+msgstr ""
+"[Usta] Âlemi çırağınkinden belirgin biçimde yüksek olmalı (örneğin Altın "
+"Çekirdek ile Qi Arıtma)."
+
+msgid "relation_rule_master_cancel"
+msgstr ""
+"[Kovma ya da İhanet] Çırak asidir ya da usta artık öğretecek durumda "
+"değildir."
+
+msgid "relation_rule_sworn_sibling_add"
+msgstr ""
+"[Kan Kardeşi] Kafa dengidirler, birlikte ölüm kalım ya da büyük olaylar "
+"yaşamışlardır."
+
+msgid "relation_rule_sworn_sibling_cancel"
+msgstr ""
+"[Bağı Koparma] Ağır ihanet ya da inançlar arasında uzlaşmaz, derin bir "
+"çatışma."
+
+# Separators
+msgid "relation_separator"
+msgstr "; "
+
+msgid "relation_son"
+msgstr "Erkek Evlat"
+
+msgid "relation_sworn_older_brother"
+msgstr "Kan Kardeşi Ağabey"
+
+msgid "relation_sworn_older_sister"
+msgstr "Kan Kardeşi Abla"
+
+msgid "relation_sworn_younger_brother"
+msgstr "Kan Kardeşi Erkek Kardeş"
+
+msgid "relation_sworn_younger_sister"
+msgstr "Kan Kardeşi Kız Kardeş"
+
+msgid "relation_younger_brother"
+msgstr "Erkek Kardeş"
+
+msgid "relation_younger_sister"
+msgstr "Kız Kardeş"
+
+msgid "No significant recent interactions."
+msgstr "Son zamanlarda aralarında önemli bir şey geçmedi."
+
+msgid "Current relations: {rel_desc}"
+msgstr "Şu anki ilişkileri: {rel_desc}"
+
+msgid "Because {reason}, {avatar_a} became {avatar_b}'s {relation}."
+msgstr ""
+"{avatar_a}, {avatar_b} için artık {relation} sayılıyor. Sebep: {reason}"
+
+msgid "Because {reason}, {avatar_a} is no longer {avatar_b}'s {relation}."
+msgstr ""
+"{avatar_a}, {avatar_b} için artık {relation} sayılmıyor. Sebep: {reason}"
+
+msgid "bond_label_lovers"
+msgstr "Dao eşi oldular"
+
+msgid "bond_label_sworn_siblings"
+msgstr "kan kardeşi oldular"
+
+msgid "bond_label_master_disciple"
+msgstr "usta ile çırak oldular"
+
+msgid "bond_label_major_relationship"
+msgstr "aralarında önemli bir bağ kuruldu"
+
+msgid "You learned that {subject_name} was killed by {killer_name}."
+msgstr "{killer_name}~in {subject_name}~i öldürdüğünü öğrendin."
+
+msgid "You learned that {subject_name} and {other_name} {bond_label}."
+msgstr ""
+"{subject_name} ile {other_name} hakkında bir haber aldın: {bond_label}."
+
+msgid "You learned that {subject_name} experienced a major event: {content}"
+msgstr ""
+"{subject_name}~in başından büyük bir olay geçtiğini öğrendin: {content}"
+
+msgid "You learned that {subject_name} experienced a major event."
+msgstr "{subject_name}~in başından büyük bir olay geçtiğini öğrendin."
+
+msgid "World is not initialized yet"
+msgstr "Dünya henüz kurulmadı"
+
+msgid "Target avatar does not exist"
+msgstr "Hedef karakter yok"
+
+msgid "{avatar_name} needs a new command"
+msgstr "{avatar_name} yeni bir komut bekliyor"
+
+msgid "World paused and waiting for your roleplay command."
+msgstr "Dünya durdu, rol komutunu bekliyor."
+
+msgid "There is already a pending roleplay request"
+msgstr "Zaten bekleyen bir rol isteği var"
+
+msgid "{avatar_name} needs to make a choice"
+msgstr "{avatar_name} bir seçim yapmalı"
+
+msgid ""
+"The other party falls silent for a moment and does not reply immediately."
+msgstr "Karşı taraf bir an susuyor, hemen cevap vermiyor."
+
+msgid "{target_avatar_name} pauses to think and responds to the topic."
+msgstr "{target_avatar_name} durup düşünüyor ve konuya karşılık veriyor."
+
+msgid ""
+"{avatar_name} and {target_avatar_name} talked for {turns} turns and both "
+"gained a new impression of the topic at hand."
+msgstr ""
+"{avatar_name} ile {target_avatar_name} karşılıklı {turns} kez konuştu, ikisi"
+" de konuya başka bir gözle bakar oldu."
+
+msgid "{avatar_name} is talking with {target_avatar_name}"
+msgstr "{avatar_name}, {target_avatar_name} ile konuşuyor"
+
+msgid ""
+"World paused and waiting for you to continue speaking as {avatar_name} with "
+"{target_avatar_name}."
+msgstr ""
+"Dünya durdu. {avatar_name} olarak {target_avatar_name} ile konuşmayı "
+"sürdürmeni bekliyor."
+
+msgid "There is already another avatar under roleplay control"
+msgstr "Şu an canlandırılan başka bir karakter var"
+
+msgid "Roleplay target does not match"
+msgstr "Rol hedefi uyuşmuyor"
+
+msgid "The current request is not waiting for a roleplay command"
+msgstr "Şu anki istek bir rol komutu beklemiyor"
+
+msgid "Roleplay request does not exist or has expired"
+msgstr "Rol isteği yok ya da süresi dolmuş"
+
+msgid "Please enter a roleplay command"
+msgstr "Bir rol komutu yaz"
+
+msgid "Failed to generate a valid action plan from this command"
+msgstr "Bu komuttan geçerli bir eylem planı çıkarılamadı"
+
+msgid "Roleplay command submitted"
+msgstr "Rol komutu gönderildi"
+
+msgid "The current request is not waiting for a roleplay choice"
+msgstr "Şu anki istek bir seçim beklemiyor"
+
+msgid "Roleplay choice state is invalid, please trigger it again"
+msgstr "Seçim durumu geçersiz, yeniden başlat"
+
+msgid "This roleplay choice has already been handled"
+msgstr "Bu seçim zaten yapıldı"
+
+msgid "Roleplay choice submitted"
+msgstr "Seçim gönderildi"
+
+msgid "The current request is not in a roleplay conversation"
+msgstr "Şu anki istek bir rol konuşması değil"
+
+msgid "Roleplay conversation request does not exist or has expired"
+msgstr "Konuşma isteği yok ya da süresi dolmuş"
+
+msgid "Roleplay conversation session does not exist or has expired"
+msgstr "Konuşma oturumu yok ya da süresi dolmuş"
+
+msgid "Please enter dialogue content"
+msgstr "Söyleyeceğini yaz"
+
+msgid "Conversation updated"
+msgstr "Konuşma güncellendi"
+
+msgid "Conversation ended"
+msgstr "Konuşma bitti"
+
+# Root Element
+msgid "gold_element"
+msgstr "Metal"
+
+msgid "root_dark"
+msgstr "Karanlık Kök"
+
+msgid "root_earth"
+msgstr "Toprak Kök"
+
+msgid "root_fire"
+msgstr "Ateş Kök"
+
+# Root Keys
+msgid "root_gold"
+msgstr "Metal Kök"
+
+msgid "root_heaven"
+msgstr "Göksel Kök"
+
+msgid "root_ice"
+msgstr "Buz Kök"
+
+msgid "root_thunder"
+msgstr "Yıldırım Kök"
+
+msgid "root_water"
+msgstr "Su Kök"
+
+msgid "root_wind"
+msgstr "Rüzgâr Kök"
+
+msgid "root_wood"
+msgstr "Ağaç Kök"
+
+msgid "water_element"
+msgstr "Su"
+
+msgid "wood_element"
+msgstr "Ağaç"
+
+msgid ""
+"(Orthodoxy: {orthodoxy}, Alignment: {alignment}, Style: {style}, "
+"Headquarters: {hq_name}){effect}"
+msgstr ""
+"(Öğreti: {orthodoxy}, Taraf: {alignment}, Tarz: {style}, Merkez: "
+"{hq_name}){effect}"
+
+# Scene Setting
+msgid ""
+"Event Type: Mysterious Auction\n"
+"Scene Setting: The auction takes place in a mysterious space, hosted by a mysterious figure with an unfathomable aura."
+msgstr ""
+"Olay Türü: Gizemli Müzayede\n"
+"Sahne: Müzayede gizemli bir mekânda kurulur. Başında yüzü seçilmeyen, gücünün derinliği ölçülemeyen gizemli biri vardır."
+
+msgid "SECT_10_STYLE"
+msgstr ""
+"Zarafetinin altında derin hesaplar yatar. Durumu sözle ve ezgiyle yönetmeyi "
+"sever, öldürürken bile üstüne duman kokusu sinmez."
+
+msgid "SECT_11_STYLE"
+msgstr ""
+"Titiz ve ince eleyip sık dokuyandır, teknikte en üstünü arar. Dövüşte "
+"sonradan devreye giren dizilimlerle rakibi tersine çevirir, adım adım "
+"ilerler."
+
+msgid "SECT_12_RANK_ELDER"
+msgstr "Köşk Kıdemlisi"
+
+msgid "SECT_12_RANK_INNER"
+msgstr "Buyruk Sahibi"
+
+msgid "SECT_12_RANK_OUTER"
+msgstr "Gece Bekçisi"
+
+msgid "SECT_12_RANK_PATRIARCH"
+msgstr "Şehir Beyi"
+
+msgid "SECT_12_STYLE"
+msgstr ""
+"Dayanıklı ve inatçıdır, zorlukta güçlenir. Açık sözlü, dürüst ama uzak "
+"görüşlüdür, kendi insanını canı pahasına korur."
+
+msgid "SECT_13_STYLE"
+msgstr ""
+"İlkelerine bağlıdır, adaleti üstün tutar. Şeytan avında öndedir, "
+"eğilmektense kırılmayı yeğler."
+
+msgid "SECT_14_STYLE"
+msgstr ""
+"Güçlü olan haklıdır, canının istediğini yapar. Mutlak güce ve kıyıma tapar, "
+"bütün canlıları yem görür."
+
+msgid "SECT_1_STYLE"
+msgstr ""
+"Aklı berrak, nefsi terbiyelidir, sözü özü birdir. Kılıca da gönle de değer "
+"verir, kendi özünü tanımayı öne koyar."
+
+msgid "SECT_2_RANK_ELDER"
+msgstr "Onursal Kıdemli"
+
+msgid "SECT_2_RANK_INNER"
+msgstr "Canavar Terbiyecisi"
+
+msgid "SECT_2_RANK_OUTER"
+msgstr "Maiyet"
+
+msgid "SECT_2_RANK_PATRIARCH"
+msgstr "Vadi Beyi"
+
+msgid "SECT_2_STYLE"
+msgstr ""
+"Sözünü sakınmaz, güce ve yiğitliğe değer verir, avı ve göğüs göğüse dövüşü "
+"yüceltir."
+
+msgid "SECT_3_RANK_ELDER"
+msgstr "Ayna Taşıyıcısı"
+
+msgid "SECT_3_RANK_INNER"
+msgstr "Vâris"
+
+msgid "SECT_3_RANK_OUTER"
+msgstr "Ayna Hizmetlisi"
+
+msgid "SECT_3_RANK_PATRIARCH"
+msgstr "Ayna Efendisi"
+
+msgid "SECT_3_STYLE"
+msgstr ""
+"Sakin ve inceliklidir. Sertliği yumuşaklıkla yener, rakibin gücünü ödünç "
+"alıp ona karşı kullanır."
+
+msgid "SECT_4_RANK_ELDER"
+msgstr "Yargıç"
+
+msgid "SECT_4_RANK_INNER"
+msgstr "Ecel Elçisi"
+
+msgid "SECT_4_RANK_OUTER"
+msgstr "Hayalet Asker"
+
+msgid "SECT_4_RANK_PATRIARCH"
+msgstr "Salon Efendisi"
+
+msgid "SECT_4_STYLE"
+msgstr ""
+"Sözü soğuk ve duygusuzdur. Karmaya saygı duyar ama kıyımdan çekinmez, işin "
+"çabuk bitmesine ve sonuca bakar."
+
+msgid "SECT_5_RANK_ELDER"
+msgstr "Ceza Elçisi"
+
+msgid "SECT_5_RANK_INNER"
+msgstr "Gölge Suikastçısı"
+
+msgid "SECT_5_RANK_OUTER"
+msgstr "Gözcü"
+
+msgid "SECT_5_RANK_PATRIARCH"
+msgstr "Kule Beyi"
+
+msgid "SECT_5_STYLE"
+msgstr ""
+"Arzularıyla ve bedelleriyle açıkça yüzleşir, karanlıktan korkmaz, saldırıda "
+"ustadır."
+
+msgid "SECT_6_RANK_ELDER"
+msgstr "Koruyucu"
+
+msgid "SECT_6_RANK_INNER"
+msgstr "Büyüleyici Peri"
+
+msgid "SECT_6_RANK_OUTER"
+msgstr "Hizmetli Çocuk"
+
+msgid "SECT_6_RANK_PATRIARCH"
+msgstr "Saray Efendisi"
+
+msgid "SECT_6_STYLE"
+msgstr ""
+"Tatlı dillidir, arzularla ve durumlarla oynamayı iyi bilir, sertliği "
+"yumuşaklıkla yener."
+
+msgid "SECT_7_RANK_ELDER"
+msgstr "Baş Keşiş"
+
+msgid "SECT_7_RANK_INNER"
+msgstr "Gezgin Keşiş"
+
+msgid "SECT_7_RANK_OUTER"
+msgstr "Dünyevi Mürit"
+
+msgid "SECT_7_RANK_PATRIARCH"
+msgstr "Başrahip"
+
+msgid "SECT_7_STYLE"
+msgstr ""
+"Ağırbaşlı ve sağlamdır. Ruhları yatıştırır, kötülüğü bastırır, az konuşur "
+"ama kararlıdır."
+
+msgid "SECT_8_RANK_ELDER"
+msgstr "Koruyucu"
+
+msgid "SECT_8_RANK_INNER"
+msgstr "Gölge Muhafız"
+
+msgid "SECT_8_RANK_OUTER"
+msgstr "Gözcü"
+
+msgid "SECT_8_RANK_PATRIARCH"
+msgstr "Tarikat Efendisi"
+
+msgid "SECT_8_STYLE"
+msgstr ""
+"Gizli iş görür, çabuk karar verir. Adına değil sonuca bakar, sinsice "
+"yaklaşıp ansızın vurmakta ustadır."
+
+msgid "SECT_9_RANK_ELDER"
+msgstr "Baş Onursal Kıdemli"
+
+msgid "SECT_9_RANK_INNER"
+msgstr "Kâhya"
+
+msgid "SECT_9_RANK_OUTER"
+msgstr "Çırak"
+
+msgid "SECT_9_RANK_PATRIARCH"
+msgstr "Şehir Beyi"
+
+msgid "SECT_9_STYLE"
+msgstr ""
+"Gerçekçi ve açıkgözdür. Ticarete ve itibara değer verir, kuralı ve düzeni "
+"korur."
+
+msgid "elder"
+msgstr "Kıdemli"
+
+msgid "inner_disciple"
+msgstr "İç Mürit"
+
+msgid "outer_disciple"
+msgstr "Dış Mürit"
+
+msgid "World lore and history"
+msgstr "Dünya düzeni ve tarihi"
+
+msgid ""
+"\n"
+"(Selecting {replace} will sell old {label})"
+msgstr ""
+"\n"
+"({replace} seçilirse eski {label} satılır)"
+
+# Sect Rank
+msgid "patriarch"
+msgstr "Tarikat Lideri"
+
+msgid "phenomenon_change"
+msgstr ""
+"Eski gök olayı dağıldı ({old_name}), gökte yeni bir işaret belirdi! "
+"{new_name}: {new_desc}."
+
+msgid "world_creation_phenomenon"
+msgstr "Dünya doğdu, gökte bir işaret belirdi! {name}: {desc}."
+
+msgid ""
+"{avatar_name} deliberated and redefined their long-term objective: "
+"{objective}"
+msgstr ""
+"{avatar_name} uzun uzun düşünüp uzun vadeli hedefini değiştirdi: {objective}"
+
+msgid "{avatar_name} determined their long-term objective: {objective}"
+msgstr "{avatar_name} uzun vadeli hedefini belirledi: {objective}"
+
+# Sect System - Sects
+msgid "Base effect"
+msgstr "Temel etki"
+
+msgid "Sect random event"
+msgstr "Rastgele tarikat olayı"
+
+msgid "Temporary effect"
+msgstr "Geçici etki"
+
+msgid "{sect_name} (Alignment: {alignment}, Headquarters: {hq_name})"
+msgstr "{sect_name} (Taraf: {alignment}, Merkez: {hq_name})"
+
+msgid ""
+"{sect_name} (Alignment: {alignment}, Style: {style}, Headquarters: "
+"{hq_name}){effect}"
+msgstr ""
+"{sect_name} (Taraf: {alignment}, Tarz: {style}, Merkez: {hq_name}){effect}"
+
+msgid ""
+"{sect_name} (Orthodoxy: {orthodoxy}, Alignment: {alignment}, Headquarters: "
+"{hq_name})"
+msgstr ""
+"{sect_name} (Öğreti: {orthodoxy}, Taraf: {alignment}, Merkez: {hq_name})"
+
+msgid ""
+"{sect_name} (Orthodoxy: {orthodoxy}, Alignment: {alignment}, Style: {style},"
+" Headquarters: {hq_name}){effect}"
+msgstr ""
+"{sect_name} (Öğreti: {orthodoxy}, Taraf: {alignment}, Tarz: {style}, Merkez:"
+" {hq_name}){effect}"
+
+msgid ""
+"Our sect has settled its priorities for the coming years; next we should "
+"guard our rules and foundations, recruit talent with care, reward and punish"
+" fairly, and expand our momentum through steady progress."
+msgstr ""
+"Tarikatımız önündeki yıllarda neyi tutup neyi bırakacağını belirledi. Bundan"
+" sonra kurallarımızı ve temelimizi korumalı, yeteneğe göre adam almalı, "
+"ödülü ve cezayı hakça vermeli, sağlam adımlarla büyümeliyiz."
+
+msgid "There is currently no celestial phenomenon."
+msgstr "Şu an bir gök olayı yok."
+
+msgid "A celestial phenomenon is present, but its description is missing."
+msgstr "Bir gök olayı var ama açıklaması eksik."
+
+msgid "New disciples must abide by the sect rules."
+msgstr "Yeni müritler tarikat kurallarına uymalıdır."
+
+msgid "{sect_name} has extended a recruitment invitation to you."
+msgstr "{sect_name} seni tarikata davet ediyor."
+
+msgid "Sect overview: {sect_info}"
+msgstr "Tarikat hakkında: {sect_info}"
+
+msgid "Sect rules: {rule_desc}"
+msgstr "Tarikat kuralları: {rule_desc}"
+
+msgid "If you accept, you will become a disciple of this sect."
+msgstr "Kabul edersen bu tarikatın müridi olursun."
+
+msgid "Accept invitation"
+msgstr "Daveti kabul et"
+
+msgid "Join {sect_name} and become one of its disciples."
+msgstr "{sect_name} müridi ol."
+
+msgid "Decline invitation"
+msgstr "Daveti geri çevir"
+
+msgid "Remain an independent cultivator."
+msgstr "Bağımsız bir yetişimci olarak kal."
+
+msgid "{avatar_name} accepted {sect_name}'s invitation."
+msgstr "{avatar_name} daveti kabul etti: {sect_name}."
+
+msgid "{avatar_name} declined {sect_name}'s invitation."
+msgstr "{avatar_name} daveti geri çevirdi: {sect_name}."
+
+msgid ""
+"{sect_name} declared war on {target_name}; from this point on, the two sects"
+" are at war."
+msgstr ""
+"{sect_name} savaş ilan etti. Hedef: {target_name}. İki tarikat artık "
+"savaşta."
+
+msgid ""
+"{sect_name} made peace with {target_name}, and the state of war between them"
+" came to an end."
+msgstr "{sect_name} ile {target_name} barıştı, aralarındaki savaş sona erdi."
+
+msgid ""
+"{sect_name} spent {cost} spirit stones to recruit {avatar_name}; "
+"{avatar_name} officially became a disciple of the sect."
+msgstr ""
+"{sect_name} {cost} ruh taşı harcayıp {avatar_name}~i saflarına kattı. "
+"{avatar_name} artık tarikatın müridi."
+
+msgid ""
+"{sect_name} judged that {avatar_name} had gravely violated the sect rules "
+"and expelled them from the sect."
+msgstr ""
+"{sect_name}, {avatar_name}~in tarikat kurallarını ağır biçimde çiğnediğine "
+"karar verdi ve onu tarikattan kovdu."
+
+msgid ""
+"{sect_name} bestowed the technique \"{technique_name}\" upon {avatar_name}."
+msgstr "{sect_name}, {avatar_name}~e bir teknik bağışladı: \"{technique_name}\"."
+
+msgid ""
+"{sect_name} granted {amount} spirit stones to {avatar_name} in support of "
+"their cultivation."
+msgstr ""
+"{sect_name}, {avatar_name}~e yetişimine destek olsun diye {amount} ruh taşı "
+"verdi."
+
+msgid "recruited {count} rogue cultivators"
+msgstr "{count} gezgin yetişimci alındı"
+
+msgid "declared war {count} times"
+msgstr "{count} kez savaş ilan edildi"
+
+msgid "made peace {count} times"
+msgstr "{count} kez barış yapıldı"
+
+msgid "expelled {count} members"
+msgstr "{count} üye kovuldu"
+
+msgid "bestowed techniques {count} times"
+msgstr "{count} kez teknik bağışlandı"
+
+msgid "granted spirit-stone support {count} times"
+msgstr "{count} kez ruh taşı desteği verildi"
+
+msgid ""
+"{sect_name} focused this round of sect decisions on consolidation and "
+"observation, with no major adjustments made."
+msgstr ""
+"{sect_name} bu dönem durumu korumayı ve gözlemlemeyi seçti, büyük bir "
+"değişiklik yapmadı."
+
+msgid "{sect_name} this round of sect decisions:"
+msgstr "{sect_name} bu dönemin kararlarını aldı:"
+
+msgid ""
+"Every successful recruit immediately costs {recruit_cost} spirit stones and "
+"increases future yearly member upkeep."
+msgstr ""
+"Tarikata alınan her kişi hemen {recruit_cost} ruh taşına mal olur ve sonraki"
+" yıllarda üye giderini artırır."
+
+msgid "Each support action always costs {support_amount} spirit stones."
+msgstr "Her destek hep {support_amount} ruh taşına mal olur."
+
+msgid ""
+"Granting techniques does not directly spend spirit stones, but it consumes "
+"sect inheritance resources; frequent rewards reduce the value and rarity of "
+"the sect's scripture collection."
+msgstr ""
+"Teknik bağışlamak doğrudan ruh taşı harcamaz ama tarikatın mirasını tüketir."
+" Sık sık bağışlanırsa tarikat arşivinin değeri ve nadirliği düşer."
+
+msgid "[{month_stamp}] {content}"
+msgstr "[{month_stamp}] {content}"
+
+msgid ""
+"Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name}"
+" improved (+{value_int} for {duration_months} months)."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} ile {sect_b_name} arasındaki "
+"ilişki düzeldi ({duration_months} ay boyunca +{value_int})."
+
+msgid ""
+"Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name}"
+" worsened (-{value_int} for {duration_months} months)."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} ile {sect_b_name} arasındaki "
+"ilişki bozuldu ({duration_months} ay boyunca -{value_int})."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} gained +{value_int} magic stones."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} +{value_int} ruh taşı kazandı."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} lost -{value_int} magic stones."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} -{value_int} ruh taşı kaybetti."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} gained +{value} extra income per "
+"tile for {duration_months} months."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} {duration_months} ay boyunca kare "
+"başına +{value} ek gelir kazandı."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} suffered -{value} income per tile "
+"for {duration_months} months."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} {duration_months} ay boyunca kare "
+"başına -{value} gelir kaybına uğradı."
+
+msgid "comma_separator"
+msgstr ", "
+
+msgid "earth_element"
+msgstr "Toprak"
+
+msgid "element_separator"
+msgstr ", "
+
+msgid "fire_element"
+msgstr "Ateş"
+
+msgid "material_separator"
+msgstr ", "
+
+msgid "semicolon_separator"
+msgstr "; "
+
+msgid "sibling"
+msgstr "Kardeş"
+
+msgid "sworn_sibling"
+msgstr "Kan Kardeşi"
+
+msgid "(Choosing to replace will sell the old {label})"
+msgstr "(Değiştirmeyi seçersen eski {label} satılır)"
+
+msgid ", keep current '{old_name}'"
+msgstr ", şu anki \"{old_name}\" kalsın"
+
+msgid ", replace old {label} '{old_name}'"
+msgstr ", eski {label} \"{old_name}\" ile değiştirilsin"
+
+msgid ", sell old {label} '{old_name}'"
+msgstr ", eski {label} \"{old_name}\" satılsın"
+
+# Simulator & Event Translations
+msgid ""
+"{avatar_name} passed by {region_name}, found it ownerless, and occupied it."
+msgstr ""
+"{avatar_name} yoldan geçerken sahipsiz bir yer buldu ve oraya yerleşti: "
+"{region_name}."
+
+msgid ""
+"{dynasty_title} has enthroned a new ruler, and {emperor_name} ascends as "
+"emperor."
+msgstr ""
+"{dynasty_title} tahtında yeni bir hükümdar var: {emperor_name} imparator "
+"oldu."
+
+msgid ""
+"Emperor {emperor_name} of {dynasty_title} has passed away at the age of "
+"{age}."
+msgstr ""
+"{dynasty_title} İmparatoru {emperor_name}, {age} yaşında hayata gözlerini "
+"yumdu."
+
+msgid ""
+"A new emperor ascends in {dynasty_title}: {emperor_name} inherits the "
+"throne."
+msgstr "{dynasty_title} tahtına yeni imparator geçti: {emperor_name}."
+
+msgid ""
+"{avatar} neglected governance for too long, losing court reputation and "
+"falling from {old_rank} to {new_rank}."
+msgstr ""
+"{avatar} görevini uzun süre ihmal etti, saray itibarı düştü ve makamı "
+"geriledi: {old_rank} → {new_rank}."
+
+# Single choice - context and options
+msgid ""
+"Current situation: {context}\n"
+"\n"
+"{choices}"
+msgstr ""
+"Durum: {context}\n"
+"\n"
+"{choices}"
+
+msgid "Current {label}: {info}"
+msgstr "Şu anki {label}: {info}"
+
+msgid "Discard '{new_name}'"
+msgstr "\"{new_name}\" atılsın"
+
+msgid "Equip new {label} '{new_name}'"
+msgstr "Yeni {label} \"{new_name}\" kuşanılsın"
+
+msgid "New {label}: {info}"
+msgstr "Yeni {label}: {info}"
+
+msgid "Sell new {label} '{new_name}' for spirit stones, keep current"
+msgstr "Yeni {label} \"{new_name}\" ruh taşı karşılığı satılsın, elindeki kalsın"
+
+# SingleChoice System - Item Decisions
+msgid "Accept new item"
+msgstr "Yeni eşyayı al"
+
+msgid "Reject new item"
+msgstr "Yeni eşyayı alma"
+
+msgid "Automatically accept the new item."
+msgstr "Yeni eşya kendiliğinden alınır."
+
+# Decision Interface
+msgid ""
+"【Current Situation】: {context}\n"
+"\n"
+"{choices}"
+msgstr ""
+"【Durum】: {context}\n"
+"\n"
+"{choices}"
+
+msgid ""
+"Competition: In the auction for {item_name}, {winner_name} outbid "
+"{runner_up_name} (bid: {bid})."
+msgstr ""
+"Çekişme: {item_name} müzayedesinde {winner_name}, {runner_up_name}~i geride "
+"bıraktı (rakibin teklifi: {bid})."
+
+# Stage
+msgid "early_stage"
+msgstr "Erken Evre"
+
+msgid "late_stage"
+msgstr "Geç Evre"
+
+msgid "middle_stage"
+msgstr "Orta Evre"
+
+msgid ""
+"Bold and open: Grand words, majestic momentum, informal, expressing feelings"
+" directly."
+msgstr ""
+"Gür ve açık: Büyük sözler, coşkun bir akış, teklifsiz bir dil, duyguları "
+"dosdoğru söyleme."
+
+msgid ""
+"Buddhist emptiness: Insights of impermanence and emptiness interwoven, light"
+" and not mysterious."
+msgstr ""
+"Budist boşluk: Geçicilik ve boşluk sezgisi metne siner, hafif kalır, "
+"anlaşılmaz olmaz."
+
+msgid ""
+"Chronicle style: Like a historian's record, orderly events, few adjectives."
+msgstr "Vakayiname: Bir tarihçinin kaydı gibi, olaylar sırayla, sıfat az."
+
+msgid ""
+"Cold and concise: Mainly short sentences, every word counts, like metal "
+"striking stone, no extra emotional rendering."
+msgstr ""
+"Soğuk ve kısa: Çoğu kısa cümle, her sözün ağırlığı var, taşa vuran demir "
+"gibi, fazladan duygu yok."
+
+# Story Generation Text
+msgid "Deal: {winner_name} acquired {item_name} for {price} spirit stones."
+msgstr "Satış: {winner_name} {price} ruh taşına şunu aldı: {item_name}."
+
+msgid ""
+"Elegant scholarly: Scholarly atmosphere, slight touch of citations, without "
+"showing off."
+msgstr ""
+"Zarif ve bilgece: Okumuş bir hava, yer yer hafif bir alıntı, gösterişsiz."
+
+msgid ""
+"Emotion in scenery: Expressing emotion through scenery, blending feelings "
+"with the setting."
+msgstr "Manzarada duygu: Duyguyu manzarayla anlat, içi dışla kaynaştır."
+
+msgid ""
+"Fine line drawing: No decoration, capturing subtle movements and expressions"
+" to convey spirit, real and delicate."
+msgstr ""
+"İnce çizgi: Süs yok, küçük hareketleri ve yüz ifadelerini yakalayıp ruhu "
+"ver, gerçek ve incelikli."
+
+msgid ""
+"Folk storytelling: Like a storyteller's tone but in written language, fast-"
+"paced, vivid and interesting."
+msgstr "Halk hikâyesi: Meddah ağzı ama yazı dilinde, hızlı, canlı, eğlenceli."
+
+msgid ""
+"Freehand ancient style: Focus on imagery and metaphor, concise, avoiding "
+"obscure archaic language."
+msgstr ""
+"Eski usul serbest fırça: İmgeye ve benzetmeye dayan, kısa tut, anlaşılmaz "
+"eski sözlerden kaçın."
+
+msgid ""
+"Gorgeous and bizarre: Heavy sensory description, ornate and seductive "
+"language, emphasizing the strangeness of light and color."
+msgstr ""
+"Görkemli ve tuhaf: Duyulara seslenen yoğun anlatım, süslü ve baştan çıkarıcı"
+" bir dil, ışığın ve rengin tuhaflığı."
+
+msgid "Item: {item_name}, Description: {description}"
+msgstr "Eşya: {item_name}, Açıklama: {description}"
+
+msgid ""
+"Marketplace life: Grounded writing, using colloquialisms, simple and "
+"natural, without pretension."
+msgstr ""
+"Çarşı pazar: Ayağı yere basan bir dil, günlük deyişler, sade, doğal, "
+"yapmacıksız."
+
+msgid ""
+"Personification of scenery: Slight personification of scenery, embedding "
+"aspirations in the view, not overused."
+msgstr ""
+"Kişileşen manzara: Manzaraya hafif bir kişilik ver, özlemleri görüntüye "
+"yerleştir, abartma."
+
+msgid ""
+"Philosophical fable: Asking questions through events, containing one or two "
+"punchlines, without preaching."
+msgstr ""
+"Düşündüren kıssa: Olaylar üzerinden soru sordur, bir iki vurucu söz koy, "
+"öğüt verme."
+
+# Story Styles
+msgid "story_style.plain_narration"
+msgstr ""
+"Düz anlatım: Ölçülü bir dil, çok az süs, olayları kenardan izleyip kaydeder "
+"gibi."
+
+msgid "story_style.emotion_in_scenery"
+msgstr ""
+"Manzarada duygu: Duyguyu manzara ve mekân taşısın, içteki duygu sahneye "
+"karışsın."
+
+msgid "story_style.freehand_ancient"
+msgstr ""
+"Eski usul serbest fırça: İmgeye ve benzetmeye dayan, kısa tut, anlaşılmaz "
+"eski sözlerden kaçın."
+
+msgid "story_style.marketplace_life"
+msgstr ""
+"Çarşı pazar: Ayağı yere basan, günlük, sade ve doğal bir dil, yapmacıksız."
+
+msgid "story_style.poetic_lyricism"
+msgstr ""
+"Şiirli anlatım: Kısa cümleler, ara sıra koşut söyleyiş. Göndermeyi az "
+"kullan, süse boğma."
+
+msgid "story_style.philosophical_fable"
+msgstr ""
+"Düşündüren kıssa: Olaylar bir soru uyandırsın ya da bir iki keskin söz "
+"söyletsin, öğüt verme."
+
+msgid "story_style.chronicle"
+msgstr ""
+"Vakayiname: Olayları bir tarihçi gibi açık bir sırayla anlat, sıfatı az "
+"kullan."
+
+msgid "story_style.personified_scenery"
+msgstr ""
+"Kişileşen manzara: Manzaraya hafif bir kişilik ver, özlemleri görüntüye "
+"yerleştir, abartma."
+
+msgid "story_style.taoist_nature"
+msgstr ""
+"Daocu doğallık: Anlaşılır Daocu sözlerle metni hafifçe renklendir ve sonunda"
+" tek bir düşünceye bağla."
+
+msgid "story_style.buddhist_emptiness"
+msgstr ""
+"Budist boşluk: Geçiciliği ve boşluğu metne hafifçe sindir, anlaşılmaz hâle "
+"getirme."
+
+msgid "story_style.folk_storytelling"
+msgstr ""
+"Halk hikâyesi: Canlı bir meddahın yazıya dökülmüş sesiyle anlat, hızlı ve "
+"eğlenceli olsun."
+
+msgid "story_style.elegant_scholarly"
+msgstr ""
+"Zarif ve bilgece: Okumuş bir hava, yer yer hafif bir alıntı, hiç gösteriş "
+"yok."
+
+msgid "story_style.bold_and_open"
+msgstr ""
+"Gür ve açık: Geniş sözler, coşkun bir akış, duyguları sakınmadan dosdoğru "
+"söyleme."
+
+msgid "story_style.gorgeous_and_bizarre"
+msgstr ""
+"Görkemli ve tuhaf: Duyulara yüklen, süslü ve baştan çıkarıcı bir dil kullan,"
+" ışık ve renk tuhaf olsun."
+
+msgid "story_style.cold_and_concise"
+msgstr ""
+"Soğuk ve kısa: Kısa cümle kur, her sözün taşa vuran demir gibi ağırlığı "
+"olsun, fazladan duygu koyma."
+
+msgid "story_style.fine_line_drawing"
+msgstr ""
+"İnce çizgi: Süs ekleme, küçük hareketleri ve yüz ifadelerini yakala, ruh bu "
+"ayrıntılardan çıksın."
+
+# Technique System - Techniques
+msgid " Effect: {effect_desc}"
+msgstr " Etki: {effect_desc}"
+
+msgid "Cave Dwelling"
+msgstr "İnziva Mağarası"
+
+msgid "City Region"
+msgstr "Şehir"
+
+msgid "Normal Region"
+msgstr "Sıradan Bölge"
+
+msgid "Ruins"
+msgstr "Harabe"
+
+msgid "dark_attribute"
+msgstr "Karanlık"
+
+msgid "earth_attribute"
+msgstr "Toprak"
+
+msgid "evil_attribute"
+msgstr "Şer"
+
+msgid "fire_attribute"
+msgstr "Ateş"
+
+# Technique Attribute
+msgid "gold_attribute"
+msgstr "Metal"
+
+msgid "ice_attribute"
+msgstr "Buz"
+
+# Technique Grade
+msgid "lower_grade"
+msgstr "Alt Derece"
+
+msgid "middle_grade"
+msgstr "Orta Derece"
+
+msgid "thunder_attribute"
+msgstr "Yıldırım"
+
+msgid "upper_grade"
+msgstr "Üst Derece"
+
+msgid "water_attribute"
+msgstr "Su"
+
+msgid "wind_attribute"
+msgstr "Rüzgâr"
+
+msgid "wood_attribute"
+msgstr "Ağaç"
+
+msgid "World Martial Arts Tournament is in progress..."
+msgstr "Dünya Dövüş Turnuvası sürüyor..."
+
+msgid "tournament_start_heaven"
+msgstr "Gök Listesi turnuvası başladı! Katılanlar: {participants}."
+
+msgid "tournament_start_earth"
+msgstr "Yer Listesi turnuvası başladı! Katılanlar: {participants}."
+
+msgid "tournament_start_human"
+msgstr "İnsan Listesi turnuvası başladı! Katılanlar: {participants}."
+
+msgid "tournament_battle_result"
+msgstr "Turnuva maçında {winner}, {loser}~i yendi."
+
+msgid "tournament_end_heaven"
+msgstr "Gök Listesi turnuvası bitti. Birinci: {winner}."
+
+msgid "tournament_end_earth"
+msgstr "Yer Listesi turnuvası bitti. Birinci: {winner}."
+
+msgid "tournament_end_human"
+msgstr "İnsan Listesi turnuvası bitti. Birinci: {winner}."
+
+msgid "effect_tournament_heaven_first"
+msgstr "Gök Birincisi (Yetişim ve Beden Sertleştirme +%50, Aydınlanma +%10)"
+
+msgid "effect_tournament_earth_first"
+msgstr "Yer Birincisi (Yetişim ve Beden Sertleştirme +%50, Aydınlanma +%10)"
+
+msgid "effect_tournament_human_first"
+msgstr "İnsan Birincisi (Yetişim ve Beden Sertleştirme +%50, Aydınlanma +%10)"
+
+msgid ""
+"Event Type: World Martial Arts Tournament\n"
+"Scene Setting: The tournament is held to determine the strongest cultivators of the realm."
+msgstr ""
+"Olay Türü: Dünya Dövüş Turnuvası\n"
+"Sahne: Her âlemin en güçlüsünü belirlemek için düzenlenen görkemli bir dövüş şöleni. Bütün gözler orada, heyecan dorukta."
+
+msgid ""
+"\n"
+"【Tournament Information】\n"
+msgstr ""
+"\n"
+"【Turnuva Bilgisi】\n"
+
+msgid "List: {list_name}\n"
+msgstr "Liste: {list_name}\n"
+
+msgid "Winner: {winner}\n"
+msgstr "Birinci: {winner}\n"
+
+msgid ""
+"\n"
+"【Finalists Information】\n"
+msgstr ""
+"\n"
+"【Finalistler】\n"
+
+msgid "tournament_story_prompt"
+msgstr ""
+"Yukarıdaki turnuva sonucuna dayanarak canlı bir hikâye yaz (yaklaşık 300-400"
+" kelime). İki finalistin kıyasıya dövüşünü, silahlarının ve hazinelerinin "
+"çarpışmasını, kazananın heybetini ve kalabalığın tepkisini anlat. Yetişim "
+"dünyasına yakışan bir dil kullan. Yalnızca düz metin yaz, markdown kullanma."
+
+msgid "Final Match: {winner} vs {loser}\n"
+msgstr "Final Maçı: {winner} ile {loser}\n"
+
+msgid "tournament_cancelled_due_to_insufficient_participants"
+msgstr "Dünya Dövüş Turnuvası, yeterli katılım olmadığı için iptal edildi."
+
+msgid "tournament_heaven"
+msgstr "Gök Listesi Birincisi"
+
+msgid "tournament_earth"
+msgstr "Yer Listesi Birincisi"
+
+msgid "tournament_human"
+msgstr "İnsan Listesi Birincisi"
+
+msgid "take_treasure_action_name"
+msgstr "Hazine Alma"
+
+msgid "take_treasure_description"
+msgstr ""
+"Bulunduğun yerde keşfedilmiş bir hazineyi almayı dene. Başarırsan silahını "
+"ya da yardımcı ekipmanını onunla değiştirebilirsin."
+
+msgid "take_treasure_requirements"
+msgstr "Keşfedilmiş bir hazinenin başında olmalı."
+
+msgid "Cannot resolve treasure: {poi}"
+msgstr "Hazine bulunamadı: {poi}"
+
+msgid "Treasure has faded away"
+msgstr "Hazine yok olmuş"
+
+msgid "Treasure is unknown"
+msgstr "Hazine bilinmiyor"
+
+msgid "Treasure has already been claimed"
+msgstr "Hazineyi çoktan biri almış"
+
+msgid "Must be at the treasure to claim it"
+msgstr "Almak için hazinenin başında olmalı"
+
+msgid "{avatar} failed to claim {treasure}."
+msgstr "{avatar} hazineyi alamadı: {treasure}."
+
+msgid ""
+"{avatar} triggered the treasure's restriction at {treasure} and was injured "
+"for {damage} HP."
+msgstr ""
+"{avatar} hazinenin mührünü tetikledi ve yaralandı, {damage} can kaybetti: "
+"{treasure}."
+
+msgid "{avatar} found that the treasure at {treasure} had decayed beyond use."
+msgstr ""
+"{avatar} hazineye ulaştı ama içindeki ruh çoktan tükenmişti: {treasure}."
+
+msgid "{avatar} successfully claimed {item} from {treasure}."
+msgstr "{avatar} hazineden şunu aldı: {item} ({treasure})."
+
+msgid "{avatar} claimed {item} from {treasure}. {result}"
+msgstr "{avatar} hazineden şunu aldı: {item} ({treasure}). {result}"
+
+msgid "Leave『{new_name}』where it was found"
+msgstr "\"{new_name}\" şimdilik alınmasın, bulunduğu yerde kalsın"
+
+msgid "{avatar_name} left {item_name} where it was found."
+msgstr "{avatar_name} bulduğunu şimdilik yerinde bıraktı: {item_name}."
+
+msgid "{realm} treasure"
+msgstr "{realm} hazinesi"
+
+msgid "An ancient treasure shines with a restrained spiritual radiance."
+msgstr "Kadim bir hazine, dizginlenmiş bir ruhsal ışıkla parlıyor."
+
+msgid ""
+"A strange spiritual radiance appeared somewhere in the world. A {realm} "
+"treasure seems to have emerged."
+msgstr ""
+"Dünyanın bir yerinde tuhaf bir ruhsal ışık belirdi. {realm} kademesinde bir "
+"hazine gün yüzüne çıkmış gibi."
+
+msgid ""
+"The spiritual radiance of a treasure faded away before anyone could claim "
+"it."
+msgstr ""
+"Kimsenin almaya gelmediği bir hazinenin ruhsal ışığı sonunda gökle yer "
+"arasında dağıldı."
+
+msgid "{avatar} discovered a treasure at {location}: {poi}"
+msgstr "{avatar} bir hazine keşfetti: {poi}. Yer: {location}"
+
+msgid "treasure_source_ancient_cultivator_relic"
+msgstr "Kadim Yetişimciden Kalma Silah"
+
+msgid "treasure_source_spirit_vein_treasure"
+msgstr "Ruh Damarının Doğurduğu Hazine"
+
+msgid "treasure_source_demon_king_relic"
+msgstr "Yao Kralından Kalan Hazine"
+
+msgid "treasure_source_demonic_artifact"
+msgstr "Kötü Yolun Uğursuz Silahı"
+
+msgid "treasure_source_meteorite_relic"
+msgstr "Gökten Düşen Hazine"
+
+msgid "treasure_source_lost_sect_artifact"
+msgstr "Tarikatın Kayıp Eseri"
+
+# Frontend UI Translations
+msgid "Sect Headquarters"
+msgstr "Tarikat Merkezi"
+
+msgid "LLM connection failed"
+msgstr "Yapay zekâya bağlanılamadı"
+
+msgid "Random"
+msgstr "Rastgele"
+
+# Weapon System - Weapons
+msgid ""
+"Weapon {name}'s weapon_type '{weapon_type_str}' is invalid, must be a valid "
+"weapon type"
+msgstr ""
+"\"{name}\" silahının türü geçersiz: '{weapon_type_str}'. Geçerli bir silah "
+"türü olmalı"
+
+msgid "fan"
+msgstr "Yelpaze"
+
+msgid "flute"
+msgstr "Flüt"
+
+msgid "hidden_weapon"
+msgstr "Gizli Silah"
+
+msgid "saber"
+msgstr "Pala"
+
+msgid "spear"
+msgstr "Mızrak"
+
+msgid "staff"
+msgstr "Sopa"
+
+# Weapon Type
+msgid "sword"
+msgstr "Kılıç"
+
+msgid "whip"
+msgstr "Kırbaç"
+
+msgid "zither"
+msgstr "Guqin"
+
+msgid ""
+"{avatar} heard a hidden clue in the market rumors of {location}: {fragment}"
+msgstr ""
+"{avatar} çarşıda dolaşan laflardan gizli bir ipucu yakaladı ({location}): "
+"{fragment}"
+
+msgid ""
+"{avatar} glimpsed a corner of the truth through a mysterious insight: "
+"{fragment}"
+msgstr "{avatar} gizemli bir sezgiyle gerçeğin bir ucunu gördü: {fragment}"
+
+msgid "{avatar} noticed an unusual clue at {location}: {fragment}"
+msgstr "{avatar} alışılmadık bir ipucu fark etti ({location}): {fragment}"
+
+msgid ""
+"{avatar} connected scattered clues and finally learned a world secret "
+"capable of shaking this realm's foundations."
+msgstr ""
+"{avatar} dağınık ipuçlarını birleştirdi ve sonunda bu diyarın temelini "
+"sarsacak bir dünya sırrını öğrendi."
+
+msgid ""
+"{avatar} has pieced together scattered clues and learned a world secret "
+"capable of shaking this realm's foundations. If revealed, the secret will "
+"become known to all under heaven; if kept silent, only {avatar} will bear "
+"it. Complete secret: {secret}"
+msgstr ""
+"{avatar} dağınık ipuçlarını birleştirip bu diyarın temelini sarsacak bir "
+"dünya sırrını öğrendi. Açıklarsa göğün altındaki herkes bilecek, susarsa bu "
+"yükü yalnızca {avatar} taşıyacak. Sırrın tamamı: {secret}"
+
+msgid "Reveal the world secret?"
+msgstr "Dünya sırrını açıklayacak mısın?"
+
+msgid ""
+"You have learned a secret capable of shaking the world's foundations. Will "
+"you tell all under heaven, or remain silent alone?"
+msgstr ""
+"Dünyanın temelini sarsacak bir sır öğrendin. Bunu göğün altındaki herkese mi"
+" söyleyeceksin, yoksa tek başına mı susacaksın?"
+
+msgid "Tell everyone"
+msgstr "Herkese söyle"
+
+msgid ""
+"Reveal the complete secret so all cultivators under heaven know this realm's"
+" truth."
+msgstr ""
+"Sırrın tamamını açıkla, göğün altındaki bütün yetişimciler bu diyarın "
+"gerçeğini öğrensin."
+
+msgid "Bear it silently"
+msgstr "Sessizce taşı"
+
+msgid "Do not spread it; bear this truth alone."
+msgstr "Kimseye söyleme, bu gerçeği tek başına taşı."
+
+msgid ""
+"{avatar} revealed a world secret to all: '{title}'. From now on, cultivators"
+" under heaven know this realm's truth."
+msgstr ""
+"{avatar} dünya sırrını herkese açıkladı: \"{title}\". Göğün altındaki "
+"yetişimciler artık bu diyarın gerçeğini biliyor."
+
+msgid ""
+"{avatar} chose silence after learning the truth, pressing this secret deep "
+"into the heart."
+msgstr ""
+"{avatar} gerçeği öğrenince susmayı seçti, bu sırrı kalbinin derinine gömdü."
+
+msgid "rest_action_name"
+msgstr "Dinlenme"
+
+msgid "rest_description"
+msgstr ""
+"Durup nefesini düzenle, 3 ayda can topla. Kaplumbağa yaolar dinlenirken ek "
+"yetişim deneyimi kazanır."
+
+msgid "rest_requirements"
+msgstr "Özel bir şart yok."
+
+msgid "eat_mortals_action_name"
+msgstr "Ölümlü Yeme"
+
+msgid "eat_mortals_description"
+msgstr ""
+"Yao yetişimciler ölümlülerin arasına sızıp onları yer, etlerini ve "
+"korkularını yetişime çevirir."
+
+msgid "eat_mortals_requirements"
+msgstr ""
+"Yao olmalı ve bir şehirde bulunmalı. Doğru Yol'dakiler çoğunlukla bunu "
+"yapmaz."
+
+msgid "Dead avatars cannot rest."
+msgstr "Ölü karakterler dinlenemez."
+
+msgid "{avatar} begins resting."
+msgstr "{avatar} dinlenmeye başladı."
+
+msgid ""
+"{avatar} finished resting, recovered {hp} HP and gained {exp} cultivation "
+"experience."
+msgstr "{avatar} dinlendi, {hp} can ve {exp} yetişim deneyimi kazandı."
+
+msgid "{avatar} finished resting and recovered {hp} HP."
+msgstr "{avatar} dinlendi ve {hp} can kazandı."
+
+msgid "Only yao cultivators can eat mortals."
+msgstr "Yalnızca yao yetişimciler ölümlü yiyebilir."
+
+msgid "Righteous cultivators will not eat mortals."
+msgstr "Doğru Yol'dakiler ölümlü yemez."
+
+msgid "Can only eat mortals in city areas."
+msgstr "Ölümlü yalnızca şehirlerde yenebilir."
+
+msgid "There are no mortals here to eat."
+msgstr "Burada yenecek ölümlü yok."
+
+msgid "{avatar} stalks the mortal crowds of {city}."
+msgstr "{avatar} ölümlü kalabalığın arasında av kolluyor: {city}."
+
+msgid ""
+"{avatar} ate {count} mortals in {city}, refining flesh and fear into {exp} "
+"cultivation experience."
+msgstr ""
+"{avatar} şehirde {count} ölümlü yedi ({city}). Etlerini ve korkularını {exp}"
+" yetişim deneyimine çevirdi."
+
+msgid "{avatar} follows wild instincts to seek spiritual herbs at {location}"
+msgstr "{avatar} yabanıl içgüdüsüyle ruh otu aramaya başladı. Yer: {location}"
+
+msgid "{avatar} finished foraging through the wilds, obtained: {materials}"
+msgstr "{avatar} yabandaki aramasını bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} begins tracking prey by scent and instinct at {location}"
+msgstr "{avatar} kokuyla ve içgüdüyle av izi sürmeye başladı. Yer: {location}"
+
+msgid "{avatar} finished a primal hunt, obtained: {materials}"
+msgstr "{avatar} yabanıl avını bitirdi. Elde ettikleri: {materials}"
+
+msgid "effect_extra_rest_exp"
+msgstr "Dinlenme Yetişim Deneyimi"
+
+msgid "effect_extra_rest_hp_recovery_rate"
+msgstr "Dinlenirken Can Yenilenmesi"
+
+msgid "effect_extra_eat_mortals_exp_multiplier"
+msgstr "Ölümlü Yeme Deneyim Çarpanı"
+
+msgid "effect_extra_cross_race_friendliness"
+msgstr "Başka Irklara İlk Yakınlık"

@@ -1,0 +1,207 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"\n"
+"(Selecting {replace} will sell old {label})"
+msgstr ""
+"\n"
+"({replace} seçilirse eski {label} satılır)"
+
+# Sect Rank
+msgid "patriarch"
+msgstr "Tarikat Lideri"
+
+msgid "phenomenon_change"
+msgstr ""
+"Eski gök olayı dağıldı ({old_name}), gökte yeni bir işaret belirdi! "
+"{new_name}: {new_desc}."
+
+msgid "world_creation_phenomenon"
+msgstr "Dünya doğdu, gökte bir işaret belirdi! {name}: {desc}."
+
+msgid ""
+"{avatar_name} deliberated and redefined their long-term objective: "
+"{objective}"
+msgstr ""
+"{avatar_name} uzun uzun düşünüp uzun vadeli hedefini değiştirdi: {objective}"
+
+msgid "{avatar_name} determined their long-term objective: {objective}"
+msgstr "{avatar_name} uzun vadeli hedefini belirledi: {objective}"
+
+# Sect System - Sects
+msgid "Base effect"
+msgstr "Temel etki"
+
+msgid "Sect random event"
+msgstr "Rastgele tarikat olayı"
+
+msgid "Temporary effect"
+msgstr "Geçici etki"
+
+msgid "{sect_name} (Alignment: {alignment}, Headquarters: {hq_name})"
+msgstr "{sect_name} (Taraf: {alignment}, Merkez: {hq_name})"
+
+msgid ""
+"{sect_name} (Alignment: {alignment}, Style: {style}, Headquarters: "
+"{hq_name}){effect}"
+msgstr ""
+"{sect_name} (Taraf: {alignment}, Tarz: {style}, Merkez: {hq_name}){effect}"
+
+msgid ""
+"{sect_name} (Orthodoxy: {orthodoxy}, Alignment: {alignment}, Headquarters: "
+"{hq_name})"
+msgstr ""
+"{sect_name} (Öğreti: {orthodoxy}, Taraf: {alignment}, Merkez: {hq_name})"
+
+msgid ""
+"{sect_name} (Orthodoxy: {orthodoxy}, Alignment: {alignment}, Style: {style},"
+" Headquarters: {hq_name}){effect}"
+msgstr ""
+"{sect_name} (Öğreti: {orthodoxy}, Taraf: {alignment}, Tarz: {style}, Merkez:"
+" {hq_name}){effect}"
+
+msgid ""
+"Our sect has settled its priorities for the coming years; next we should "
+"guard our rules and foundations, recruit talent with care, reward and punish"
+" fairly, and expand our momentum through steady progress."
+msgstr ""
+"Tarikatımız önündeki yıllarda neyi tutup neyi bırakacağını belirledi. Bundan"
+" sonra kurallarımızı ve temelimizi korumalı, yeteneğe göre adam almalı, "
+"ödülü ve cezayı hakça vermeli, sağlam adımlarla büyümeliyiz."
+
+msgid "There is currently no celestial phenomenon."
+msgstr "Şu an bir gök olayı yok."
+
+msgid "A celestial phenomenon is present, but its description is missing."
+msgstr "Bir gök olayı var ama açıklaması eksik."
+
+msgid "New disciples must abide by the sect rules."
+msgstr "Yeni müritler tarikat kurallarına uymalıdır."
+
+msgid "{sect_name} has extended a recruitment invitation to you."
+msgstr "{sect_name} seni tarikata davet ediyor."
+
+msgid "Sect overview: {sect_info}"
+msgstr "Tarikat hakkında: {sect_info}"
+
+msgid "Sect rules: {rule_desc}"
+msgstr "Tarikat kuralları: {rule_desc}"
+
+msgid "If you accept, you will become a disciple of this sect."
+msgstr "Kabul edersen bu tarikatın müridi olursun."
+
+msgid "Accept invitation"
+msgstr "Daveti kabul et"
+
+msgid "Join {sect_name} and become one of its disciples."
+msgstr "{sect_name} müridi ol."
+
+msgid "Decline invitation"
+msgstr "Daveti geri çevir"
+
+msgid "Remain an independent cultivator."
+msgstr "Bağımsız bir yetişimci olarak kal."
+
+msgid "{avatar_name} accepted {sect_name}'s invitation."
+msgstr "{avatar_name} daveti kabul etti: {sect_name}."
+
+msgid "{avatar_name} declined {sect_name}'s invitation."
+msgstr "{avatar_name} daveti geri çevirdi: {sect_name}."
+
+msgid ""
+"{sect_name} declared war on {target_name}; from this point on, the two sects"
+" are at war."
+msgstr ""
+"{sect_name} savaş ilan etti. Hedef: {target_name}. İki tarikat artık "
+"savaşta."
+
+msgid ""
+"{sect_name} made peace with {target_name}, and the state of war between them"
+" came to an end."
+msgstr "{sect_name} ile {target_name} barıştı, aralarındaki savaş sona erdi."
+
+msgid ""
+"{sect_name} spent {cost} spirit stones to recruit {avatar_name}; "
+"{avatar_name} officially became a disciple of the sect."
+msgstr ""
+"{sect_name} {cost} ruh taşı harcayıp {avatar_name}~i saflarına kattı. "
+"{avatar_name} artık tarikatın müridi."
+
+msgid ""
+"{sect_name} judged that {avatar_name} had gravely violated the sect rules "
+"and expelled them from the sect."
+msgstr ""
+"{sect_name}, {avatar_name}~in tarikat kurallarını ağır biçimde çiğnediğine "
+"karar verdi ve onu tarikattan kovdu."
+
+msgid ""
+"{sect_name} bestowed the technique \"{technique_name}\" upon {avatar_name}."
+msgstr "{sect_name}, {avatar_name}~e bir teknik bağışladı: \"{technique_name}\"."
+
+msgid ""
+"{sect_name} granted {amount} spirit stones to {avatar_name} in support of "
+"their cultivation."
+msgstr ""
+"{sect_name}, {avatar_name}~e yetişimine destek olsun diye {amount} ruh taşı "
+"verdi."
+
+msgid "recruited {count} rogue cultivators"
+msgstr "{count} gezgin yetişimci alındı"
+
+msgid "declared war {count} times"
+msgstr "{count} kez savaş ilan edildi"
+
+msgid "made peace {count} times"
+msgstr "{count} kez barış yapıldı"
+
+msgid "expelled {count} members"
+msgstr "{count} üye kovuldu"
+
+msgid "bestowed techniques {count} times"
+msgstr "{count} kez teknik bağışlandı"
+
+msgid "granted spirit-stone support {count} times"
+msgstr "{count} kez ruh taşı desteği verildi"
+
+msgid ""
+"{sect_name} focused this round of sect decisions on consolidation and "
+"observation, with no major adjustments made."
+msgstr ""
+"{sect_name} bu dönem durumu korumayı ve gözlemlemeyi seçti, büyük bir "
+"değişiklik yapmadı."
+
+msgid "{sect_name} this round of sect decisions:"
+msgstr "{sect_name} bu dönemin kararlarını aldı:"
+
+msgid ""
+"Every successful recruit immediately costs {recruit_cost} spirit stones and "
+"increases future yearly member upkeep."
+msgstr ""
+"Tarikata alınan her kişi hemen {recruit_cost} ruh taşına mal olur ve sonraki"
+" yıllarda üye giderini artırır."
+
+msgid "Each support action always costs {support_amount} spirit stones."
+msgstr "Her destek hep {support_amount} ruh taşına mal olur."
+
+msgid ""
+"Granting techniques does not directly spend spirit stones, but it consumes "
+"sect inheritance resources; frequent rewards reduce the value and rarity of "
+"the sect's scripture collection."
+msgstr ""
+"Teknik bağışlamak doğrudan ruh taşı harcamaz ama tarikatın mirasını tüketir."
+" Sık sık bağışlanırsa tarikat arşivinin değeri ve nadirliği düşer."
+
+msgid "[{month_stamp}] {content}"
+msgstr "[{month_stamp}] {content}"

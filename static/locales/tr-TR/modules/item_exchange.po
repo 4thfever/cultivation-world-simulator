@@ -1,0 +1,47 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Item exchange - general
+msgid "decided to equip it"
+msgstr "ekipmanını değiştirmeye karar verdi"
+
+msgid "decided to keep current equipment"
+msgstr "elindekini korumaya karar verdi"
+
+msgid "decided to keep current technique"
+msgstr "şu anki tekniğinde kalmaya karar verdi"
+
+msgid "decided to learn it"
+msgstr "çalışmaya karar verdi"
+
+msgid "item_verb_consume"
+msgstr "iç"
+
+msgid "item_verb_consumed"
+msgstr "içti"
+
+msgid "{name} discarded {item_name}."
+msgstr "{name} şundan vazgeçti: {item_name}."
+
+msgid "{name} equipped {grade}{label} '{item_name}'."
+msgstr "{name}, {grade}{label} \"{item_name}\" kuşandı."
+
+# Item exchange - detailed messages
+msgid "{name} obtained {grade}{label} '{item_name}' and equipped it."
+msgstr "{name}, {grade}{label} \"{item_name}\" bulup kuşandı."
+
+msgid ""
+"{name} sold the newly obtained {item_name}, earning {price} spirit stones."
+msgstr ""
+"{name} yeni bulduğu eşyayı sattı: {item_name}. {price} ruh taşı kazandı."

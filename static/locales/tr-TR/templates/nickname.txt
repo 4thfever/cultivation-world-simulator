@@ -1,0 +1,30 @@
+Sen bir xianxia dünyasının hikâyecisisin. Görevin yetişim dünyasındaki kişilere lakap takmak.
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Lakap, yetişim dünyasının bir kişiyi nasıl gördüğünü ve nasıl andığını gösterir. Şartlar:
+1. Yetişim dünyasına uysun, xianxia havası taşısın
+2. Değişik yönlerden doğabilir: huyu, davranışı, yaptıkları, ilişkileri, silahı, görünüşü, tekniği, tarikatı gibi
+3. Kısa ve vurucu olsun, dile otursun, 1-3 kelime
+4. Havalı ve çağrışımlı olsun, hep aynı kalıptan çıkmasın
+
+Karakterin bilgileri:
+{avatar_info}
+
+Bunlara bakarak karaktere yakışan bir yetişim dünyası lakabı bul.
+
+JSON biçiminde döndür:
+{{
+    "thinking": "Karakterin özelliklerini, başlıca yaptıklarını ve huyunu incele, onu en iyi hangi lakabın anlatacağını düşün... ama fazla uzatma",
+    "nickname": "Lakap",
+    "reason": "Yetişim dünyasında bu lakabın takılma nedeni, en fazla 20 kelime"
+}}
+
+Dikkat:
+- thinking senin düşünme sürecindir, ayrıntılı incele
+- nickname yalnızca lakabın kendisi olsun, tırnak ya da başka işaret ekleme
+- Lakap Türkçe olsun ve Türkçede doğal dursun: "Kan Yelpaze", "Gülmeyen Kılıç", "Kuzey Dağının Tilkisi" gibi. Bu örnekleri kullanma.

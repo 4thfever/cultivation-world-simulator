@@ -1,0 +1,344 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. world_info.csv: 你有一系列可以执行的动作。要注意动作的效果、限制条件、区域和时间。
+msgid "WORLD_INFO_ACTION_DESC"
+msgstr ""
+"Yapabileceğin bir dizi eylem var. Her birinin etkisine, şartlarına, "
+"yapılabildiği bölgeye ve süresine dikkat et."
+
+msgid "WORLD_INFO_ACTION_NAME"
+msgstr "Eylem"
+
+msgid "WORLD_INFO_ACTION_TITLE"
+msgstr "Eylem"
+
+#. world_info.csv: 每隔一段不确定的时间会有神秘人组织的拍卖会，或许有好货出售。
+msgid "WORLD_INFO_AUCTION_DESC"
+msgstr ""
+"Belirsiz aralıklarla, gizemli birinin düzenlediği bir müzayede kurulur. İyi "
+"mallar çıkabilir."
+
+msgid "WORLD_INFO_AUCTION_NAME"
+msgstr "Müzayede"
+
+msgid "WORLD_INFO_AUCTION_TITLE"
+msgstr "Müzayede"
+
+#. world_info.csv: 弱肉强食，境界压制极大，高境界者对低境界者有绝对优势。若对方死亡，胜者可掠夺败者财物。
+msgid "WORLD_INFO_BATTLE_DESC"
+msgstr ""
+"Güçlü zayıfı ezer. Âlem farkı çok belirleyicidir, üst âlemdeki yetişimci alt"
+" âlemdekine ezici biçimde üstündür. Rakip ölürse kazanan onun eşyalarını "
+"alabilir."
+
+msgid "WORLD_INFO_BATTLE_NAME"
+msgstr "Dövüş"
+
+msgid "WORLD_INFO_BATTLE_TITLE"
+msgstr "Dövüş"
+
+#. world_info.csv: 修炼可以增加经验，直到到达突破前的瓶颈。突破是概率事件，突破后会进入下一个境界。
+msgid "WORLD_INFO_CULTIVATION_DESC"
+msgstr ""
+"Yetişim, bulunduğun kademede darboğaza varana kadar güç biriktirmektir. "
+"Atılım başarılı da olabilir başarısız da. Başarılı olursa bir üst kademeye "
+"geçilir, başarısız olursa bedeli olabilir."
+
+msgid "WORLD_INFO_CULTIVATION_NAME"
+msgstr "Yetişim"
+
+msgid "WORLD_INFO_CULTIVATION_TITLE"
+msgstr "Yetişim"
+
+#. world_info.csv: HP降至0以下也会死亡。
+msgid "WORLD_INFO_DEATH_DESC"
+msgstr "Canı 0'ın altına düşen de ölür."
+
+msgid "WORLD_INFO_DEATH_NAME"
+msgstr "Ölüm"
+
+msgid "WORLD_INFO_DEATH_TITLE"
+msgstr "Ölüm"
+
+#. world_info.csv: 通过兵器、辅助装备、丹药等装备，可以获得额外的属性加成，获得或小或大的增益。拥有好的装备或者服...
+msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_DESC"
+msgstr ""
+"Silahlar, yardımcı ekipman ve iksirler ek güç verir. Yüksek kademeli ekipman"
+" ve yerinde kullanılan iksir, yetişimcinin hayatta kalma ve dövüşme gücünü "
+"çok artırır."
+
+msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_NAME"
+msgstr "Ekipman ve İksir"
+
+msgid "WORLD_INFO_EQUIPMENT_AND_ELIXIR_TITLE"
+msgstr "Ekipman ve İksir"
+
+#. world_info.csv: 这是一个诸多修士竞相修行，纷争四起的修仙世界。
+msgid "WORLD_INFO_INTRO_DESC"
+msgstr ""
+"Burası, sayısız yetişimcinin birbiriyle yarıştığı, her yanında çatışmaların "
+"sürdüğü bir yetişim dünyası."
+
+msgid "WORLD_INFO_INTRO_NAME"
+msgstr "Giriş"
+
+msgid "WORLD_INFO_INTRO_TITLE"
+msgstr "Giriş"
+
+#. world_info.csv: 若当前年龄达到最大寿元，会立刻死亡。突破境界可以增加最大寿元，突破失败也可能折损寿元。
+msgid "WORLD_INFO_LIFESPAN_DESC"
+msgstr ""
+"Her karakterin bir ömür sınırı vardır, ömrü tükenen ölür. Âlem atılımı "
+"çoğunlukla ömrü uzatır, başarısız bir atılım ise kısaltabilir."
+
+msgid "WORLD_INFO_LIFESPAN_NAME"
+msgstr "Ömür"
+
+msgid "WORLD_INFO_LIFESPAN_TITLE"
+msgstr "Ömür"
+
+#. world_info.csv: 道、佛、儒等根本理念，决定门牌的根脚与修行起源。
+msgid "WORLD_INFO_ORTHODOXY_DESC"
+msgstr ""
+"Her öğretinin yetişim yolu ayrıdır. Daocular Qi solur, dövüş yolundakiler "
+"bedenini sertleştirir, Budistler meditasyon yapar, Konfüçyüsçüler halkı "
+"eğitir."
+
+#. world_info.csv: 道统
+msgid "WORLD_INFO_ORTHODOXY_NAME"
+msgstr "Öğreti"
+
+#. world_info.csv: 道统
+msgid "WORLD_INFO_ORTHODOXY_TITLE"
+msgstr "Öğreti"
+
+#. world_info.csv: 修仙的境界从弱到强：练气、筑基、金丹、元婴。每个境界分前期、中期、后期。境界间差距很大。
+msgid "WORLD_INFO_REALM_DESC"
+msgstr ""
+"Dünyanın temel âlemleri zayıftan güçlüye şöyledir: Qi Arıtma, Temel Kurma, "
+"Altın Çekirdek, Yeni Doğan Ruh. Her âlemin Erken, Orta ve Geç evresi vardır."
+" Öğretiler bu âlemleri başka adlarla anabilir ama kurallar hep bu sıraya "
+"göre işler."
+
+msgid "WORLD_INFO_REALM_NAME"
+msgstr "Âlem"
+
+msgid "WORLD_INFO_REALM_TITLE"
+msgstr "Âlem"
+
+#. world_info.csv: 不同区域有不同效果，在适当的区域做适当的事情事半功倍。
+msgid "WORLD_INFO_REGION_DESC"
+msgstr ""
+"Her bölgenin etkisi farklıdır. Doğru işi doğru bölgede yapmak, yarı emekle "
+"iki kat sonuç getirir."
+
+msgid "WORLD_INFO_REGION_NAME"
+msgstr "Bölge"
+
+msgid "WORLD_INFO_REGION_TITLE"
+msgstr "Bölge"
+
+#. world_info.csv: 灵根由五行元素（金、木、水、火、土）组成，分为单灵根、双灵根和天灵根。五行相克：金克木，木克土...
+msgid "WORLD_INFO_ROOT_DESC"
+msgstr ""
+"Ruhsal kökler beş elementten (Metal, Ağaç, Su, Ateş, Toprak) oluşur ve Tek, "
+"Çift ve Göksel olarak ayrılır. Metal Ağaca, Ağaç Toprağa, Toprak Suya, Su "
+"Ateşe, Ateş Metale üstün gelir. Göksel Ruhsal Kök beş elementin hepsini "
+"barındırır ve atılımda ek bonus verir. Yetişim en çok, kendi kökünün "
+"elementine uyan bölgede hızlanır."
+
+msgid "WORLD_INFO_ROOT_NAME"
+msgstr "Ruhsal Kök"
+
+msgid "WORLD_INFO_ROOT_TITLE"
+msgstr "Ruhsal Kök"
+
+#. world_info.csv: 每隔数年会有秘境开启。进入秘境可能遭遇凶险，也可能获得高阶法宝和功法。
+msgid "WORLD_INFO_SECRET_REALM_DESC"
+msgstr ""
+"Birkaç yılda bir gizli diyar açılır. Giren tehlikeyle de karşılaşabilir, "
+"yüksek kademeli hazine ve teknik de bulabilir."
+
+msgid "WORLD_INFO_SECRET_REALM_NAME"
+msgstr "Gizli Diyar"
+
+msgid "WORLD_INFO_SECRET_REALM_TITLE"
+msgstr "Gizli Diyar"
+
+#. world_info.csv: 修士的庇护所。加入宗门可习得独门功法、获同门庇护；散修自由但资源匮乏。
+msgid "WORLD_INFO_SECT_DESC"
+msgstr ""
+"Yetişimcilerin sığınağıdır. Tarikata giren kendine özgü teknikler öğrenir ve"
+" yoldaşlarının korumasına kavuşur. Gezgin yetişimciler ise özgürdür ama "
+"kaynakları kısıtlıdır."
+
+msgid "WORLD_INFO_SECT_NAME"
+msgstr "Tarikat"
+
+msgid "WORLD_INFO_SECT_TITLE"
+msgstr "Tarikat"
+
+#. world_info.csv: 在城市区域可以购买练气级别丹药、兵器。购买丹药后会立刻服用强化自身。购买兵器可以帮自己切换兵器...
+msgid "WORLD_INFO_SHOPPING_DESC"
+msgstr ""
+"Şehirlerde Qi Arıtma kademesinde iksir ve silah satılır. Alınan iksir hemen "
+"içilir ve karakteri güçlendirir, alınan silah ise karakterin kendine daha "
+"uygun bir silah türüne geçmesini sağlar."
+
+msgid "WORLD_INFO_SHOPPING_NAME"
+msgstr "Alışveriş"
+
+msgid "WORLD_INFO_SHOPPING_TITLE"
+msgstr "Alışveriş"
+
+#. world_info.csv: 修仙界的通用货币。可用于购买法宝丹药，通过采集、交易或掠夺获取。
+msgid "WORLD_INFO_SPIRIT_STONE_DESC"
+msgstr ""
+"Yetişim dünyasının ortak parasıdır. Hazine ve iksir almaya yarar. "
+"Toplayarak, ticaretle ya da yağmayla kazanılır."
+
+msgid "WORLD_INFO_SPIRIT_STONE_NAME"
+msgstr "Ruh Taşı"
+
+msgid "WORLD_INFO_SPIRIT_STONE_TITLE"
+msgstr "Ruh Taşı"
+
+#. world_info.csv: 世界每隔数年会有一次天象变动（如灵气潮汐），影响角色能力。
+msgid "WORLD_INFO_WORLD_QI_DESC"
+msgstr ""
+"Birkaç yılda bir gökte değişimler (Qi Gelgiti gibi) yaşanır ve karakterlerin"
+" yeteneklerini etkiler."
+
+msgid "WORLD_INFO_WORLD_QI_NAME"
+msgstr "Dünyanın Qi'si"
+
+msgid "WORLD_INFO_WORLD_QI_TITLE"
+msgstr "Dünyanın Qi'si"
+
+#. world_info.csv: 修仙界设有天地人三榜及宗门榜。天榜收录元婴期强者，地榜收录金丹期强者，人榜收录筑基期强者，宗门榜按宗门总实力排名。
+msgid "WORLD_INFO_RANKING_DESC"
+msgstr ""
+"Yetişim dünyasında Gök, Yer ve İnsan Listeleri ile Tarikat Sıralaması "
+"vardır. Kişisel listeler âlem denkliğine göre ayrılır: Gök Listesi Yeni "
+"Doğan Ruh, Yer Listesi Altın Çekirdek, İnsan Listesi Temel Kurma düzeyindeki"
+" ustaları kaydeder. Tarikat Sıralaması ise tarikatları toplam güçlerine göre"
+" dizer."
+
+msgid "WORLD_INFO_RANKING_NAME"
+msgstr "Sıralama"
+
+msgid "WORLD_INFO_RANKING_TITLE"
+msgstr "Sıralama"
+
+#. world_info.csv: 凡人王朝统御天下，维持凡俗秩序与疆域。皇帝寿元与普通凡人无异，驾崩后会有新帝继位。
+msgid "WORLD_INFO_DYNASTY_DESC"
+msgstr ""
+"Ülkeyi ölümlü hanedanlar yönetir, düzeni ve sınırları onlar korur. "
+"İmparatorlar da sıradan ölümlüler kadar yaşar. Biri ölünce yerine yenisi "
+"tahta geçer."
+
+msgid "WORLD_INFO_DYNASTY_NAME"
+msgstr "Hanedan"
+
+msgid "WORLD_INFO_DYNASTY_TITLE"
+msgstr "Hanedan"
+
+#. world_info.csv: 修士可为朝廷理政，积累朝廷威望并领取俸禄。威望足够可升官，官职越高，俸禄与气运越多；久不理政，威望会逐渐下滑。
+msgid "WORLD_INFO_OFFICIAL_DESC"
+msgstr ""
+"Yetişimciler saray adına yöneticilik yapıp itibar ve maaş kazanabilir. "
+"İtibarı yeten terfi eder. Makam yükseldikçe maaş da şans da artar. Görevini "
+"uzun süre ihmal edenin itibarı yavaş yavaş düşer."
+
+msgid "WORLD_INFO_OFFICIAL_NAME"
+msgstr "Makam"
+
+msgid "WORLD_INFO_OFFICIAL_TITLE"
+msgstr "Makam"
+
+#. world_info.csv: The same cultivation ranks have different names in each
+#. tradition.
+msgid "WORLD_INFO_CULTIVATION_ALIAS_DESC"
+msgstr ""
+"Aynı yetişim kademelerinin her öğretide adı başkadır. Daocular ve gezgin "
+"yetişimciler Qi Arıtma, Temel Kurma, Altın Çekirdek, Yeni Doğan Ruh der. "
+"Dövüş yolunda Beden Tavlama, Kiriş Dönüşümü, Büyük Usta, Dövüş Azizi denir. "
+"Konfüçyüsçüler Qi Besleme, Hakikati Kavrama, Kaderi Belirleme, Büyük Âlim "
+"adlarını kullanır. Budistlerde Çömez Keşiş, Keşiş, Arhat, Bodhisattva; yao "
+"yetişimcilerde Ruh Uyanışı, Biçim Değiştirme, Yao Çekirdeği, Yao Kralı "
+"denir. Hepsi aynı âlem sırasına karşılık gelir. Anlatımı ve arayüzdeki "
+"yazıyı değiştirir ama atılımı, gücü, ömrü, eşya kademesini ya da başka bir "
+"kuralı değiştirmez."
+
+#. world_info.csv: Realm Aliases
+msgid "WORLD_INFO_CULTIVATION_ALIAS_NAME"
+msgstr "Âlemlerin Diğer Adları"
+
+#. world_info.csv: Realm Aliases
+msgid "WORLD_INFO_CULTIVATION_ALIAS_TITLE"
+msgstr "Âlemlerin Diğer Adları"
+
+#. world_info.csv: 蛊术需要修士持有蛊具并拥有下蛊能力，才能对可观测目标施加蛊。
+msgid "WORLD_INFO_GU_DESC"
+msgstr ""
+"Gu sanatı için yetişimcinin üzerinde bir Gu aracı bulunmalı ve Gu "
+"salabilmeli. Gu, yalnızca görülebilen bir hedefe salınır. Her Gu başka türlü"
+" işler: Gönül Çeken Gu ilişkileri inceden inceye değiştirir, Kan Emen Gu "
+"belli aralıklarla cana zarar verir, Öz Kemiren Gu ile Zihin Bulandıran Gu "
+"yetişimi bozar. Başarı ihtimali araca, kullananın bonuslarına ve hedefin Gu "
+"direncine bağlıdır. Başarısız olursa fark edilip ilişkiyi bozabilir."
+
+#. world_info.csv: 蛊
+msgid "WORLD_INFO_GU_NAME"
+msgstr "Gu"
+
+#. world_info.csv: 蛊
+msgid "WORLD_INFO_GU_TITLE"
+msgstr "Gu"
+
+#. world_info.csv: 阵法需要修士持有阵盘并拥有布阵能力，才能在当前区域布置限时区域效果。
+msgid "WORLD_INFO_FORMATION_DESC"
+msgstr ""
+"Dizilim için yetişimcinin üzerinde bir dizilim diski bulunmalı ve dizilim "
+"kurabilmeli. Kurulan dizilim, bulunulan bölgeye geçici bir etki verir. Her "
+"dizilim başka bölgeye uyar: yetişim alanlarına ve tarikat bölgelerine ruh "
+"toplama, dağ koruma, gönül durultma gibi dizilimler, şehirlere şifa "
+"dizilimi, madenlere, ot tarlalarına ve canavar bölgelerine ise damar arama, "
+"bitki büyütme ve canavar sürme dizilimleri kurulabilir. Dizilim ruh taşı "
+"harcar, süresi dolunca dağılır."
+
+#. world_info.csv: 阵法
+msgid "WORLD_INFO_FORMATION_NAME"
+msgstr "Dizilim"
+
+#. world_info.csv: 阵法
+msgid "WORLD_INFO_FORMATION_TITLE"
+msgstr "Dizilim"
+
+#. world_info.csv: 机缘
+msgid "WORLD_INFO_OPPORTUNITY_DESC"
+msgstr ""
+"Yetişimcinin içine kimi zaman bir sezgi doğar, bir kişinin ya da yerin "
+"kaderiyle bağlı olduğunu duyar. Bu sezginin peşinden giden hazine ya da "
+"destek bulabilir, eli boş dönebilir, tehlikeye de düşebilir. Aramakta "
+"gecikirse fırsat kendiliğinden dağılır."
+
+#. world_info.csv: 机缘
+msgid "WORLD_INFO_OPPORTUNITY_NAME"
+msgstr "Fırsat"
+
+#. world_info.csv: 机缘
+msgid "WORLD_INFO_OPPORTUNITY_TITLE"
+msgstr "Fırsat"
