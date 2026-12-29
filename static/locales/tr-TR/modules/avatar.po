@@ -1,0 +1,163 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Avatar System
+# Field Labels (info_dict keys)
+msgid "Origin"
+msgstr "Köken"
+
+msgid "Origin: {origin}"
+msgstr "Köken: {origin}"
+
+msgid "Orthodoxy"
+msgstr "Öğreti"
+
+msgid "Ranking"
+msgstr "Sıralama"
+
+msgid "Realm"
+msgstr "Âlem"
+
+msgid "Recent Events"
+msgstr "Son Olaylar"
+
+msgid "Region"
+msgstr "Bölge"
+
+msgid "Relations"
+msgstr "İlişkiler"
+
+msgid "Sect"
+msgstr "Tarikat"
+
+msgid "Short-term Goal"
+msgstr "Kısa Vadeli Hedef"
+
+msgid "Spirit Animal"
+msgstr "Ruh Canavarı"
+
+msgid "Spirit Stones"
+msgstr "Ruh Taşı"
+
+msgid "Technique"
+msgstr "Teknik"
+
+msgid "Traits"
+msgstr "Özellikler"
+
+msgid "Weapon"
+msgstr "Silah"
+
+msgid "appearance_10_desc_female"
+msgstr "Öyle güzelsin ki gören hayran kalıyor, tek bakışta akla kazınıyorsun."
+
+msgid "appearance_10_desc_male"
+msgstr "Öyle güzelsin ki bu dünyanın ekmeğini yememiş gibisin."
+
+msgid "appearance_10_name"
+msgstr "Nefes Kesen"
+
+msgid "appearance_1_desc_female"
+msgstr ""
+"Çok çirkinsin, yüzün orantısız, çevrendekiler çoğu zaman senden kaçıyor."
+
+msgid "appearance_1_desc_male"
+msgstr ""
+"Çok çirkinsin, yüzün orantısız, insanlar seni görünce yolunu değiştiriyor."
+
+# Automatically added missing keys
+msgid "appearance_1_name"
+msgstr "Çok Çirkin"
+
+msgid "appearance_2_desc_female"
+msgstr "Yüz hatların kaba, elmacık kemiklerin çıkık, dudakların biçimsiz."
+
+msgid "appearance_2_desc_male"
+msgstr "Yüz hatların kaba, burnun basık, çenen biraz çıkık."
+
+msgid "appearance_2_name"
+msgstr "Çirkin"
+
+msgid "appearance_3_desc_female"
+msgstr "Kaba bir yüzün var, bakışların biraz huysuz."
+
+msgid "appearance_3_desc_male"
+msgstr "Kaba bir yüzün var, uzun bakınca da göze pek hoş gelmiyor."
+
+msgid "appearance_3_name"
+msgstr "Kaba Saba"
+
+msgid "appearance_4_desc_female"
+msgstr "Sıradan bir yüzün var. Rengin soluk, giyimin sade, göze çarpmıyorsun."
+
+msgid "appearance_4_desc_male"
+msgstr ""
+"Sıradan bir yüzün var. Hatların silik, giyimin gösterişsiz, dikkat "
+"çekmiyorsun."
+
+msgid "appearance_4_name"
+msgstr "Gösterişsiz"
+
+msgid "appearance_5_desc_female"
+msgstr "Kaşın gözün düzgün, baktıkça güzelleşiyorsun."
+
+msgid "appearance_5_desc_male"
+msgstr "Kaşın gözün düzgün, göze hoş geliyorsun."
+
+msgid "appearance_5_name"
+msgstr "Eli Yüzü Düzgün"
+
+msgid "appearance_6_desc_female"
+msgstr "İnce hatların, yumuşak ve zarif bir havan var."
+
+msgid "appearance_6_desc_male"
+msgstr "İnce hatların, ağırbaşlı bir havan var."
+
+msgid "appearance_6_name"
+msgstr "Zarif"
+
+msgid "appearance_7_desc_female"
+msgstr "Çok güzelsin, göz alıyorsun."
+
+msgid "appearance_7_desc_male"
+msgstr "Çok yakışıklısın, yolda herkes dönüp bakıyor."
+
+msgid "appearance_7_name"
+msgstr "Güzel"
+
+msgid "appearance_8_desc_female"
+msgstr "Güzelliğin görenin aklını başından alıyor."
+
+msgid "appearance_8_desc_male"
+msgstr "Göz alıcı bir görünüşün var, nereye gitsen dikkat çekiyorsun."
+
+msgid "appearance_8_name"
+msgstr "Dillere Destan"
+
+msgid "appearance_9_desc_female"
+msgstr "Güzelliğin nefes kesiyor, bir kez görmek unutmamaya yeter."
+
+msgid "appearance_9_desc_male"
+msgstr "Yüzün de havan da en üst düzeyde, insanlar dönüp dönüp bakıyor."
+
+msgid "appearance_9_name"
+msgstr "Eşsiz"
+
+msgid "daughter"
+msgstr "kız"
+
+msgid ""
+"{name} has awakened their spiritual roots and embarked on the path of "
+"cultivation."
+msgstr "{name} ruhsal kökünü uyandırdı ve yetişim yoluna adım attı."

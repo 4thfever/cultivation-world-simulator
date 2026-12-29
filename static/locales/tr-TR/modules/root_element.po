@@ -1,0 +1,54 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Root Element
+msgid "gold_element"
+msgstr "Metal"
+
+msgid "root_dark"
+msgstr "Karanlık Kök"
+
+msgid "root_earth"
+msgstr "Toprak Kök"
+
+msgid "root_fire"
+msgstr "Ateş Kök"
+
+# Root Keys
+msgid "root_gold"
+msgstr "Metal Kök"
+
+msgid "root_heaven"
+msgstr "Göksel Kök"
+
+msgid "root_ice"
+msgstr "Buz Kök"
+
+msgid "root_thunder"
+msgstr "Yıldırım Kök"
+
+msgid "root_water"
+msgstr "Su Kök"
+
+msgid "root_wind"
+msgstr "Rüzgâr Kök"
+
+msgid "root_wood"
+msgstr "Ağaç Kök"
+
+msgid "water_element"
+msgstr "Su"
+
+msgid "wood_element"
+msgstr "Ağaç"

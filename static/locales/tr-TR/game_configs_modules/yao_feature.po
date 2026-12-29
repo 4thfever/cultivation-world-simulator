@@ -1,0 +1,37 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "PERSONA_1015_NAME"
+msgstr "Başka Irklara Dost"
+
+msgid "PERSONA_1015_DESC"
+msgstr ""
+"Başka ırklardan yetişimcilere doğal bir merak ve yakınlık duyarsın, köken "
+"farkını aşıp ilişki kurmaya istekli olursun."
+
+msgid "PERSONA_1016_NAME"
+msgstr "Başka Irklara Düşman"
+
+msgid "PERSONA_1016_DESC"
+msgstr ""
+"Irkı seninkinden farklı yetişimcileri içgüdüyle itersin, başka ırktan birine"
+" gerçekten güvenmen zordur."
+
+msgid "WORLD_INFO_RACE_TITLE"
+msgstr "Irk"
+
+msgid "WORLD_INFO_RACE_NAME"
+msgstr "Irk"
+
+msgid "WORLD_INFO_RACE_DESC"
+msgstr ""
+"Dünyada insan ve yao yetişimciler vardır. Yao'ların tilki, kurt, kuş, yılan,"
+" kaplumbağa gibi ırkları, her ırkın da ayrı bir doğası vardır: tilki zeki ve"
+" kurnaz, kurt yırtıcı ve gözü pektir, kuş göçte ve gözcülükte iyidir, yılan "
+"sabırlı ve zehirlidir, kaplumbağa uzun yaşar ve iyi savunur. Yao'lar yetişim"
+" yapabilir ve onları kabul eden tarikatlara girebilir. İnsan töresine ya da "
+"Konfüçyüsçü düzene önem veren bazı tarikatlar ise yao kabul etmez."

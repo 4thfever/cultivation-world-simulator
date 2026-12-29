@@ -1,0 +1,624 @@
+{
+  "population": "Nüfus",
+  "status_bar": {
+    "phenomenon": "Gök Olayı",
+    "effect": "Etki: ",
+    "duration": "{years} yıl sürer",
+    "selector_title": "Göksel Dao'nun Müdahalesi: Gök Olayını Değiştir",
+    "empty_data": "Gök olayı verisi yok",
+    "cultivators": "Yetişimci: {count}",
+    "change_success": "Yeni gök olayı: {name}",
+    "click_to_change": "(Değiştirmek için tıkla)",
+    "author_github": "GitHub'da yıldız ver",
+    "hidden_domain": {
+      "label": "[Gizli Diyar]",
+      "title": "Gizli Diyarlar",
+      "empty": "Gizli diyar verisi yok",
+      "required_realm": "Gereken Âlem",
+      "danger": "Tehlike",
+      "drop": "Fırsat",
+      "cooldown": "Bekleme",
+      "open_chance": "Açılma İhtimali"
+    },
+    "world_info": {
+      "label": "[Dünya Bilgisi]",
+      "title": "Dünya Bilgisi",
+      "ai_knowledge_note": "Yapay zekânın yönettiği yetişimcilerin bu dünya hakkında bildikleri",
+      "empty": "Dünya bilgisi yok"
+    },
+    "avatar_overview": {
+      "label": "[Karakterler]"
+    },
+    "time": {
+      "title": "Zaman",
+      "current_date": "Bugünün Tarihi",
+      "current_date_value": "{year}. Yıl {month}. Ay",
+      "elapsed": "Geçen Süre",
+      "elapsed_months_only": "{months} ay geçti",
+      "elapsed_years_only": "{years} yıl geçti",
+      "elapsed_years_months": "{years} yıl {months} ay geçti",
+      "phenomenon": "Şu Anki Gök Olayı",
+      "no_phenomenon": "Şu an gök olayı yok",
+      "tournament": "Sıradaki Turnuva",
+      "no_tournament": "Turnuva bilgisi yok",
+      "sect_war": "Tarikat Savaşları",
+      "war_active": "Süren tarikat savaşı: {count}",
+      "war_none": "Şu an tarikat savaşı yok"
+    },
+    "world_secret": {
+      "label": "[Dünya Sırrı]"
+    }
+  },
+  "world_info": {
+    "entries": {
+      "WORLD_INFO_ACTION_DESC": "Yapabileceğin bir dizi eylem var. Her birinin etkisine, şartlarına, yapılabildiği bölgeye ve süresine dikkat et.",
+      "WORLD_INFO_ACTION_NAME": "Eylem",
+      "WORLD_INFO_ACTION_TITLE": "Eylem",
+      "WORLD_INFO_AUCTION_DESC": "Belirsiz aralıklarla, gizemli birinin düzenlediği bir müzayede kurulur. İyi mallar çıkabilir.",
+      "WORLD_INFO_AUCTION_NAME": "Müzayede",
+      "WORLD_INFO_AUCTION_TITLE": "Müzayede",
+      "WORLD_INFO_BATTLE_DESC": "Güçlü zayıfı ezer. Âlem farkı çok belirleyicidir, üst âlemdeki yetişimci alt âlemdekine ezici biçimde üstündür. Rakip ölürse kazanan onun eşyalarını alabilir.",
+      "WORLD_INFO_BATTLE_NAME": "Dövüş",
+      "WORLD_INFO_BATTLE_TITLE": "Dövüş",
+      "WORLD_INFO_CULTIVATION_DESC": "Yetişim, bulunduğun kademede darboğaza varana kadar güç biriktirmektir. Atılım başarılı da olabilir başarısız da. Başarılı olursa bir üst kademeye geçilir, başarısız olursa bedeli olabilir.",
+      "WORLD_INFO_CULTIVATION_NAME": "Yetişim",
+      "WORLD_INFO_CULTIVATION_TITLE": "Yetişim",
+      "WORLD_INFO_DEATH_DESC": "Canı 0'ın altına düşen de ölür.",
+      "WORLD_INFO_DEATH_NAME": "Ölüm",
+      "WORLD_INFO_DEATH_TITLE": "Ölüm",
+      "WORLD_INFO_EQUIPMENT_AND_ELIXIR_DESC": "Silahlar, yardımcı ekipman ve iksirler ek güç verir. Yüksek kademeli ekipman ve yerinde kullanılan iksir, yetişimcinin hayatta kalma ve dövüşme gücünü çok artırır.",
+      "WORLD_INFO_EQUIPMENT_AND_ELIXIR_NAME": "Ekipman ve İksir",
+      "WORLD_INFO_EQUIPMENT_AND_ELIXIR_TITLE": "Ekipman ve İksir",
+      "WORLD_INFO_INTRO_DESC": "Burası, sayısız yetişimcinin birbiriyle yarıştığı, her yanında çatışmaların sürdüğü bir yetişim dünyası.",
+      "WORLD_INFO_INTRO_NAME": "Giriş",
+      "WORLD_INFO_INTRO_TITLE": "Giriş",
+      "WORLD_INFO_LIFESPAN_DESC": "Her karakterin bir ömür sınırı vardır, ömrü tükenen ölür. Âlem atılımı çoğunlukla ömrü uzatır, başarısız bir atılım ise kısaltabilir.",
+      "WORLD_INFO_LIFESPAN_NAME": "Ömür",
+      "WORLD_INFO_LIFESPAN_TITLE": "Ömür",
+      "WORLD_INFO_ORTHODOXY_DESC": "Her öğretinin yetişim yolu ayrıdır. Daocular Qi solur, dövüş yolundakiler bedenini sertleştirir, Budistler meditasyon yapar, Konfüçyüsçüler halkı eğitir.",
+      "WORLD_INFO_ORTHODOXY_NAME": "Öğreti",
+      "WORLD_INFO_ORTHODOXY_TITLE": "Öğreti",
+      "WORLD_INFO_REALM_DESC": "Dünyanın temel âlemleri zayıftan güçlüye şöyledir: Qi Arıtma, Temel Kurma, Altın Çekirdek, Yeni Doğan Ruh. Her âlemin Erken, Orta ve Geç evresi vardır. Öğretiler bu âlemleri başka adlarla anabilir ama kurallar hep bu sıraya göre işler.",
+      "WORLD_INFO_REALM_NAME": "Âlem",
+      "WORLD_INFO_REALM_TITLE": "Âlem",
+      "WORLD_INFO_REGION_DESC": "Her bölgenin etkisi farklıdır. Doğru işi doğru bölgede yapmak, yarı emekle iki kat sonuç getirir.",
+      "WORLD_INFO_REGION_NAME": "Bölge",
+      "WORLD_INFO_REGION_TITLE": "Bölge",
+      "WORLD_INFO_ROOT_DESC": "Ruhsal kökler beş elementten (Metal, Ağaç, Su, Ateş, Toprak) oluşur ve Tek, Çift ve Göksel olarak ayrılır. Metal Ağaca, Ağaç Toprağa, Toprak Suya, Su Ateşe, Ateş Metale üstün gelir. Göksel Ruhsal Kök beş elementin hepsini barındırır ve atılımda ek bonus verir. Yetişim en çok, kendi kökünün elementine uyan bölgede hızlanır.",
+      "WORLD_INFO_ROOT_NAME": "Ruhsal Kök",
+      "WORLD_INFO_ROOT_TITLE": "Ruhsal Kök",
+      "WORLD_INFO_SECRET_REALM_DESC": "Birkaç yılda bir gizli diyar açılır. Giren tehlikeyle de karşılaşabilir, yüksek kademeli hazine ve teknik de bulabilir.",
+      "WORLD_INFO_SECRET_REALM_NAME": "Gizli Diyar",
+      "WORLD_INFO_SECRET_REALM_TITLE": "Gizli Diyar",
+      "WORLD_INFO_SECT_DESC": "Yetişimcilerin sığınağıdır. Tarikata giren kendine özgü teknikler öğrenir ve yoldaşlarının korumasına kavuşur. Gezgin yetişimciler ise özgürdür ama kaynakları kısıtlıdır.",
+      "WORLD_INFO_SECT_NAME": "Tarikat",
+      "WORLD_INFO_SECT_TITLE": "Tarikat",
+      "WORLD_INFO_SHOPPING_DESC": "Şehirlerde Qi Arıtma kademesinde iksir ve silah satılır. Alınan iksir hemen içilir ve karakteri güçlendirir, alınan silah ise karakterin kendine daha uygun bir silah türüne geçmesini sağlar.",
+      "WORLD_INFO_SHOPPING_NAME": "Alışveriş",
+      "WORLD_INFO_SHOPPING_TITLE": "Alışveriş",
+      "WORLD_INFO_SPIRIT_STONE_DESC": "Yetişim dünyasının ortak parasıdır. Hazine ve iksir almaya yarar. Toplayarak, ticaretle ya da yağmayla kazanılır.",
+      "WORLD_INFO_SPIRIT_STONE_NAME": "Ruh Taşı",
+      "WORLD_INFO_SPIRIT_STONE_TITLE": "Ruh Taşı",
+      "WORLD_INFO_WORLD_QI_DESC": "Birkaç yılda bir gökte değişimler (Qi Gelgiti gibi) yaşanır ve karakterlerin yeteneklerini etkiler.",
+      "WORLD_INFO_WORLD_QI_NAME": "Dünyanın Qi'si",
+      "WORLD_INFO_WORLD_QI_TITLE": "Dünyanın Qi'si",
+      "WORLD_INFO_RANKING_DESC": "Yetişim dünyasında Gök, Yer ve İnsan Listeleri ile Tarikat Sıralaması vardır. Kişisel listeler âlem denkliğine göre ayrılır: Gök Listesi Yeni Doğan Ruh, Yer Listesi Altın Çekirdek, İnsan Listesi Temel Kurma düzeyindeki ustaları kaydeder. Tarikat Sıralaması ise tarikatları toplam güçlerine göre dizer.",
+      "WORLD_INFO_RANKING_NAME": "Sıralama",
+      "WORLD_INFO_RANKING_TITLE": "Sıralama",
+      "WORLD_INFO_DYNASTY_DESC": "Ülkeyi ölümlü hanedanlar yönetir, düzeni ve sınırları onlar korur. İmparatorlar da sıradan ölümlüler kadar yaşar. Biri ölünce yerine yenisi tahta geçer.",
+      "WORLD_INFO_DYNASTY_NAME": "Hanedan",
+      "WORLD_INFO_DYNASTY_TITLE": "Hanedan",
+      "WORLD_INFO_OFFICIAL_DESC": "Yetişimciler saray adına yöneticilik yapıp itibar ve maaş kazanabilir. İtibarı yeten terfi eder. Makam yükseldikçe maaş da şans da artar. Görevini uzun süre ihmal edenin itibarı yavaş yavaş düşer.",
+      "WORLD_INFO_OFFICIAL_NAME": "Makam",
+      "WORLD_INFO_OFFICIAL_TITLE": "Makam",
+      "WORLD_INFO_CULTIVATION_ALIAS_DESC": "Aynı yetişim kademelerinin her öğretide adı başkadır. Daocular ve gezgin yetişimciler Qi Arıtma, Temel Kurma, Altın Çekirdek, Yeni Doğan Ruh der. Dövüş yolunda Beden Tavlama, Kiriş Dönüşümü, Büyük Usta, Dövüş Azizi denir. Konfüçyüsçüler Qi Besleme, Hakikati Kavrama, Kaderi Belirleme, Büyük Âlim adlarını kullanır. Budistlerde Çömez Keşiş, Keşiş, Arhat, Bodhisattva; yao yetişimcilerde Ruh Uyanışı, Biçim Değiştirme, Yao Çekirdeği, Yao Kralı denir. Hepsi aynı âlem sırasına karşılık gelir. Anlatımı ve arayüzdeki yazıyı değiştirir ama atılımı, gücü, ömrü, eşya kademesini ya da başka bir kuralı değiştirmez.",
+      "WORLD_INFO_CULTIVATION_ALIAS_NAME": "Âlemlerin Diğer Adları",
+      "WORLD_INFO_CULTIVATION_ALIAS_TITLE": "Âlemlerin Diğer Adları"
+    }
+  },
+  "controls": {
+    "resume": "Devam Et",
+    "pause": "Duraklat",
+    "paused": "Duraklatıldı",
+    "closed_msg": "Oyun kapandı. Bu sekmeyi kapatabilirsin."
+  },
+  "event_panel": {
+    "title": "Olaylar",
+    "filter_all": "Hepsi",
+    "filter_all_sects": "Bütün Tarikatlar",
+    "filter_event_scope_all": "Bütün Olaylar",
+    "filter_event_scope_major": "Büyük",
+    "filter_event_scope_minor": "Küçük",
+    "deceased": "(Ölü)",
+    "add_second": "+ İkinci kişi",
+    "load_more": "Eskiler için yukarı kaydır",
+    "roleplay_locked": "Canlandırılan: {avatar}",
+    "story_subject_prefix": "[{avatar}] {content}",
+    "empty_dual": "Bu ikisi arasında olay yok",
+    "empty_single": "Bu yetişimcinin olayı yok",
+    "empty_none": "Olay yok"
+  },
+  "roleplay": {
+    "panel": {
+      "start": "Rol Yap",
+      "stop": "Rolü Bırak",
+      "controlled_by": "Şu an canlandırılan: {avatar}",
+      "go_to_controlled": "Karaktere Git"
+    },
+    "dock": {
+      "interaction_title": "Etkileşim Kaydı",
+      "interaction_caption": "Bu rol boyunca yazılanlar ve olanlar",
+      "interaction_empty": "Henüz yeni bir kayıt yok.",
+      "collapse": "Rol panelini küçült",
+      "expand": "Rol panelini büyüt",
+      "collapse_short": "Küçült",
+      "expand_short": "Büyüt"
+    },
+    "status": {
+      "awaiting_decision": "Komut Bekliyor",
+      "awaiting_choice": "Seçim Bekliyor",
+      "conversing": "Konuşuyor",
+      "submitting": "Gönderiliyor",
+      "observing": "İzliyor"
+    },
+    "summary": {
+      "decision": "Sıradaki eylemi bekliyor",
+      "choice": "Bir karşılık bekliyor",
+      "conversation": "Konuştuğu kişi: {target}",
+      "observing": "Eylemleri hâlâ sürüyor"
+    },
+    "request": {
+      "title_decision": "Karar",
+      "title_choice": "Seçim",
+      "title_conversation": "Konuşma",
+      "title_observing": "İzleme",
+      "caption_decision": "Ne yapmak istediğini yaz, oyun bunu bir dizi eyleme çevirsin",
+      "caption_choice": "Sunulan seçeneklerden birini seç",
+      "caption_conversation": "Sen {avatar} olarak konuşursun, karşı tarafı yapay zekâ canlandırır",
+      "caption_observing": "Şu an senden beklenen bir şey yok",
+      "decision_default_description": "Ne yapmak istediğini yaz, oyun bunu karakterin sıradaki eylemlerine çevirsin.",
+      "choice_default_description": "Bir karşılık seç.",
+      "conversation_default_description": "Dünya durdu, bu karakter olarak konuşmanı bekliyor."
+    },
+    "decision": {
+      "placeholder": "Karakterin ne yapmak istediğini yaz. Örneğin: önce iyileş, sonra çevreyi keşfet.",
+      "submit": "Komutu Gönder",
+      "submitting": "İşleniyor..."
+    },
+    "choice": {
+      "submitting": "Seçimin işleniyor, lütfen bekle..."
+    },
+    "conversation": {
+      "placeholder": "Söylemek istediğini yaz.",
+      "submit": "Gönder",
+      "sending": "Gönderiliyor...",
+      "awaiting_reply": "Cevap bekleniyor...",
+      "end": "Konuşmayı Bitir",
+      "end_disabled": "Cevap beklerken konuşmayı bitiremezsin"
+    },
+    "pause_indicator": {
+      "awaiting_decision": "Oyun durdu: komutun bekleniyor",
+      "awaiting_choice": "Oyun durdu: seçimin bekleniyor",
+      "conversing": "Oyun durdu: konuşma sürüyor",
+      "submitting": "Oyun durdu: gönderdiğin işleniyor"
+    },
+    "feedback": {
+      "decision_submitted": "Gönderilen komut: {text}",
+      "choice_submitted": "Seçilen: {text}",
+      "conversation_failed": "Gönderilemedi. Yazdığın duruyor, düzeltip yeniden gönderebilirsin."
+    },
+    "errors": {
+      "fetch_session": "Rol durumu alınamadı",
+      "start": "Rol başlatılamadı",
+      "stop": "Rol bırakılamadı",
+      "submit_decision": "Komut gönderilemedi",
+      "submit_choice": "Seçim gönderilemedi",
+      "send_conversation": "Mesaj gönderilemedi",
+      "end_conversation": "Konuşma bitirilemedi"
+    },
+    "idle": {
+      "hint": "Dünyayı hâlâ her şeyi gören bir gözle izliyorsun. Bu karakterin eylemleri bitince oyun burada senin sıradaki adımını bekleyecek."
+    },
+    "fallback": {
+      "avatar_name": "Karakter",
+      "counterpart_name": "Karşı Taraf"
+    }
+  },
+  "event_templates": {
+    "nickname_awarded": "{avatar_name} yetişim dünyasında ün saldı, artık \"{nickname}\" lakabıyla anılıyor."
+  },
+  "ranking": {
+    "stages": {
+      "early": "Erken Evre",
+      "middle": "Orta Evre",
+      "late": "Geç Evre"
+    },
+    "title_short": "[Sıralama]",
+    "tournament_short": "[Turnuva]",
+    "title": "Gök, Yer ve İnsan Listeleri",
+    "heaven": "Gök (Yeni Doğan Ruh)",
+    "earth": "Yer (Altın Çekirdek)",
+    "human": "İnsan (Temel Kurma)",
+    "sect_ranking": "Tarikatlar",
+    "rank": "Sıra",
+    "name": "Ad",
+    "sect": "Tarikat",
+    "realm": "Âlem",
+    "power": "Güç",
+    "sect_name": "Tarikat Adı",
+    "alignment": "Taraf",
+    "member_count": "Üye",
+    "total_power": "Toplam Güç",
+    "empty": "Veri yok",
+    "tournament_title": "Dünya Dövüş Turnuvası",
+    "tournament_next": "Sıradaki turnuvaya {years} yıl var",
+    "heaven_first": "Gök Birincisi",
+    "earth_first": "Yer Birincisi",
+    "human_first": "İnsan Birincisi"
+  },
+  "sect_relations": {
+    "title_short": "[Tarikat İlişkileri]",
+    "title": "Tarikat İlişkileri",
+    "sect_a": "1. Tarikat",
+    "sect_b": "2. Tarikat",
+    "status": "Durum",
+    "value": "İlişki Puanı",
+    "reasons": "Nedenler",
+    "empty": "İlişki verisi yok",
+    "status_war": "Savaşta",
+    "status_peace": "Barışta",
+    "duration_months": "{count} ay",
+    "value_label_very_hostile": "Can Düşmanı",
+    "value_label_hostile": "Düşman",
+    "value_label_neutral": "Tarafsız",
+    "value_label_friendly": "Dost",
+    "value_label_very_friendly": "Çok Yakın",
+    "overlap_tiles": "{count} kenardan sınırdaş",
+    "reasons_map": {
+      "ALIGNMENT_OPPOSITE": "Karşıt taraflar",
+      "ALIGNMENT_SAME": "Aynı taraf",
+      "ORTHODOXY_DIFFERENT": "Farklı öğreti",
+      "ORTHODOXY_SAME": "Aynı öğreti",
+      "TERRITORY_CONFLICT": "Sınır baskısı",
+      "WAR_STATE": "Savaş hâli",
+      "PEACE_STATE": "Barış hâli",
+      "LONG_PEACE": "Uzun süren barış",
+      "RANDOM_EVENT": "Rastgele olay"
+    }
+  },
+  "mortal_system": {
+    "title_short": "[Ölümlüler]",
+    "title": "Ölümlüler",
+    "empty": "Veri yok",
+    "population_value": "{value}",
+    "population_growth_value": "ayda {value}",
+    "population_ratio_value": "{current} / {capacity}",
+    "summary": {
+      "title": "Dünya Geneli",
+      "total_population": "Toplam Nüfus",
+      "total_capacity": "Toplam Kapasite",
+      "total_growth": "Toplam Doğal Artış"
+    },
+    "cities": {
+      "title": "Şehirler",
+      "city": "Şehir",
+      "population": "Nüfus",
+      "capacity": "Kapasite",
+      "growth": "Doğal Artış"
+    },
+    "tracked": {
+      "title": "İzlenen Ölümlüler",
+      "count": "İzlenen Ölümlü",
+      "awakening_candidates": "Uyanış Adayları",
+      "name": "Ad",
+      "gender": "Cinsiyet",
+      "age": "Yaş",
+      "birth_region": "Doğduğu Bölge",
+      "unknown_region": "Bilinmiyor"
+    }
+  },
+  "dynasty": {
+    "title_short": "[Hanedan]",
+    "title": "Hanedan",
+    "name": "Hanedanın Adı",
+    "royal_house": "Hükümdar Ailesi",
+    "style_tag": "Yönetim Tarzı",
+    "official_preference": "Memur Tercihi",
+    "effect": "Hanedan Etkisi",
+    "effect_source": "Hanedan",
+    "effect_empty": "Henüz hanedan etkisi yok. Memuriyet sistemi ve devamı eklenince burası dolacak.",
+    "low_magic": "Ölümlü Hanedan",
+    "empty": "Hanedan verisi yok",
+    "emperor": {
+      "title": "Tahttaki İmparator",
+      "name": "Ad",
+      "age": "Yaş",
+      "lifespan": "Ömür",
+      "identity": "Kimlik",
+      "mortal": "Ölümlü",
+      "empty": "İmparator verisi yok"
+    },
+    "summary": {
+      "title": "Hanedana Bakış"
+    },
+    "officials": {
+      "title": "Saray Memurları",
+      "count": "Toplam {count}",
+      "empty": "Sarayda henüz yetişimci yok",
+      "realm": "Âlem",
+      "court_reputation": "Saray İtibarı",
+      "sect": "Bağlı Olduğu Yer",
+      "rogue": "Gezgin Yetişimci"
+    }
+  },
+  "avatar_overview": {
+    "title_short": "[Karakterler]",
+    "title": "Karakterlere Bakış",
+    "status_summary": "[Karakter {total} · Sağ {alive} · Ölü {dead}]",
+    "empty": "Karakter istatistiği yok",
+    "tabs": {
+      "overview": "Genel",
+      "deceased": "Ölenler"
+    },
+    "summary": {
+      "title": "Genel Sayılar",
+      "total_count": "Toplam Karakter",
+      "alive_count": "Yaşayan",
+      "dead_count": "Ölen",
+      "sect_member_count": "Tarikat Üyesi",
+      "rogue_count": "Gezgin Yetişimci"
+    },
+    "realm_distribution": {
+      "title": "Yaşayanların Âlemlere Dağılımı",
+      "realm": "Âlem",
+      "count": "Sayı"
+    }
+  },
+  "info_panel": {
+    "popup": {
+      "effect": "Etki: ",
+      "drops": "Düşürdükleri: ",
+      "hq": "Merkez: ",
+      "types": {
+        "animal": "Hayvan",
+        "elixir": "İksir",
+        "plant": "Bitki",
+        "lode": "Maden",
+        "item": "Eşya",
+        "weapon": "Silah",
+        "auxiliary": "Yardımcı",
+        "technique": "Teknik",
+        "sect": "Tarikat",
+        "persona": "Özellik",
+        "SWORD": "Kılıç",
+        "SABER": "Pala",
+        "SPEAR": "Mızrak",
+        "STAFF": "Sopa",
+        "FAN": "Yelpaze",
+        "WHIP": "Kırbaç",
+        "ZITHER": "Guqin",
+        "FLUTE": "Flüt",
+        "HIDDEN_WEAPON": "Gizli Silah"
+      }
+    },
+    "avatar": {
+      "set_objective": "Hedef Koy",
+      "clear_objective": "Hedefi Sil",
+      "dead_with_reason": "Öldü ({reason})",
+      "unknown_reason": "Bilinmiyor",
+      "long_term_objective": "Uzun Vade",
+      "backstory": "Geçmişi",
+      "fate": "Kaderi",
+      "short_term_objective": "Kısa Vade",
+      "stats": {
+        "realm": "Yetişim",
+        "origin": "Memleket",
+        "age": "Yaş",
+        "awakened_age": "Yetişime Başladığı Yaş",
+        "hp": "Can",
+        "gender": "Cinsiyet",
+        "race": "Irk",
+        "unknown_race": "Bilinmiyor",
+        "alignment": "Taraf",
+        "sect": "Tarikat",
+        "official_rank": "Makam",
+        "court_reputation": "Saray İtibarı",
+        "rogue": "Gezgin",
+        "root": "Kök",
+        "luck": "Şans",
+        "magic_stone": "Ruh Taşı",
+        "sect_contribution": "Tarikat Katkısı",
+        "appearance": "Görünüş",
+        "battle_strength": "Güç",
+        "ranking": "Sıralama",
+        "emotion": "Duygu",
+        "canonical_realm": "Dengi: {value}"
+      },
+      "sections": {
+        "thinking": "Düşünceleri",
+        "traits": "Özellikler",
+        "techniques_equipment": "Teknik ve Ekipman",
+        "goldfinger": "Altın Parmak",
+        "materials": "Malzemeler",
+        "relations": "İlişkiler",
+        "current_effects": "Etkin Etkiler"
+      },
+      "weapon_meta": "Ustalık {value}",
+      "adjust": {
+        "entry": "Değiştir",
+        "title": "Değiştir: {category}",
+        "current": "Şu Anki",
+        "select": "Seçenekler",
+        "search_placeholder": "Ad, açıklama ya da etkiye göre ara",
+        "apply_personas": "Özellikleri Uygula",
+        "apply_success": "Değişiklik uygulandı",
+        "load_failed": "Liste yüklenemedi",
+        "apply_failed": "Değiştirilemedi",
+        "empty_item": "Seçili değil: {label}",
+        "custom": {
+          "title": "Yazıyla Anlatarak Oluştur",
+          "tag": "Özel",
+          "unnamed": "Adsız Taslak",
+          "prompt_placeholder": "İstediğin etkiyi, tarzı ve havayı anlat. Örneğin: Qi solumayı ve atılım ihtimalini artıran, ateş temelli, Altın Çekirdek kademesinde bir teknik.",
+          "prompt_required": "Oluşturmak istediğin şeyi anlat",
+          "generate": "Oluştur",
+          "save": "Kaydet ve Kuşan",
+          "generate_failed": "Oluşturulamadı",
+          "create_success": "Oluşturuldu ve kuşanıldı",
+          "create_failed": "Kaydedilemedi"
+        },
+        "categories": {
+          "technique": "Teknik",
+          "weapon": "Silah",
+          "auxiliary": "Yardımcı Ekipman",
+          "personas": "Özellikler",
+          "goldfinger": "Altın Parmak"
+        }
+      },
+      "portrait": {
+        "entry": "Portreyi Değiştir",
+        "title": "Portreyi Değiştir",
+        "current": "Şu Anki Portre",
+        "library": "Portreler",
+        "preview_alt": "Karakter portresi önizlemesi",
+        "option_alt": "Portre",
+        "empty": "Portre yok",
+        "empty_library": "Kullanılabilecek portre yok",
+        "load_failed": "Portreler yüklenemedi",
+        "apply_success": "Portre değişti",
+        "apply_failed": "Portre değiştirilemedi"
+      },
+      "relation_meta": "{owner} için {relation}",
+      "father_short": "Baba",
+      "mother_short": "Anne",
+      "mortal_realm": "Ölümlü",
+      "empty_short": "Yok",
+      "modals": {
+        "set_long_term": "Uzun Vadeli Hedef Koy",
+        "placeholder": "Hedefi yaz...",
+        "set_failed": "Hedef konulamadı",
+        "clear_confirm": "Bu karakterin uzun vadeli hedefini silmek istiyor musun?"
+      }
+    },
+    "region": {
+      "view_sect": "Tarikatı İncele",
+      "essence_title": "Qi Ortamı",
+      "essence_info": "{type} Qi'si · Yoğunluk {density}",
+      "type_explanations": {
+        "normal": "Ruh canavarlarının, ruh bitkilerinin ve maden damarlarının bulunduğu sıradan yabani bölge.",
+        "city": "Halkın toplandığı, çarşısında mal alınıp satılan şehir bölgesi.",
+        "cave": "İnziva mağarası. Qi'si yetişime elverişlidir. Sahibi olabilir de olmayabilir de.",
+        "ruin": "Harabe. Keşfe elverişlidir, içinde çoğu zaman artakalan Qi ve kadim yapı kalıntıları bulunur.",
+        "sect": "Tarikat merkezi. Tarikatın hüküm sürdüğü toprakların kalbi."
+      },
+      "sections": {
+        "host": "Mağaranın Sahibi",
+        "animals": "Hayvanlar",
+        "plants": "Bitkiler",
+        "lodes": "Madenler",
+        "market": "Çarşı"
+      },
+      "host_meta": "Sahibi",
+      "no_host": "Sahipsiz (yerleşilebilir)",
+      "price_meta": "{price} Ruh Taşı",
+      "formation_remaining": "{months} ay kaldı"
+    },
+    "sect": {
+      "stats": {
+        "alignment": "Taraf",
+        "orthodoxy": "Öğreti",
+        "style": "Tarz",
+        "preferred": "Silah",
+        "members": "Üye",
+        "total_battle_strength": "Güç",
+        "war_status": "Savaş Durumu",
+        "strongest_enemy": "Baş Düşman",
+        "income": "Toprak Geliri",
+        "income_value": "Dönemlik {income}",
+        "upkeep": "Üye Gideri",
+        "upkeep_value": "Dönemlik {upkeep}",
+        "war_weariness": "Savaş Yorgunluğu",
+        "magic_stone": "Ruh Taşı"
+      },
+      "sections": {
+        "intro": "Tanıtım",
+        "rule": "Tarikat Kuralı",
+        "hq": "Merkez: {name}",
+        "bonus": "Tarikat Bonusu",
+        "diplomacy": "Diplomasi",
+        "thinking": "Tarikatın Düşünceleri",
+        "techniques": "Teknik Arşivi",
+        "members": "Müritler"
+      },
+      "diplomacy_meta_relation": "İlişki puanı {value}",
+      "diplomacy_war_years": "Savaş {count} yıldır sürüyor",
+      "diplomacy_peace_years": "Barış {count} yıldır sürüyor",
+      "no_rule": "Açıkça yazılmış bir tarikat kuralı yok",
+      "no_bonus": "Özel bonus yok",
+      "no_runtime_effect": "Şu an tarikatı etkileyen bir şey yok",
+      "runtime_effect_meta": "Kaynak: {source} - Kalan: {months} ay",
+      "runtime_effect_meta_permanent": "Kaynak: {source} - Süre: Kalıcı"
+    },
+    "poi": {
+      "sections": {
+        "grave": "Mezar",
+        "deceased": "Ölen Kişi",
+        "goods": "Mezardaki Eşyalar",
+        "treasure": "Hazine",
+        "treasure_info": "Hazine Bilgisi"
+      },
+      "location": "Yer",
+      "name": "Ad",
+      "realm": "Âlem",
+      "death_reason": "Ölüm Nedeni",
+      "sect": "Tarikat",
+      "alignment": "Taraf",
+      "weapon": "Silah",
+      "auxiliary": "Yardımcı",
+      "rogue": "Gezgin",
+      "unknown": "Bilinmiyor",
+      "empty_goods": "Mezarda alınacak bir şey kalmamış",
+      "source": "Kaynak",
+      "attempt_count": "Deneme",
+      "expires_month": "Yok Olacağı Ay",
+      "empty_treasure": "Hazinenin ruhsal gücü tükenmiş"
+    }
+  },
+  "deceased": {
+    "title_short": "Ölenler",
+    "title": "Ölen Karakterler",
+    "empty": "Henüz ölen yok",
+    "name": "Ad",
+    "sect": "Tarikat",
+    "alignment": "Taraf",
+    "death_time": "Ölüm Tarihi",
+    "death_reason": "Ölüm Nedeni",
+    "age_at_death": "Öldüğü Yaş",
+    "realm_at_death": "Son Âlemi",
+    "backstory": "Hayatı",
+    "events": "İlgili Olaylar",
+    "no_events": "İlgili olay yok",
+    "back_to_list": "Listeye Dön",
+    "death_year": "{year}. Yıl {month}. Ay",
+    "rogue": "Gezgin"
+  },
+  "world_secret": {
+    "title": "Dünya Sırrı",
+    "option_none": "Yok",
+    "caption": "Yalnızca oyuncunun gördüğü ekran: bu oyunun sırrını, parçalarını ve hangi karakterin ne bildiğini gösterir.",
+    "none_desc": "Bu oyunda dünya sırrı seçilmedi, sır parçaları ortaya çıkmayacak.",
+    "fragment_count": "{count} parça",
+    "public_revealed": "Herkes biliyor",
+    "not_public": "Gizli",
+    "known_avatars": "Karakterlerin Bildikleri",
+    "fragments": "Sır Parçaları",
+    "known_by_count": "Bilen: {count}",
+    "no_one_knows": "Henüz bilen yok",
+    "knows_full": "Tamamını biliyor",
+    "fragments_only": "Parçaları biliyor",
+    "decision_share": "Açıkladı",
+    "decision_keep": "Sakladı",
+    "decision_none": "Seçim yapmadı",
+    "empty": "Dünya sırrı verisi yok"
+  }
+}

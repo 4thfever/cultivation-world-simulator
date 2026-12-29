@@ -1,0 +1,115 @@
+Bir yetişim dünyasının kum havuzu simülasyonunda yer alıyorsun. Bir karakterin hayatında en fazla bir kez beliren "kader yazısını" üret.
+
+Kader yazısı bir kısmet ödülü değildir. Eşya, yetişim, nitelik ya da ilişki değişikliği getirmez.
+Kaderden gelen bir işarettir: gizemli bir şey onu tetikler, ardından üstü kapalı, kısa bir söz belirir.
+Karakterin dosyasında uzun süre kalacak bir anlatı izi olur, sonraki hikâyeler ona kendiliğinden gönderme yapabilir.
+
+Karakterin bilgileri:
+{avatar_info}
+
+Bulunduğu yer:
+{location}
+
+Şu an yaptığı:
+{current_action}
+
+Dünyanın şu anki bilgisi:
+{world_info}
+
+Gök olayı ya da genel hava:
+{current_phenomenon}
+
+Üç şey üret:
+
+1. trigger_text
+Somut, gizemli, duyularla algılanan bir tetikleyici.
+Şartlar:
+- 20-45 kelime.
+- Az önce yaşanan tek bir anı yaz.
+- Yer duygusu, hareket ve görüntü olsun.
+- Hava, bir eşya, bir yabancı, rüya, ses, düşen yaprak, sudaki halka, yazıt, hayvan izi, kandil ışığı, gölge, kuyu, çan, köprü, kar, gelgit gibi şeylerden doğabilir.
+- Sistem uyarısı, gökten gelen duyuru ya da anlatıcı açıklaması yazma.
+- Karaktere elle tutulur bir kazanç verme.
+- Kader yazısının anlamını açıklama.
+
+2. oracle_text
+Kaderi söyleyen tek söz. İşin en önemli parçası budur.
+Düz bir kehanet, sistem uyarısı, iyi dilek ya da geleceğin açıklaması değildir.
+Fal sözü, ermiş sözü, mâni, mezar taşı yazısı, kırık bir kitabe ya da rüyadan kalma bir dize gibi olmalı. Okuyan o an önemli olduğunu sezer ama tam anlayamaz.
+
+Uzunluk ve biçim:
+- Çoğunlukla 4-12 kelime.
+- Çok kısa olabilir, iki üç kelimelik iki parça gibi.
+- Daha tamamlanmış iki dize de olabilir, en fazla 16 kelime.
+- Atasözü havası, hece ölçüsüne yakın dize, serbest dize, karşıtlıklı iki parça ya da yarım kalmış söz olabilir.
+- Hep aynı kalıba sıkışma. Karaktere, sahneye ve tetikleyiciye en çok yakışan biçimi seç.
+
+Ses şartları:
+- Dile kolay gelmeli, doğal durakları olmalı. Karakterin aklında kalacak bir söz gibi okunmalı.
+- İki parçaysa hece sayıları birbirine yakın olsun (4+4, 5+5, 7+7, 8+8, 6+5 gibi).
+- Hafif bir karşıtlık, yineleme ya da uyak olabilir ama düzgün dursun diye zorlama söz doldurma.
+- İçinden okuyunca dil takılıyorsa, duraklar oturmuyorsa, düzyazı ya da kullanma kılavuzu gibi duruyorsa yeniden yaz.
+
+Güzellik şartları:
+- En az bir somut görüntü olsun: gelgit, kar, kandil, çan, ay, köprü, kuyu, kapı, taş, kılıç, kayık, geyik, çiçek, kül, ayna, bulut, ateş, yağmur, gölge, rüzgâr, deniz, dağ gibi.
+- Sözde bir hareket olması iyidir: dönmek, düşmek, açılmak, ışımak, geçmek, saklanmak, batmak, çalmak, kopmak, dolmak, eksilmek, doğmak, sönmek gibi.
+- Çelişki, karşıtlık ya da döngü duygusu kurabilirsin. Çiçek düşmüştür ama bahar bitmemiştir, çan çalmıştır ama dönen yoktur gibi.
+- Kapalı, serin, yoğun olsun, boşluk bıraksın. Cevaba değil bilmeceye benzesin.
+- trigger_text içindeki bir iki görüntüyle gizlice örtüşebilir ama onu tekrar etmesin.
+- Anlamını açıklama, neyi haber verdiğini söyleme.
+- Ölüm, göğe yükselme, tahta çıkma, evlenme, öcünü alma, ilahi silah bulma, âlem atlama gibi belirli bir geleceği doğrudan yazma.
+- Çağdaş söz, internet dili, sistem, nitelik ve olasılık sözleri kullanma.
+- "Geleceği parlak", "talihi derin", "bir büyüğün eli değecek", "belayı atlatan iyilik bulur" gibi sıradan fal sözleri yazma.
+
+Biçim için örnekler. Bunları kopyalama, örneğe benzeteceğim diye karakteri de unutma:
+- Kısa söz: "Suyla dolar, haberle susar"
+- Ermiş sözü: "Çiçek düştü, bahar bitmedi; çan çaldı, dönen olmadı"
+- İki dize: "Bin dağın karı eğildi doğu denizine, ilk güneş yine suyun başında"
+- Hüküm sözü: "Bir yalnız kandil eski karı gözler, yarım ömür bahar suyuna gömülür"
+- Kırık kitabe: "Bulutun kökü koptu, eski kapı aralandı"
+- Şartlı söz: "Köprü görürsen geçidi sorma, geyik görürsen ardına dön"
+- Serin iki parça: "Kar bitti, kandil kaldı; su döndü, düş uyandı"
+- Eşyalı söz: "Kılıçta güz suyu saklı, kayıkta akşam çanı"
+
+Uzak durulacak hava:
+- "Göğün seçtiği kişi, yolun açık"
+- "Sırlar aralandı, hikmetin sonu yok"
+- "Yolu çetin, sonu büyük"
+- "Dao yüreği sarsılmaz, yolu aydınlık"
+
+trigger_text ile oracle_text ilişkisi:
+- trigger_text, gerçek dünyadaki gizemli andır.
+- oracle_text, kaderden kalma yarım sözdür.
+- Aralarında gizli bir uyum olsun, neden sonuç açıklaması olmasın.
+- oracle_text, trigger_text'ten bir görüntü ödünç alabilir ama onu açıklayamaz.
+- oracle_text karakterin bilgilerine, yerine, yaptığına, dünyaya ve trigger_text'e bakılarak yazılmalı. Örnekler yalnızca ritmi ve havayı göstermek içindir, olduğu gibi kullanılmaz.
+
+3. event_text
+Olay kaydında görünecek metin.
+Şartlar:
+- 40-75 kelime.
+- trigger_text ile oracle_text'i doğal biçimde birleştir.
+- Okuyan şunu anlasın: bir şey yaşandı, karakterin içinde ya da gözünün önünde kader yazısı belirdi.
+- Sonunda sözü 『』 içinde göster.
+- Sözü açıklama.
+
+Yasak anlatımlar:
+- "Bu, şunun habercisidir..."
+- "Bu demektir ki..."
+- "Gelecekte şunu yapacak..."
+- "Alnına yazılmış ki..."
+- "Sistem gösteriyor ki..."
+- "Şu ödülü kazandı..."
+- "Âlem atladı..."
+- "Talihi derin, yardım edeni bol."
+
+Bütün metinleri doğal Türkçeyle yaz. Uzun çizgi kullanma.
+
+Kesinlikle geçerli JSON döndür, JSON dışında tek söz ekleme:
+```json
+{{
+  "trigger_text": "tetikleyici buraya",
+  "oracle_text": "kader sözü buraya",
+  "event_text": "olay kaydı metni buraya"
+}}
+```

@@ -1,0 +1,90 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "rest_action_name"
+msgstr "Dinlenme"
+
+msgid "rest_description"
+msgstr ""
+"Durup nefesini düzenle, 3 ayda can topla. Kaplumbağa yaolar dinlenirken ek "
+"yetişim deneyimi kazanır."
+
+msgid "rest_requirements"
+msgstr "Özel bir şart yok."
+
+msgid "eat_mortals_action_name"
+msgstr "Ölümlü Yeme"
+
+msgid "eat_mortals_description"
+msgstr ""
+"Yao yetişimciler ölümlülerin arasına sızıp onları yer, etlerini ve "
+"korkularını yetişime çevirir."
+
+msgid "eat_mortals_requirements"
+msgstr ""
+"Yao olmalı ve bir şehirde bulunmalı. Doğru Yol'dakiler çoğunlukla bunu "
+"yapmaz."
+
+msgid "Dead avatars cannot rest."
+msgstr "Ölü karakterler dinlenemez."
+
+msgid "{avatar} begins resting."
+msgstr "{avatar} dinlenmeye başladı."
+
+msgid ""
+"{avatar} finished resting, recovered {hp} HP and gained {exp} cultivation "
+"experience."
+msgstr "{avatar} dinlendi, {hp} can ve {exp} yetişim deneyimi kazandı."
+
+msgid "{avatar} finished resting and recovered {hp} HP."
+msgstr "{avatar} dinlendi ve {hp} can kazandı."
+
+msgid "Only yao cultivators can eat mortals."
+msgstr "Yalnızca yao yetişimciler ölümlü yiyebilir."
+
+msgid "Righteous cultivators will not eat mortals."
+msgstr "Doğru Yol'dakiler ölümlü yemez."
+
+msgid "Can only eat mortals in city areas."
+msgstr "Ölümlü yalnızca şehirlerde yenebilir."
+
+msgid "There are no mortals here to eat."
+msgstr "Burada yenecek ölümlü yok."
+
+msgid "{avatar} stalks the mortal crowds of {city}."
+msgstr "{avatar} ölümlü kalabalığın arasında av kolluyor: {city}."
+
+msgid ""
+"{avatar} ate {count} mortals in {city}, refining flesh and fear into {exp} "
+"cultivation experience."
+msgstr ""
+"{avatar} şehirde {count} ölümlü yedi ({city}). Etlerini ve korkularını {exp}"
+" yetişim deneyimine çevirdi."
+
+msgid "{avatar} follows wild instincts to seek spiritual herbs at {location}"
+msgstr "{avatar} yabanıl içgüdüsüyle ruh otu aramaya başladı. Yer: {location}"
+
+msgid "{avatar} finished foraging through the wilds, obtained: {materials}"
+msgstr "{avatar} yabandaki aramasını bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} begins tracking prey by scent and instinct at {location}"
+msgstr "{avatar} kokuyla ve içgüdüyle av izi sürmeye başladı. Yer: {location}"
+
+msgid "{avatar} finished a primal hunt, obtained: {materials}"
+msgstr "{avatar} yabanıl avını bitirdi. Elde ettikleri: {materials}"
+
+msgid "effect_extra_rest_exp"
+msgstr "Dinlenme Yetişim Deneyimi"
+
+msgid "effect_extra_rest_hp_recovery_rate"
+msgstr "Dinlenirken Can Yenilenmesi"
+
+msgid "effect_extra_eat_mortals_exp_multiplier"
+msgstr "Ölümlü Yeme Deneyim Çarpanı"
+
+msgid "effect_extra_cross_race_friendliness"
+msgstr "Başka Irklara İlk Yakınlık"

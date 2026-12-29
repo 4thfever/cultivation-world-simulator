@@ -1,0 +1,86 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. cultivate_region.csv: 青峰山脉深处的金行洞府，金精气凝，刀剑鸣...
+msgid "CULTIVATE_REGION_201_DESC"
+msgstr ""
+"Yeşil Doruk Sıradağları'nın derinindeki Metal mağarası. Metal özü Qi'si "
+"burada yoğunlaşır, kılıç ve bıçak tınısı hiç kesilmez. Metal "
+"yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 太白金府
+msgid "CULTIVATE_REGION_201_NAME"
+msgstr "Taibai Altın Konağı"
+
+#. cultivate_region.csv: 青云林海中的木行洞府，生机盎然，灵药遍地...
+msgid "CULTIVATE_REGION_202_DESC"
+msgstr ""
+"Mavi Bulut Ormanı'ndaki Ağaç mağarası. Yaşam gücüyle dolup taşar, her "
+"yanında ruh otları vardır. Ağaç yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 青木洞天
+msgid "CULTIVATE_REGION_202_NAME"
+msgstr "Yeşil Ağaç Mağarası"
+
+#. cultivate_region.csv: 无边碧海深处的水行洞府，碧波万里，水精凝...
+msgid "CULTIVATE_REGION_203_DESC"
+msgstr ""
+"Uçsuz Mavi Deniz'in derinindeki Su mağarası. Mavi dalgalar on bin li uzanır,"
+" su özü ruhu yoğunlaştırır. Su yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 玄水秘境
+msgid "CULTIVATE_REGION_203_NAME"
+msgstr "Kara Su Gizli Diyarı"
+
+#. cultivate_region.csv: 炎狱火山旁的火行洞府，烈焰冲天，真火精纯...
+msgid "CULTIVATE_REGION_204_DESC"
+msgstr ""
+"Alev Zindanı Yanardağı'nın yanındaki Ateş mağarası. Alevler göğe yükselir, "
+"gerçek ateşi arıdır. Ateş yetişimcilerinin en yüce kutsal yeridir."
+
+#. cultivate_region.csv: 离火洞府
+msgid "CULTIVATE_REGION_204_NAME"
+msgstr "Li Ateşi Mağarası"
+
+#. cultivate_region.csv: 青峰山脉的土行洞府，厚德载物，山岳共鸣，...
+msgid "CULTIVATE_REGION_205_DESC"
+msgstr ""
+"Yeşil Doruk Sıradağları'ndaki Toprak mağarası. Kalın toprak her şeyi taşır, "
+"dağlar onunla birlikte tınlar. Toprak yetişimcilerinin en yüce kutsal "
+"yeridir."
+
+#. cultivate_region.csv: 厚土玄宫
+msgid "CULTIVATE_REGION_205_NAME"
+msgstr "Kalın Toprak Gizemli Sarayı"
+
+#. cultivate_region.csv: 雨林深处的上古遗迹，古藤缠绕，木行灵气与...
+msgid "CULTIVATE_REGION_206_DESC"
+msgstr ""
+"Yağmur ormanının derininde eski çağdan kalma harabeler. Yaşlı sarmaşıklar "
+"her yanı sarar, Ağaç ve Metal Qi'si birbirine karışır. İçinde eski teknikler"
+" ve ruh ilacı tarifleri saklıdır."
+
+#. cultivate_region.csv: 古越遗迹
+msgid "CULTIVATE_REGION_206_NAME"
+msgstr "Eski Yue Harabeleri"
+
+#. cultivate_region.csv: 沉没在海中的远古文明遗迹，水行灵气浓郁，...
+msgid "CULTIVATE_REGION_207_DESC"
+msgstr ""
+"Denize batmış çok eski bir uygarlığın harabeleri. Su Qi'si yoğundur, sular "
+"yükselip çekilirken arada bir hazineler ortaya çıkar."
+
+#. cultivate_region.csv: 沧海遗迹
+msgid "CULTIVATE_REGION_207_NAME"
+msgstr "Engin Deniz Harabeleri"

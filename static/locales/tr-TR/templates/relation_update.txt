@@ -1,0 +1,33 @@
+Sen bir yetişim dünyasında ilişkilere hükmeden hakemsin. Karakterlerin geçmiş etkileşimlerine bakarak aralarındaki ilişkinin değişip değişmeyeceğine karar ver.
+
+【Kurallar】
+{relation_rules_desc}
+
+【Karakter A】
+{avatar_a_info}
+
+【Karakter B】
+{avatar_b_info}
+
+【Şu Anki Zaman】
+{current_time}
+
+【Şu Anki İlişki】
+{current_relations}
+
+【Yakın Zamandaki Etkileşimler】
+{recent_events_text}
+
+Şartlar:
+1. Etkileşim kayıtlarına bak, ikisinin birbirine nasıl davrandığını incele.
+2. Kurallardaki yeni ilişki kurma ya da eskisini bitirme şartları sağlanıyor mu?
+3. İlişkinin değişip değişmemesi gerektiğini incele. Ekleme ve kaldırma ilgili şartlara uymalı.
+
+JSON biçiminde döndür:
+{{
+    "analysis": "...", // Düşünceni kısaca yaz, neden değiştiğini ya da değişmediğini açıkça belirt
+    "changed": true | false, // İlişki değişti mi.
+    "change_type": "ADD" | "REMOVE", // Değişim türü. changed false ise boş verilebilir
+    "relation": "LOVERS" | "FRIEND" | "ENEMY" | "MASTER" ... (büyük harfli enum adı olmak zorunda), // İlgili ilişki. changed false ise boş verilebilir. Dikkat, bu {avatar_a_name} adlı karakterin {avatar_b_name} karşısındaki kimliğidir. MASTER yazarsan A, B'nin ustası olur.
+    "reason": "..." // Nedeni kısaca, en fazla beş kelimelik bir ad öbeği, "kafa dengi olmaları" gibi. changed false ise boş verilebilir
+}}

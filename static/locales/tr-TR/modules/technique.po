@@ -1,0 +1,70 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Technique System - Techniques
+msgid " Effect: {effect_desc}"
+msgstr " Etki: {effect_desc}"
+
+msgid "Cave Dwelling"
+msgstr "İnziva Mağarası"
+
+msgid "City Region"
+msgstr "Şehir"
+
+msgid "Normal Region"
+msgstr "Sıradan Bölge"
+
+msgid "Ruins"
+msgstr "Harabe"
+
+msgid "dark_attribute"
+msgstr "Karanlık"
+
+msgid "earth_attribute"
+msgstr "Toprak"
+
+msgid "evil_attribute"
+msgstr "Şer"
+
+msgid "fire_attribute"
+msgstr "Ateş"
+
+# Technique Attribute
+msgid "gold_attribute"
+msgstr "Metal"
+
+msgid "ice_attribute"
+msgstr "Buz"
+
+# Technique Grade
+msgid "lower_grade"
+msgstr "Alt Derece"
+
+msgid "middle_grade"
+msgstr "Orta Derece"
+
+msgid "thunder_attribute"
+msgstr "Yıldırım"
+
+msgid "upper_grade"
+msgstr "Üst Derece"
+
+msgid "water_attribute"
+msgstr "Su"
+
+msgid "wind_attribute"
+msgstr "Rüzgâr"
+
+msgid "wood_attribute"
+msgstr "Ağaç"

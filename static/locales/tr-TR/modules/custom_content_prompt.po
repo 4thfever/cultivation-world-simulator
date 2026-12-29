@@ -1,0 +1,118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "custom_content.category.technique"
+msgstr "teknik"
+
+msgid "custom_content.category.weapon"
+msgstr "silah"
+
+msgid "custom_content.category.auxiliary_equipment"
+msgstr "yardımcı ekipman"
+
+msgid "custom_content.label.name"
+msgstr "Ad"
+
+msgid "custom_content.label.description"
+msgstr "Açıklama"
+
+msgid "custom_content.label.attribute"
+msgstr "Element"
+
+msgid "custom_content.label.grade"
+msgstr "Derece"
+
+msgid "custom_content.label.weapon_type"
+msgstr "Silah Türü"
+
+msgid "custom_content.label.realm"
+msgstr "Âlem"
+
+msgid "custom_content.label.effect_summary"
+msgstr "Etki Özeti"
+
+msgid "custom_content.label.effects"
+msgstr "etkiler"
+
+msgid "custom_content.label.value_type"
+msgstr "değer türü"
+
+msgid "custom_content.label.example"
+msgstr "örnek"
+
+msgid "custom_content.label.magnitude_guidance"
+msgstr "büyüklük kılavuzu"
+
+msgid "custom_content.reference.same_category"
+msgstr "Aynı türden örnek eşyalar:"
+
+msgid "custom_content.reference.same_category_realm"
+msgstr "Aynı türden ve aynı âlemden örnek eşyalar:"
+
+msgid "custom_content.scope.without_realm"
+msgstr "Bu yeni bir {category_label}. Âlem belirtmen gerekmiyor."
+
+msgid "custom_content.scope.with_realm"
+msgstr "Bu, \"{realm}\" kademesinde bir {category_label}."
+
+msgid "small"
+msgstr "küçük"
+
+msgid "medium"
+msgstr "orta"
+
+msgid "large"
+msgstr "büyük"
+
+msgid "cap"
+msgstr "üst sınır"
+
+msgid "very high"
+msgstr "çok yüksek"
+
+msgid "base chance"
+msgstr "temel ihtimal"
+
+msgid "base value"
+msgstr "temel değer"
+
+msgid "ordinary"
+msgstr "sıradan"
+
+msgid "fortunate"
+msgstr "şanslı"
+
+msgid "protagonist-tier"
+msgstr "başkahraman düzeyi"
+
+msgid "unlucky"
+msgstr "şanssız"
+
+msgid "tanky"
+msgstr "dayanıklı"
+
+msgid "profit-focused"
+msgstr "kazanç odaklı"
+
+msgid "safer"
+msgstr "daha güvenli"
+
+msgid "riskier"
+msgstr "daha riskli"
+
+msgid "talent-tier"
+msgstr "dahi düzeyi"
+
+msgid "final multiplier >= 1.0"
+msgstr "son çarpan >= 1.0"

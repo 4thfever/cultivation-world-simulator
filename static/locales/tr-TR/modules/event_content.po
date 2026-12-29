@@ -1,0 +1,146 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Event Content
+msgid ""
+"In the auction for {item_name}, {winner_name} outbid {runner_up_name} with "
+"{price} spirit stones and won the item."
+msgstr ""
+"{item_name} müzayedesinde {winner_name} {price} ruh taşıyla "
+"{runner_up_name}~i geride bıraktı ve eşyayı aldı."
+
+msgid "Retreat Bonus"
+msgstr "İnziva Kavrayışı"
+
+# Additional Missing Translations
+msgid "Unsupported item type: {item_type}"
+msgstr "Desteklenmeyen eşya türü: {item_type}"
+
+msgid "retreat_action_name"
+msgstr "İnziva"
+
+msgid "retreat_death_append"
+msgstr " İnzivada son nefesini de tüketip can verdi."
+
+msgid "retreat_desc"
+msgstr ""
+"Kendini aşmak için inzivaya çekil. Çok tehlikelidir, yalnızca iradesi sağlam"
+" olanlara göredir."
+
+msgid "retreat_fail"
+msgstr ""
+"İnziva başarısız! Yaşam gücü ağır zarar gördü, {years} yıllık ömür gitti."
+
+msgid "retreat_requirements"
+msgstr "Kısıtlama yok, bekleme süresi dolmuş olmalı"
+
+msgid "retreat_start"
+msgstr "{avatar} inzivaya çekildi. Ne zaman çıkacağı belli değil."
+
+msgid "retreat_story_prompt_fail"
+msgstr ""
+"Konu başarısız bir inziva. Yetişimcinin iç şeytanlarıyla ve kendinden "
+"şüphesiyle nasıl boğuştuğunu, sonunda nasıl geri tepmeye uğradığını anlat. "
+"Dövüş anlatmana gerek yok."
+
+msgid "retreat_story_prompt_success"
+msgstr ""
+"Konu başarılı bir inziva. Yetişimcinin yalnızlığı nasıl yendiğini, Göksel "
+"Dao'yu nasıl kavradığını ve sonunda gönlündeki engeli nasıl aştığını anlat. "
+"Dövüş anlatmana gerek yok."
+
+msgid "retreat_success"
+msgstr ""
+"İnziva başarıyla bitti! Yetişimi arttı, Göksel Dao'yu daha derinden kavradı."
+
+msgid "{avatar_name} abandoned {item_name}."
+msgstr "{avatar_name} şundan vazgeçti: {item_name}."
+
+msgid ""
+"{avatar_name} sold newly obtained {item_name}, gained {price} spirit stones."
+msgstr ""
+"{avatar_name} yeni bulduğu eşyayı sattı: {item_name}. {price} ruh taşı "
+"kazandı."
+
+msgid "game.sect_update_event"
+msgstr ""
+"{sect_name} yıllık hesabı: gelir {income} ruh taşı, ödenen maaş {upkeep} ruh"
+" taşı, kalan {net_change} ruh taşı."
+
+msgid ""
+"War weariness adjusted to {weariness_after} (active wars: "
+"{active_war_count}, yearly recovery: 3, previous: {weariness_before})."
+msgstr ""
+"Savaş yorgunluğu {weariness_after} oldu (süren savaş: {active_war_count}, "
+"yıllık toparlanma: 3, önceki: {weariness_before})."
+
+msgid "game.sect_thinking_event"
+msgstr "{sect_name} şöyle düşünüyor: {thinking}"
+
+msgid ""
+"{winner} won the martial tournament championship and earned {amount} sect "
+"contribution for {sect_name}."
+msgstr ""
+"{winner} dövüş turnuvasında birinci oldu, {sect_name} {amount} katkı "
+"kazandı."
+
+msgid ""
+"{teacher_name} taught and guided others at the preaching conference, earning"
+" {amount} sect contribution for {sect_name}."
+msgstr ""
+"{teacher_name} ders meclisinde müritlere yol gösterdi, {sect_name} {amount} "
+"katkı kazandı."
+
+msgid ""
+"{winner_name} distinguished themselves in sect war and earned {amount} sect "
+"contribution for {sect_name}."
+msgstr ""
+"{winner_name} tarikat savaşında kendini gösterdi, {sect_name} {amount} katkı"
+" kazandı."
+
+msgid "Game automatically saved"
+msgstr "Oyun otomatik kaydedildi"
+
+msgid ""
+"{avatar_name} made a name in the cultivation world and came to be known as "
+"\"{nickname}\"."
+msgstr ""
+"{avatar_name} yetişim dünyasında ün saldı, artık \"{nickname}\" lakabıyla "
+"anılıyor."
+
+msgid "{avatar} self-created technique '{item}'"
+msgstr "{avatar} kendi tekniğini yarattı: \"{item}\"."
+
+msgid "{avatar} self-created weapon '{item}'"
+msgstr "{avatar} kendi silahını yarattı: \"{item}\"."
+
+msgid "{avatar} self-created auxiliary equipment '{item}'"
+msgstr "{avatar} kendi yardımcı ekipmanını yarattı: \"{item}\"."
+
+msgid ""
+"Equipped newly created {kind} '{item}', sold old equipment '{old_item}' for "
+"{refund} spirit stones"
+msgstr ""
+"Yeni yaratılan {kind} kuşanıldı: \"{item}\". Eskisi {refund} ruh taşına "
+"satıldı: \"{old_item}\"."
+
+msgid "Equipped newly created {kind} '{item}'"
+msgstr "Yeni yaratılan {kind} kuşanıldı: \"{item}\"."
+
+# POI discovery
+msgid "{avatar} discovered a grave at {location}: {poi}"
+msgstr "{avatar} bir mezar buldu: {poi}. Yer: {location}"
+
+msgid "{avatar} discovered a point of interest at {location}: {poi}"
+msgstr "{avatar} yeni bir yer keşfetti: {poi}. Yer: {location}"

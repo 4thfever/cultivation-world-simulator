@@ -1,0 +1,208 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. normal_region.csv: 位于大陆中部，地势平坦，灵气平和。是初学...
+msgid "NORMAL_REGION_101_DESC"
+msgstr ""
+"Kıtanın ortasındadır, yer düz, Qi dingindir. Yetişime yeni başlayanların "
+"temel atması ve tarikat kurmak için birebirdir."
+
+#. normal_region.csv: 平原地带
+msgid "NORMAL_REGION_101_NAME"
+msgstr "Ova Bölgesi"
+
+#. normal_region.csv: 位于大陆极西，茫茫大漠，黄沙漫天。此地气...
+msgid "NORMAL_REGION_102_DESC"
+msgstr ""
+"Kıtanın en batısındadır, uçsuz bucaksız çölde sarı kum göğü kaplar. Hava "
+"kurudur, geceyle gündüz arasında büyük ısı farkı vardır. Çöl kervanlarının "
+"mutlaka geçtiği yoldur."
+
+#. normal_region.csv: 西域流沙
+msgid "NORMAL_REGION_102_NAME"
+msgstr "Batı Kumları"
+
+#. normal_region.csv: 位于大陆西南，古木参天，藤蔓缠绕。此地森...
+msgid "NORMAL_REGION_103_DESC"
+msgstr ""
+"Kıtanın güneybatısındadır, yaşlı ağaçlar göğe uzanır, sarmaşıklar birbirine "
+"dolanır. Orman sık, yabani hayvan boldur. Şifalı ot toplamak ve avlanmak "
+"için tehlikeli bir yerdir."
+
+#. normal_region.csv: 南疆蛮荒
+msgid "NORMAL_REGION_103_NAME"
+msgstr "Güney Yabanı"
+
+#. normal_region.csv: 位于大陆极北，千里冰封，万年不化。此地严...
+msgid "NORMAL_REGION_104_DESC"
+msgstr ""
+"Kıtanın en kuzeyindedir, bin li boyunca buz tutmuş, on bin yıldır "
+"erimemiştir. Soğuk kemiğe işler, kar ve fırtına birbirine karışır. Burada "
+"ancak en dayanıklı maceracılar sağ kalır."
+
+#. normal_region.csv: 极北冰原
+msgid "NORMAL_REGION_104_NAME"
+msgstr "En Kuzey Buz Ovası"
+
+#. normal_region.csv: 位于大陆极东，浩瀚无垠，波涛汹涌。此地风...
+msgid "NORMAL_REGION_105_DESC"
+msgstr ""
+"Kıtanın en doğusundadır, ucu bucağı görünmez, dalgaları azgındır. Rüzgârı ve"
+" dalgası tehlikeli, gizli kayalıkları çoktur. Deniz tüccarlarıyla "
+"balıkçıların kendini sınadığı denizdir."
+
+#. normal_region.csv: 无边碧海
+msgid "NORMAL_REGION_105_NAME"
+msgstr "Uçsuz Mavi Deniz"
+
+#. normal_region.csv: 横贯大陆东西，一江春水向东流，奔腾不息入...
+msgid "NORMAL_REGION_106_DESC"
+msgstr ""
+"Kıtayı doğudan batıya boydan boya geçer. Bahar suyu doğuya akar, hiç "
+"durmadan Doğu Denizi'ne dökülür. Akıntısı hızlıdır, önemli bir ulaşım "
+"yoludur."
+
+#. normal_region.csv: 天河奔流
+msgid "NORMAL_REGION_106_NAME"
+msgstr "Gök Nehri Akıntısı"
+
+#. normal_region.csv: 位于大陆东部，连绵起伏，直插云霄。此地山...
+msgid "NORMAL_REGION_107_DESC"
+msgstr ""
+"Kıtanın doğusundadır, inişli çıkışlı uzayıp bulutlara saplanır. Dağlar "
+"sarptır, tuhaf kayalar ve garip mağaralarla doludur. Hazine arayan "
+"kâşiflerin en çok uğradığı yerdir."
+
+#. normal_region.csv: 青峰山脉
+msgid "NORMAL_REGION_107_NAME"
+msgstr "Yeşil Doruk Sıradağları"
+
+#. normal_region.csv: 位于大陆西北，雪峰皑皑，寒风刺骨。此地终...
+msgid "NORMAL_REGION_108_DESC"
+msgstr ""
+"Kıtanın kuzeybatısındadır, zirveleri bembeyaz, rüzgârı kemiğe işler. Yıl "
+"boyu karla kaplıdır, dağ yolları engebelidir. Tırmanıcılar için en büyük "
+"sınavdır."
+
+#. normal_region.csv: 万丈雪峰
+msgid "NORMAL_REGION_108_NAME"
+msgstr "On Bin Zhang Kar Zirvesi"
+
+#. normal_region.csv: 位于大陆西部，芳草萋萋，一望无际。此地水...
+msgid "NORMAL_REGION_109_DESC"
+msgstr ""
+"Kıtanın batısındadır, gür otlar göz alabildiğine uzanır. Suyu ve otu boldur,"
+" sığır ve koyun sürüleri dolaşır. Göçebelerin doğal otlağıdır."
+
+#. normal_region.csv: 碧野千里
+msgid "NORMAL_REGION_109_NAME"
+msgstr "Bin Li Yeşil Kır"
+
+#. normal_region.csv: 位于大陆中部，古树参天，绿意盎然。此地森...
+msgid "NORMAL_REGION_110_DESC"
+msgstr ""
+"Kıtanın ortasındadır, yaşlı ağaçlar göğe uzanır, her yer yemyeşildir. Orman "
+"geniş, ürünü boldur. Oduncularla avcıların başlıca çalışma yeridir."
+
+#. normal_region.csv: 青云林海
+msgid "NORMAL_REGION_110_NAME"
+msgstr "Mavi Bulut Ormanı"
+
+#. normal_region.csv: 位于大陆东北，烈焰冲天，岩浆奔流。此地火...
+msgid "NORMAL_REGION_111_DESC"
+msgstr ""
+"Kıtanın kuzeydoğusundadır, alevler göğe yükselir, lavlar akar. Yanardağ "
+"etkindir, yer ısısı boldur. Demircilerin dövme işi için biçilmiş kaftandır "
+"ama son derece tehlikelidir."
+
+#. normal_region.csv: 炎狱火山
+msgid "NORMAL_REGION_111_NAME"
+msgstr "Alev Zindanı Yanardağı"
+
+#. normal_region.csv: 位于大陆东部，土地肥沃，五谷丰登。此地土...
+msgid "NORMAL_REGION_112_DESC"
+msgstr ""
+"Kıtanın doğusundadır, toprağı verimli, hasadı boldur. Toprak derin, yağmur "
+"yeterlidir. Çiftçiler için altın değerinde bir yerdir."
+
+#. normal_region.csv: 沃土良田
+msgid "NORMAL_REGION_112_NAME"
+msgstr "Bereketli Tarlalar"
+
+#. normal_region.csv: 位于大陆正南，终年被五色瘴气笼罩，毒虫遍...
+msgid "NORMAL_REGION_113_DESC"
+msgstr ""
+"Kıtanın tam güneyindedir, yıl boyu beş renkli zehirli buğuyla kaplıdır, "
+"zehirli böcekler her yerdedir. Ölümlü biri girdi mi kemiğe döner. Yalnızca "
+"zehir sanatı çalışanlar burayı eşsiz bir cennet sayar."
+
+#. normal_region.csv: 幽冥毒泽
+msgid "NORMAL_REGION_113_NAME"
+msgstr "Yeraltı Zehir Bataklığı"
+
+#. normal_region.csv: 位于大陆南部，苍茫群山连绵不绝，乃是妖族...
+msgid "NORMAL_REGION_114_DESC"
+msgstr ""
+"Kıtanın güneyindedir, uçsuz bucaksız dağlar bitmeden uzanır. Yaoların ata "
+"toprağıdır. Dağlar sarp, yollar zorludur."
+
+#. normal_region.csv: 十万大山
+msgid "NORMAL_REGION_114_NAME"
+msgstr "Yüz Bin Dağ"
+
+#. normal_region.csv: 位于大陆中北，紫竹成林，灵气清冽。风过林...
+msgid "NORMAL_REGION_115_DESC"
+msgstr ""
+"Kıtanın orta kuzeyindedir, mor bambular orman olmuştur, Qi serin ve durudur."
+" Ağaçların arasından geçen rüzgâr ölümsüzlerin musikisi gibidir. Burada "
+"sessizce yetişen, kalp iblislerini yıkayıp göğün ve yerin doğal Dao'sunu "
+"kavrayabilir."
+
+#. normal_region.csv: 紫竹幽境
+msgid "NORMAL_REGION_115_NAME"
+msgstr "Mor Bambu Koruluğu"
+
+#. normal_region.csv: 位于大陆东北，寸草不生，冻土千尺。此地生...
+msgid "NORMAL_REGION_116_DESC"
+msgstr ""
+"Kıtanın kuzeydoğusundadır, tek bir ot bitmez, toprak bin chi derine kadar "
+"donmuştur. Burada yaşam tükenmiştir ama en saf yin soğuğunun Qi'si vardır, "
+"arada bir on bin yıllık kara buz ortaya çıkar."
+
+#. normal_region.csv: 凛霜荒原
+msgid "NORMAL_REGION_116_NAME"
+msgstr "Keskin Kırağı Bozkırı"
+
+#. normal_region.csv: 位于大陆西南，飞沙走石，狂风如刀。传说曾...
+msgid "NORMAL_REGION_117_DESC"
+msgstr ""
+"Kıtanın güneybatısındadır, kum ve taş savrulur, rüzgâr bıçak gibidir. Bir "
+"zamanlar buraya yıldızların düştüğü anlatılır. Azgın yıldız gücü ve gökten "
+"gelen demir bugün hâlâ durur."
+
+#. normal_region.csv: 碎星戈壁
+msgid "NORMAL_REGION_117_NAME"
+msgstr "Kırık Yıldız Çölü"
+
+#. normal_region.csv: 位于极东海外，孤悬海外，云雾缭绕。岛上灵...
+msgid "NORMAL_REGION_118_DESC"
+msgstr ""
+"En doğudaki denizin ötesinde tek başına durur, bulut ve sisle çevrilidir. "
+"Adada ruh pınarları fışkırır, tuhaf çiçekler ve otlar her yanı kaplar, Qi "
+"yoğunluğu anakaradan kat kat fazladır. Deniz aşırı başıboş yetişimcilerin "
+"özlediği yerdir."
+
+#. normal_region.csv: 蓬莱遗岛
+msgid "NORMAL_REGION_118_NAME"
+msgstr "Penglai Unutulmuş Adası"

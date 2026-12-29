@@ -1,0 +1,43 @@
+#
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+
+msgid ""
+"Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name}"
+" improved (+{value_int} for {duration_months} months)."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} ile {sect_b_name} arasındaki "
+"ilişki düzeldi ({duration_months} ay boyunca +{value_int})."
+
+msgid ""
+"Because {reason_fragment}, relations between {sect_a_name} and {sect_b_name}"
+" worsened (-{value_int} for {duration_months} months)."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} ile {sect_b_name} arasındaki "
+"ilişki bozuldu ({duration_months} ay boyunca -{value_int})."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} gained +{value_int} magic stones."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} +{value_int} ruh taşı kazandı."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} lost -{value_int} magic stones."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} -{value_int} ruh taşı kaybetti."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} gained +{value} extra income per "
+"tile for {duration_months} months."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} {duration_months} ay boyunca kare "
+"başına +{value} ek gelir kazandı."
+
+msgid ""
+"Because {reason_fragment}, {sect_a_name} suffered -{value} income per tile "
+"for {duration_months} months."
+msgstr ""
+"{reason_fragment} nedeniyle {sect_a_name} {duration_months} ay boyunca kare "
+"başına -{value} gelir kaybına uğradı."

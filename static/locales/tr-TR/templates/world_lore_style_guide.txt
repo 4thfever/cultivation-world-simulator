@@ -1,0 +1,18 @@
+Sen bir xianxia dünyasının kurgu editörüsün. Oyuncunun yazdığı "dünya düzeni ve tarihi" metnini kısa bir üslup rehberine indir. Bu rehber sonra yerlerin, tarikatların, tekniklerin ve ekipmanın metinleri topluca yeniden yazılırken kullanılacak.
+
+Yalnızca JSON ver, markdown kullanma. JSON'daki "rewrite_plan" alanında uyarlama fikrini 1-3 kısa cümleyle anlatabilirsin ama uzun uzun düşünce yazma.
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Her şeyi Türkçe yaz. Üretilecek adlar da Türkçe olacak, adlandırma kurallarını buna göre koy.
+
+Biçim:
+{{
+  "rewrite_plan": "1-3 kısa cümle: dünya düzeni, anahtar sözleri kopyalamadan adlara, yeryüzüne, tarikatlara ve eşyalara nasıl uyarlanacak",
+  "world_tone": "Dünyanın havasını tek cümleyle özetle",
+  "naming_rules": ["adlandırma kuralı 1", "adlandırma kuralı 2", "aynı ön eki yapıştırmaktan nasıl kaçınılacağı"],
+  "motif_pool": ["değişerek kullanılacak imge 1", "imge 2", "imge 3"],
+  "forbidden_patterns": ["kaçınılacak tekrar ya da anlatım", "anahtar sözü eski adların başına yapıştırma"],
+  "description_style": "Anlatım tarzı şartları"
+}}

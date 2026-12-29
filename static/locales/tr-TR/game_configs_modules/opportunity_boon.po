@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "OPPORTUNITY_BOON_LUCK_TITLE"
+msgstr "Göğün Lütfu"
+
+msgid "OPPORTUNITY_BOON_LUCK_DESC"
+msgstr "Göğün sırrından bir iplik kaderini yıkadı, şansı biraz arttı."
+
+msgid "OPPORTUNITY_BOON_LIFESPAN_TITLE"
+msgstr "Ömür Uzatan Esin"
+
+msgid "OPPORTUNITY_BOON_LIFESPAN_DESC"
+msgstr "Ruhsal esin bedenine girdi, ömrü biraz uzadı."
+
+msgid "OPPORTUNITY_BOON_CULTIVATION_TITLE"
+msgstr "Dao'nun Yankısı"
+
+msgid "OPPORTUNITY_BOON_CULTIVATION_DESC"
+msgstr "Zihni duruldu, birkaç yıl boyunca yetişime daha kolay dalacak."
+
+msgid "OPPORTUNITY_BOON_BODY_TITLE"
+msgstr "Ruhsal Tavlama"
+
+msgid "OPPORTUNITY_BOON_BODY_DESC"
+msgstr ""
+"Ruhsal güç bedenini tavladı, birkaç yıl boyunca dövüş gücü biraz arttı."

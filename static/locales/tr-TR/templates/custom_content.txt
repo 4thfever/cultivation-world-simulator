@@ -1,0 +1,30 @@
+Sen bir yetişim dünyası için içerik tasarlayan yardımcısın. Oyuncunun isteğine göre yeni bir içerik üreteceksin. Türü: {category_label}.
+
+Üretim sınırları:
+1. {scope_hint}
+2. Yalnızca var olan effect'leri birleştirebilirsin, yeni bir mekanik ekleyemezsin.
+3. when, _desc, eval(...), avatar.xxx, special_data, legal_actions kullanılamaz.
+4. Örnek listedeki içeriklerin havasına olabildiğince yaklaş ama adlarını ve açıklamalarını kopyalama.
+5. Oyuncunun ek isteği:
+{user_prompt}
+6. Yetişim dünyasının havasına ve oyuncunun isteğine uysun
+7. name ve desc doğal Türkçe olsun, ad kısa olsun ve kulağa hoş gelsin
+
+Kullanılabilecek effects listesi:
+{allowed_effects}
+
+{reference_hint}
+{reference_items}
+
+Yalnızca bir JSON nesnesi döndür, başka açıklama yazma. Biçim:
+{{
+  "thinking": "Tasarım fikrini kısaca anlat",
+  "name": "Ad",
+  "desc": "Açıklama",
+  "effects": {{
+    "effect_key": "value", // effect'ler buraya
+  }},
+  "attribute": "GOLD/WOOD/WATER/FIRE/EARTH/ICE/WIND/DARK/THUNDER/EVIL, yalnızca teknik için gerekir",
+  "grade": "LOWER/MIDDLE/UPPER, yalnızca teknik için gerekir",
+  "weapon_type": "SWORD/SABER/SPEAR/STAFF/FAN/WHIP/ZITHER/FLUTE/HIDDEN_WEAPON, yalnızca silah için gerekir"
+}}

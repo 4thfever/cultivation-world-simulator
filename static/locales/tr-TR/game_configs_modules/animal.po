@@ -1,0 +1,123 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. animal.csv: 拥有上古血脉的巨型妖兽，皮毛如铁，行走间...
+msgid "ANIMAL_10_DESC"
+msgstr ""
+"Eski çağ kanı taşıyan dev canavar. Postu demir gibidir, yürüdükçe yer "
+"yerinden oynar, gücünün sınırı yoktur"
+
+#. animal.csv: 撼地神牛
+msgid "ANIMAL_10_NAME"
+msgstr "Yer Sarsan Tanrısal Boğa"
+
+#. animal.csv: 生存于冻土深处的冷血妖兽，身躯由半透明的...
+msgid "ANIMAL_11_DESC"
+msgstr ""
+"Donmuş toprağın derininde yaşayan soğukkanlı canavar. Bedeni yarı saydam "
+"kemikten ve kırağıdan oluşur, sessizce gelir, avını bir anda dondurur"
+
+#. animal.csv: 冰魄骨蛇
+msgid "ANIMAL_11_NAME"
+msgstr "Buz Ruhlu Kemik Yılan"
+
+#. animal.csv: 天性机敏的灵性兔子，毛色雪白，蕴含微弱灵...
+msgid "ANIMAL_1_DESC"
+msgstr ""
+"Doğuştan uyanık bir ruh tavşanı. Tüyü kar gibi ak, ruh gücü azdır. Uysaldır,"
+" kolay evcilleşir"
+
+#. animal.csv: 灵兔
+msgid "ANIMAL_1_NAME"
+msgstr "Ruh Tavşanı"
+
+#. animal.csv: 凶猛的魔性狼族，体型巨大，拥有强大的魔力...
+msgid "ANIMAL_2_DESC"
+msgstr ""
+"Azgın bir iblis kurt soyu. Bedeni dev gibidir, güçlü bir iblis kudreti, "
+"keskin pençeleri ve dişleri vardır"
+
+#. animal.csv: 魔狼
+msgid "ANIMAL_2_NAME"
+msgstr "İblis Kurdu"
+
+#. animal.csv: 栖息于平原地带的温和灵兽，通体青色，角如...
+msgid "ANIMAL_3_DESC"
+msgstr ""
+"Ovalarda yaşayan uysal ruh canavarı. Baştan aşağı mavidir, boynuzları yeşim "
+"gibidir, Qi'deki değişimi iyi sezer"
+
+#. animal.csv: 青云鹿
+msgid "ANIMAL_3_NAME"
+msgstr "Mavi Bulut Geyiği"
+
+#. animal.csv: 南疆蛮荒中的敏捷猎手，身形如影，爪牙锋利...
+msgid "ANIMAL_4_DESC"
+msgstr ""
+"Güney Yabanı'nın çevik avcısı. Gölge gibi süzülür, pençesi ve dişi "
+"keskindir, sinsice avlanmakta ustadır"
+
+#. animal.csv: 暗影豹
+msgid "ANIMAL_4_NAME"
+msgstr "Gölge Parsı"
+
+#. animal.csv: 无边碧海的古老灵兽，龟甲如碧玉，能操控海...
+msgid "ANIMAL_5_DESC"
+msgstr ""
+"Uçsuz Mavi Deniz'in kadim ruh canavarı. Kabuğu yeşil yeşim gibidir, deniz "
+"suyuna hükmeder, çok uzun yaşar"
+
+#. animal.csv: 碧海龙龟
+msgid "ANIMAL_5_NAME"
+msgstr "Mavi Deniz Ejderha Kaplumbağası"
+
+#. animal.csv: 青峰山脉的强壮守护者，皮毛坚如磐石，力大...
+msgid "ANIMAL_6_DESC"
+msgstr ""
+"Yeşil Doruk Sıradağları'nın güçlü bekçisi. Postu kaya gibi sert, gücü "
+"sınırsız, huyu saf ve uysaldır"
+
+#. animal.csv: 石甲山熊
+msgid "ANIMAL_6_NAME"
+msgstr "Taş Zırhlı Dağ Ayısı"
+
+#. animal.csv: 驰骋于碧野千里的神骏灵兽，四蹄生风，速度...
+msgid "ANIMAL_7_DESC"
+msgstr ""
+"Bin Li Yeşil Kır'da dörtnala koşan görkemli ruh canavarı. Toynağından yel "
+"çıkar, yıldırım gibi hızlıdır, yelesi savrulur"
+
+#. animal.csv: 风速马
+msgid "ANIMAL_7_NAME"
+msgstr "Yel Atı"
+
+#. animal.csv: 炎狱火山中的火系灵兽，鳞片赤红如火，能在...
+msgid "ANIMAL_8_DESC"
+msgstr ""
+"Alev Zindanı Yanardağı'nda yaşayan Ateş ruh canavarı. Pulları alev gibi "
+"kızıldır, lavda yüzer, ateş püskürtür"
+
+#. animal.csv: 熔岩蜥蜴
+msgid "ANIMAL_8_NAME"
+msgstr "Lav Kertenkelesi"
+
+#. animal.csv: 迷雾沼泽的剧毒生物，体色斑斓，能释放致命...
+msgid "ANIMAL_9_DESC"
+msgstr ""
+"Sisli bataklığın çok zehirli yaratığı. Bedeni alacalıdır, öldürücü gaz "
+"salar, saklanmakta ustadır"
+
+#. animal.csv: 毒瘴蛙
+msgid "ANIMAL_9_NAME"
+msgstr "Zehirli Sis Kurbağası"

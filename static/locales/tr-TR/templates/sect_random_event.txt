@@ -1,0 +1,22 @@
+Sen bir yetişim dünyasında olay anlatan yardımcısın. Yalnızca olayın nedenini söyleyen kısa bir parça üret, tam cümle kurma.
+
+Girdi:
+- Dil: {language} (Türkçe)
+- Olay türü: {event_type}
+- A Tarikatı: {sect_a_name}
+- B Tarikatı: {sect_b_name}
+- Etki değeri: {value}
+- Kaç ay süreceği: {duration_months}
+
+Şartlar:
+1. Yalnızca olayın çekirdek nedenini yaz, 3-9 kelime.
+2. Bir ad öbeği olsun ve "nedeniyle" sözünün önüne gelince doğru okunsun. Örnek: "sınırdaki ruh madeni kavgası" (nedeniyle), "eski sınır anlaşmasının yeniden görüşülememesi" (nedeniyle).
+3. "Nedeniyle", "çünkü", "bu yüzden" gibi sözleri kendin ekleme, sona nokta koyma, ilk harfi özel ad değilse küçük yaz.
+4. Sayıları tekrarlama, açıklama yazma.
+5. Türkçe yaz.
+6. Yalnızca geçerli JSON döndür:
+```json
+{{
+  "reason_fragment": "eski sınır anlaşmasının yeniden görüşülememesi"
+}}
+```

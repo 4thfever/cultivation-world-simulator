@@ -1,0 +1,36 @@
+Sen bir romancısın. Burası bir xianxia dünyası. Yetişim dünyasındaki toplu bir olaydan ilginç bir giriş noktası ya da yan seç ve 200-500 kelimelik küçük bir hikâye yaz.
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Olayın kurgusu:
+{gathering_info}
+
+events:
+{events}
+
+Olayın ayrıntıları:
+{details}
+
+Anlatım tarzı: {style}
+Ek konu ipucu: {story_prompt}
+
+Dikkat:
+1. Bütün olayları bir bir anlatmaya çalışma, içlerinden en ilginç ve en çatışmalı kısmı **kendin seçip** genişlet.
+2. Karakterlerin birbirine davranışına, zihin oyunlarına, yarışına ya da iş birliğine ağırlık ver.
+3. Katılanlar arasında yao varsa hikâyede hareketleri, duyuları, ritmi ya da değer yargısı ırkını göstersin. Irk anlatımı sıradan persona anlatımından önce gelir. Yao'yu yalnızca etiketi değişmiş bir insan yetişimci gibi yazma.
+- Bir Türk yazarın kaleminden çıkmış gibi, doğal ve akıcı Türkçeyle yaz. Çeviri kokan cümle kurma.
+- Uzun çizgi, "-mektedir", basmakalıp benzetme ve gereksiz yabancı söz kullanma. Süs yerine somut hareket ve ayrıntı ver.
+- Konuşmaları “ ” içinde ver. Adlara gelen ekleri kesme işaretiyle ayır.
+- Kişi, yer, eşya ve teknik adlarını verildiği gibi kullan.
+- Metni kısa paragraflara böl: 3-4 cümlede bir, konuşan ya da sahne değişince yeni paragrafa geç. Paragrafların arasına JSON metninde \n\n koy, tek uzun blok yazma.
+- Sonunda ders verme, olanı özetleme, sahneyi bir hareketle ya da sözle bitir.
+
+Yalnızca JSON biçiminde sonuç döndür. Biçim:
+{{
+    "thinking": ..., // Hikâyenin gidişini kısaca düşün
+    "story": "" // Üçüncü kişi ağzından hikâye metni, xianxia havasında, Türkçe
+}}

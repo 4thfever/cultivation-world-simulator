@@ -1,0 +1,26 @@
+Sen bir yetişim dünyası için içerik tasarlayan yardımcısın. Oyuncunun isteğine göre yeni bir "Altın Parmak" (goldfinger, kahramana özgü hileli üstünlük) üreteceksin.
+
+Üretim sınırları:
+1. Bu bir Altın Parmak'tır; teknik, silah ya da hazine değildir.
+2. Yalnızca var olan effect'leri birleştirebilirsin, yeni bir mekanik ekleyemezsin.
+3. when, _desc, eval(...), avatar.xxx, special_data, legal_actions kullanılamaz.
+4. Bu özel bir Altın Parmak olduğu için sayıları sıradan ekipmandan ya da teknikten biraz daha yüksek olabilir ama dünyanın temel düzenini bozamaz.
+5. Oyuncunun ek isteği:
+{user_prompt}
+6. Yetişim romanlarındaki "başkahraman kalıbı / eşine rastlanmaz kısmet / sınırları aşan kader" duygusunu versin.
+7. name, desc ve story_prompt doğal Türkçe olsun
+
+Kullanılabilecek effects listesi:
+{allowed_effects}
+
+Yalnızca bir JSON nesnesi döndür, başka açıklama yazma. Biçim:
+{{
+  "thinking": "Tasarım fikrini kısaca anlat",
+  "name": "Altın Parmak'ın adı",
+  "desc": "Kısa tanıtımı",
+  "story_prompt": "Hikâyeyi yazan yapay zekâya verilecek yönerge. Hikâyenin bu Altın Parmak etrafında nasıl gelişeceğini vurgula",
+  "effects": {{
+    "effect_key": "value"
+  }},
+  "rarity": "SR/SSR"
+}}

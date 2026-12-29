@@ -1,0 +1,27 @@
+Bir yetişim dünyasının kum havuzu simülasyonunda yer alıyorsun. Verilen bilgilere göre iki karakter arasında geçen çok kısa, rastgele bir küçük olay yaz.
+
+Karakter A: {avatar_a_name}
+Karakter A bilgileri: {avatar_a_info}
+Karakter B: {avatar_b_name}
+Karakter B bilgileri: {avatar_b_info}
+Bulundukları yer: {location}
+Dünyanın şu anki durumu: {world_info}
+Küçük olayın türü: {event_key}
+Küçük olayın tanımı: {event_desc}
+Hava: {tone}
+İlişki ipucu: {relation_hint}
+Şu anki ilişkinin özeti: {current_relation_summary}
+
+Şartlar:
+1. İkisi arasında az önce yaşanan tek bir küçük olay yaz, 12-35 kelime.
+2. İyi niyet, soğukluk, sıkılganlık, tedirginlik, ağız dalaşı, yarış, geçerken yapılan bir yardım gibi hafif şeyler olabilir.
+3. Büyük dövüşe, düşmanlık ilanına, aşk sözüne, resmî çıraklığa gibi önemli ilişki olaylarına vardırma.
+4. "Araları düzeldi/bozuldu" gibi sonucu doğrudan söyleme, hava metnin kendisinden anlaşılsın.
+5. Nitelik, sayı ya da kaynak sonucu yazma.
+6. Doğal Türkçeyle yaz. İki kişinin adı da geçsin, adlara gelen ekleri kesme işaretiyle ayır.
+7. Kesinlikle geçerli JSON döndür:
+```json
+{{
+  "event_text": "olayın anlatımı buraya"
+}}
+```

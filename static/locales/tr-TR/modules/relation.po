@@ -1,0 +1,213 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "grand_child"
+msgstr "Torun"
+
+msgid "grand_parent"
+msgstr "Büyük Ebeveyn"
+
+msgid "martial_grandchild"
+msgstr "Çırağının Çırağı"
+
+msgid "martial_grandmaster"
+msgstr "Ustasının Ustası"
+
+msgid "martial_sibling"
+msgstr "Tarikat Yoldaşı"
+
+# Relation
+msgid "parent"
+msgstr "Ebeveyn"
+
+msgid "numeric_relation_archenemy"
+msgstr "Nefret"
+
+msgid "numeric_relation_best_friend"
+msgstr "Yakın"
+
+msgid "numeric_relation_disliked"
+msgstr "Hoşnutsuz"
+
+msgid "numeric_relation_friend"
+msgstr "Dostça"
+
+msgid "numeric_relation_stranger"
+msgstr "Yabancı"
+
+msgid "relation_daughter"
+msgstr "Kız Evlat"
+
+# Relations
+msgid "relation_father"
+msgstr "Baba"
+
+msgid "relation_granddaughter"
+msgstr "Kız Torun"
+
+msgid "relation_grandfather"
+msgstr "Dede"
+
+msgid "relation_grandmother"
+msgstr "Büyükanne"
+
+msgid "relation_grandson"
+msgstr "Erkek Torun"
+
+msgid "relation_martial_older_brother"
+msgstr "Kıdemli Erkek Yoldaş"
+
+msgid "relation_martial_older_sister"
+msgstr "Kıdemli Kadın Yoldaş"
+
+msgid "relation_martial_younger_brother"
+msgstr "Kıdemsiz Erkek Yoldaş"
+
+msgid "relation_martial_younger_sister"
+msgstr "Kıdemsiz Kadın Yoldaş"
+
+msgid "relation_mother"
+msgstr "Anne"
+
+msgid "relation_older_brother"
+msgstr "Ağabey"
+
+msgid "relation_older_sister"
+msgstr "Abla"
+
+msgid "relation_rule_apprentice_add"
+msgstr ""
+"[Çırak] Usta ilişkisinin karşılığıdır, genellikle onunla birlikte "
+"kendiliğinden kurulur."
+
+msgid "relation_rule_apprentice_cancel"
+msgstr "[Ustalığa Erme ya da Bağı Koparma] Yukarıdakiyle aynı."
+
+msgid "relation_rule_cancel_title"
+msgstr "[İlişki Bitirme Kuralları]"
+
+msgid "relation_rule_enemy_add"
+msgstr ""
+"[Nefret] Gerçek bir zarar görülmüş olmalı (yaralama, hırsızlık, aşağılama). "
+"Tek bir ağır zarar ya da üst üste gelen küçük sürtüşmeler yeterlidir."
+
+msgid "relation_rule_enemy_cancel"
+msgstr ""
+"[Barışma] Bir taraf iyilikle yaklaşır ve kabul görür, birlikte ölüm kalım "
+"yaşanır ya da kin zamanla söner."
+
+msgid "relation_rule_establish_title"
+msgstr "[İlişki Kurma Kuralları]"
+
+msgid "relation_rule_friend_add"
+msgstr ""
+"[Dostça] Günlük hayattaki her dostça etkileşim (sohbet, çift yetişim, idman,"
+" iyileştirme gibi) ya da tek bir iyi niyet gösterisi yeterlidir. Ciddi bir "
+"çıkar çatışması olmamalı."
+
+msgid "relation_rule_friend_cancel"
+msgstr "[Kopma] Çıkar çatışması, ihanet ya da görüşmeye görüşmeye soğuma."
+
+msgid "relation_rule_lovers_add"
+msgstr ""
+"[Dao Eşi] Karşı cinsten olmalılar. Birbirlerini derinden anlayıp sevmeleri "
+"gerekir."
+
+msgid "relation_rule_lovers_cancel"
+msgstr "[Ayrılık] Kavga, duyguların tükenmesi, ağır ihanet."
+
+msgid "relation_rule_master_add"
+msgstr ""
+"[Usta] Âlemi çırağınkinden belirgin biçimde yüksek olmalı (örneğin Altın "
+"Çekirdek ile Qi Arıtma)."
+
+msgid "relation_rule_master_cancel"
+msgstr ""
+"[Kovma ya da İhanet] Çırak asidir ya da usta artık öğretecek durumda "
+"değildir."
+
+msgid "relation_rule_sworn_sibling_add"
+msgstr ""
+"[Kan Kardeşi] Kafa dengidirler, birlikte ölüm kalım ya da büyük olaylar "
+"yaşamışlardır."
+
+msgid "relation_rule_sworn_sibling_cancel"
+msgstr ""
+"[Bağı Koparma] Ağır ihanet ya da inançlar arasında uzlaşmaz, derin bir "
+"çatışma."
+
+# Separators
+msgid "relation_separator"
+msgstr "; "
+
+msgid "relation_son"
+msgstr "Erkek Evlat"
+
+msgid "relation_sworn_older_brother"
+msgstr "Kan Kardeşi Ağabey"
+
+msgid "relation_sworn_older_sister"
+msgstr "Kan Kardeşi Abla"
+
+msgid "relation_sworn_younger_brother"
+msgstr "Kan Kardeşi Erkek Kardeş"
+
+msgid "relation_sworn_younger_sister"
+msgstr "Kan Kardeşi Kız Kardeş"
+
+msgid "relation_younger_brother"
+msgstr "Erkek Kardeş"
+
+msgid "relation_younger_sister"
+msgstr "Kız Kardeş"
+
+msgid "No significant recent interactions."
+msgstr "Son zamanlarda aralarında önemli bir şey geçmedi."
+
+msgid "Current relations: {rel_desc}"
+msgstr "Şu anki ilişkileri: {rel_desc}"
+
+msgid "Because {reason}, {avatar_a} became {avatar_b}'s {relation}."
+msgstr ""
+"{avatar_a}, {avatar_b} için artık {relation} sayılıyor. Sebep: {reason}"
+
+msgid "Because {reason}, {avatar_a} is no longer {avatar_b}'s {relation}."
+msgstr ""
+"{avatar_a}, {avatar_b} için artık {relation} sayılmıyor. Sebep: {reason}"
+
+msgid "bond_label_lovers"
+msgstr "Dao eşi oldular"
+
+msgid "bond_label_sworn_siblings"
+msgstr "kan kardeşi oldular"
+
+msgid "bond_label_master_disciple"
+msgstr "usta ile çırak oldular"
+
+msgid "bond_label_major_relationship"
+msgstr "aralarında önemli bir bağ kuruldu"
+
+msgid "You learned that {subject_name} was killed by {killer_name}."
+msgstr "{killer_name}~in {subject_name}~i öldürdüğünü öğrendin."
+
+msgid "You learned that {subject_name} and {other_name} {bond_label}."
+msgstr ""
+"{subject_name} ile {other_name} hakkında bir haber aldın: {bond_label}."
+
+msgid "You learned that {subject_name} experienced a major event: {content}"
+msgstr ""
+"{subject_name}~in başından büyük bir olay geçtiğini öğrendin: {content}"
+
+msgid "You learned that {subject_name} experienced a major event."
+msgstr "{subject_name}~in başından büyük bir olay geçtiğini öğrendin."

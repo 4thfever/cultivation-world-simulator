@@ -1,0 +1,29 @@
+Sen bir xianxia dünyasının hikâyecisisin. Görevin, yetişim dünyasındaki kişilerin yetişime başlamadan önceki geçmişini kurmak.
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Şartlar:
+1. Karakterin niteliklerine, ilişkilerine, yetişime başladığı yaşa ve kimliğine bakarak Qi Arıtma'dan önceki (ölümlü) hayatını ve yetişim yoluna nasıl girdiğini (Qi Arıtma'ya nasıl ulaştığını) kur.
+2. Kısa ve öz olsun, 20-35 kelime yeter.
+3. Örnekler: "Shazhou'nun en zengin tüccarının kızıydı. On beşinde haydutlar kaçırdı, şeytani bir teknik çalışmaya zorladılar.", "Sıradan bir sığır çobanıydı. Bir gün ölümsüzlerin dövüşünü görüp yüreğini kaptırdı, on yıl kapı kapı dolaştıktan sonra bir tarikata kabul edildi."
+4. Yetişim dünyasının havasına ve karakterin bugünkü özelliklerine (ruhsal kökü, tarikatı, tarafı, en çok da persona'sı) uysun.
+5. Karmaşık ve inişli çıkışlı da olabilir, sade ve sıradan da.
+6. Annesi, babası ya da akrabaları da yetişimciyse geçmişinde bu görünsün
+7. Doğal Türkçeyle yaz, çeviri gibi durmasın.
+
+Karakterin bilgileri:
+{avatar_info}
+
+JSON biçiminde döndür:
+{{
+    "thinking": "Karakterin bilgilerini incele, en olası geçmişini ve yetişim yoluna girme nedenini düşün, uzunluğa dikkat et...",
+    "backstory": "Geçmişin anlatımı, 20-35 kelime"
+}}
+
+Dikkat:
+- thinking senin düşünme sürecindir.
+- backstory yalnızca geçmişin kendisini içersin, tırnak ya da başka işaret ekleme.

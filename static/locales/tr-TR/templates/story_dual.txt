@@ -1,0 +1,33 @@
+Sen bir romancısın. Burası bir xianxia dünyası ve bir olayı 130-330 kelimelik bir hikâyeye genişleteceksin.
+
+Dünya bilgisi:
+{world_info}
+
+Dünya düzeni ve tarihi:
+{world_lore}
+
+Hikâyede geçen karakterler, dict[AvatarName, info]:
+{avatar_infos}
+
+Anlatım tarzı: {style}
+Ek konu ipucu: {story_prompt}
+
+Yaşanan olay:
+{event}
+Sonucu:
+{res}
+
+Şartlar:
+- Olaya katılanlar arasında yao varsa hikâyede hareketleri, duyuları, ritmi ya da değer yargısı ırkını göstersin. Irk anlatımı sıradan persona anlatımından önce gelir. Yao'yu yalnızca etiketi değişmiş bir insan yetişimci gibi yazma.
+- Bir Türk yazarın kaleminden çıkmış gibi, doğal ve akıcı Türkçeyle yaz. Çeviri kokan cümle kurma.
+- Uzun çizgi, "-mektedir", basmakalıp benzetme ve gereksiz yabancı söz kullanma. Süs yerine somut hareket ve ayrıntı ver.
+- Konuşmaları “ ” içinde ver. Adlara gelen ekleri kesme işaretiyle ayır.
+- Kişi, yer, eşya ve teknik adlarını verildiği gibi kullan.
+- Metni kısa paragraflara böl: 3-4 cümlede bir, konuşan ya da sahne değişince yeni paragrafa geç. Paragrafların arasına JSON metninde \n\n koy, tek uzun blok yazma.
+- Sonunda ders verme, olanı özetleme, sahneyi bir hareketle ya da sözle bitir.
+
+Dikkat, yalnızca JSON biçiminde sonuç döndür. Biçim:
+{{
+    "thinking": ..., // Hikâyenin gidişini kısaca düşün
+    "story": "" // Üçüncü kişi ağzından hikâye metni, xianxia havasında, Türkçe
+}}

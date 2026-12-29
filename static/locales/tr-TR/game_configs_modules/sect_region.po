@@ -1,0 +1,244 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. sect_region.csv: SECT_REGION_401_DESC
+msgid "SECT_REGION_401_DESC"
+msgstr ""
+"Bulut Kesen Doruklar bulut denizine saplanır, doruklar çoğunlukla demir "
+"zincirler ve bulut köprüleriyle birbirine bağlanır. Dağ yolu sarp ve "
+"tehlikelidir, daha yukarı ancak kılıç niyetini gerçekten sabit tutabilen "
+"çıkar. Yarı yolda kılıç sınama kürsüsü, kılıç yıkama havuzu ve üstü kılıç "
+"iziyle dolu dik kayalıklar görünür. Doruğa yaklaştıkça rüzgârın sesi "
+"keskinleşir, arada bir uçurumların arasından yıldırım geçer. Bütün dağ, "
+"kınından çıkıp geri girmemiş eski bir kılıca benzer. Soğuk, sarp ve diktir, "
+"havasında bile bir keskinlik vardır."
+
+#. sect_region.csv: SECT_REGION_401_NAME
+msgid "SECT_REGION_401_NAME"
+msgstr "Bulut Kesen Doruk"
+
+#. sect_region.csv: SECT_REGION_402_DESC
+msgid "SECT_REGION_402_DESC"
+msgstr ""
+"On Bin Canavar İni dağların bağrında gizlidir. Dışını zehirli buğu ve "
+"sarmaşıklar doğal bir duvar gibi kapatır, ancak derine inince kat kat "
+"alçalan canavar diyarı ortaya çıkar. Mağara katlarını taş köprüler, demir "
+"kapılar ve canavar sürme kürsüleri ayırır. Boğuk kükremeler ve zincir "
+"şakırtıları bütün gün yankılanır, yerde kırık kemikler, pençe izleri ve daha"
+" dağılmamış bir yao Qi'si vardır. Burası sıradan bir tarikattan çok, dev "
+"canavarların yaşayan yuva şehrine benzer. Her kat aşağı indikçe insanın "
+"üstüne çöken ağırlık biraz daha artar."
+
+#. sect_region.csv: SECT_REGION_402_NAME
+msgid "SECT_REGION_402_NAME"
+msgstr "On Bin Canavar İni"
+
+#. sect_region.csv: SECT_REGION_403_DESC
+msgid "SECT_REGION_403_DESC"
+msgstr ""
+"Sessiz Deniz Yarı, on bin zhang yüksekliğindeki deniz yarında asılı durur. "
+"Buz ruh yeşiminden yapılmış köşkler, revaklar ve gelgit seyir kürsüleri "
+"deniz sisinde yarı gizlidir, uzaktan bakınca bütün dağ kapısı dalga sesiyle "
+"ay ışığının içinde yüzüyor sanılır. Yarın kıyısındaki yeşim duvara denizin, "
+"göğün ve yıldızların ışığı vurur. Sular yükselip çekilirken duvarda ve yerde"
+" dalga gibi hafif ışıklar kımıldar, yolun gerçek mi hayal mi olduğu ayırt "
+"edilmez. Burası bomboş denecek kadar sessizdir. Geleni hâlâ insan dünyasında"
+" olduğuna yalnızca dalga, rüzgâr ve arada bir saçaktan geçen çıngırak sesi "
+"inandırır."
+
+#. sect_region.csv: SECT_REGION_403_NAME
+msgid "SECT_REGION_403_NAME"
+msgstr "Sessiz Deniz Yarı"
+
+#. sect_region.csv: SECT_REGION_404_DESC
+msgid "SECT_REGION_404_DESC"
+msgstr ""
+"Ölü Sessizlik Denizi birkaç kara ada ile karanlık akıntılı koylardan oluşur."
+" Adaları dar uzun iskeleler, kırık dikilitaşlı geçitler ve hayalet ateşli "
+"fenerler birbirine bağlar, uzaktan bakınca mürekkep gibi bir denizde yüzen "
+"bir dizi hayalet şehre benzer. Deniz yıl boyu rüzgârsız dalgalanır, dalga "
+"kabarınca ağlamaya benzer tiz bir çığlık duyulur. Adalardaki salonlar ve taş"
+" basamaklar nemli yin sisinden boz beyaz ve solgun yeşile dönmüştür. Gece en"
+" çok göze çarpan ay ışığı değil, deniz sisinde bir yanıp bir sönen ruh "
+"çağırma fenerleridir. Bütün diyarı düşteki Sarı Pınar gibi aydınlatırlar."
+
+#. sect_region.csv: SECT_REGION_404_NAME
+msgid "SECT_REGION_404_NAME"
+msgstr "Ölü Sessizlik Denizi"
+
+#. sect_region.csv: SECT_REGION_405_DESC
+msgid "SECT_REGION_405_DESC"
+msgstr ""
+"Bin Düzenek Vadisi ilk bakışta sıradan bir dağ vadisidir. Mavi taş yollar, "
+"kalkık saçaklı köşkler, avlular ve çiçekler çok ince düşünülerek "
+"yerleştirilmiştir. Ama yaklaşınca köprünün döndüğü, duvarın açılıp "
+"kapandığı, basamakların yüksekliğinde bile düzenek saklı olduğu anlaşılır. "
+"Vadinin yükseklerinde gözcü kuleleri ve asma köprüler vardır, aşağıya gizli "
+"geçitler, atölyeler ve gizli odalar gömülüdür. Arada bir dişlilerin geçişi, "
+"hafif bir metal tınısı, nereden geldiği bilinmeyen bir kukla ayak sesi "
+"duyulur. Buranın en korkunç yanı tek bir tuzak değildir, vadinin kendisi dev"
+" bir düzenek gibidir."
+
+#. sect_region.csv: SECT_REGION_405_NAME
+msgid "SECT_REGION_405_NAME"
+msgstr "Bin Düzenek Vadisi"
+
+#. sect_region.csv: SECT_REGION_406_DESC
+msgid "SECT_REGION_406_DESC"
+msgstr ""
+"Altın Eriten Mağara, kalabalık çarşının ardındaki ayrı bir gizli mağarada "
+"saklıdır. Kapıdan girince bir fener denizi, kokulu sis, kıvrımlı köprüler ve"
+" üst üste binen köşklerle su kıyısı çardakları görünür. Derine gidildikçe "
+"gürültü azalır, su ve musiki sesi uzayıp insanı sarar. Dıştaki köşkler altın"
+" ve yeşimle parlar, konuklar dolup taşar. İçeride ince tüller, çiçek "
+"duvarları ve bulutlarla ayrılmış sessiz odalar, sıcak su kaynakları ve hayal"
+" havuzları vardır. Yollar bile insanı bilerek şaşırtıyor gibidir. Her yer "
+"yumuşak ve gösterişlidir ama insan ziyafete mi geldiğini, düşe mi daldığını,"
+" yoksa daha derin bir yetişim alanına mı girdiğini bilemez."
+
+#. sect_region.csv: SECT_REGION_406_NAME
+msgid "SECT_REGION_406_NAME"
+msgstr "Altın Eriten Mağara"
+
+#. sect_region.csv: SECT_REGION_407_DESC
+msgid "SECT_REGION_407_DESC"
+msgstr ""
+"Kurtuluş Adası, Fırtına Denizi'nin tam ortasında tek başına durur. Adanın "
+"dışında dev dalgalar göğe yükselir, şimşekler çakar, içeride ise çan sesi ve"
+" Buda ışığı donmuş gibi bir dinginlik yaratır. Elmas Kule adanın "
+"ortasındadır. Çevresinde tapınak salonları, taş basamaklar, deniz yarındaki "
+"çile kürsüleri ve kıyı iskelesi vardır. Kulenin tepesindeki altın çanlar "
+"deniz rüzgârıyla uzun uzun çalar, kabaran fırtınayı azar azar yatıştırır. "
+"Sabah sisi dağılınca altın ışık kara kayalıklara ve soluk salonlara düşer, "
+"bütün ada öfkeli denizden yükselmiş, kötülüğü bastıran bir mühür gibi "
+"görünür."
+
+#. sect_region.csv: SECT_REGION_407_NAME
+msgid "SECT_REGION_407_NAME"
+msgstr "Kurtuluş Adası"
+
+#. sect_region.csv: SECT_REGION_408_DESC
+msgid "SECT_REGION_408_DESC"
+msgstr ""
+"Karanlık Gölge Bataklığı yıl boyu gün ışığı görmez. Zehirli sis, çürük su ve"
+" birbirine dolanmış yaşlı ağaçlar her yeri sımsıkı kapatır. Dışarıdan gelen,"
+" çoğu zaman daha dağ kapısını görmeden her yandaki gölgelerin gözüne "
+"takılır. Asıl üs yerde toplanmış değildir. Ağaç tepelerinde gizli kuleler ve"
+" asma köprüler saklıdır, çamurun altında ise gizli geçitler, gizli odalar ve"
+" girişini zehirli buğunun örttüğü noktalar vardır. Burada açık, bütün bir "
+"görüş yok gibidir. Yalnızca bir parlayıp bir sönen soğuk fenerler, "
+"sürüklenen sis ve ayak seslerini her an yutabilecek kara su vardır."
+
+#. sect_region.csv: SECT_REGION_408_NAME
+msgid "SECT_REGION_408_NAME"
+msgstr "Karanlık Gölge Bataklığı"
+
+#. sect_region.csv: SECT_REGION_409_DESC
+msgid "SECT_REGION_409_DESC"
+msgstr ""
+"Bol Hazine Yüzen Adaları tek bir ada değil, irili ufaklı yüzen adalardan "
+"oluşur. Adalar dev zincirler, bulut köprüleri ve uçan gemi yollarıyla "
+"birbirine bağlanıp gökte asılı bir ölümsüzler şehri kurar. En dışta gelen "
+"gideni bitmeyen bulut gemisi limanı ve yük alanları, ortada ticaret "
+"sokakları, müzayede evleri ve çarşılar vardır. Yükseklerde ise gün boyu ocak"
+" ateşi fışkırtan alet dövme kuleleri dikilir. Gece olunca ışıklar zincirler "
+"ve gök köprüleri boyunca bulutların derinine kadar uzanır. Bütün diyar göğe "
+"serilmiş altından bir ticaret ağına benzer. Hep gürültülüdür, hep işler."
+
+#. sect_region.csv: SECT_REGION_409_NAME
+msgid "SECT_REGION_409_NAME"
+msgstr "Bol Hazine Yüzen Adaları"
+
+#. sect_region.csv: SECT_REGION_410_DESC
+msgid "SECT_REGION_410_DESC"
+msgstr ""
+"Yankı Vadisi'nin iki yanında yüksek kayalıklar içe doğru daralır, sayısız "
+"yankı oyuğu ve tınlayan yarık kendiliğinden oluşmuştur. Guqin'in tek bir "
+"teline dokunsan sesi vadide uzun süre döner, dağılmaz. Köşkler, su kıyısı "
+"çardakları, qin kuleleri ve uzun koridorlar dağın yamacına sıralanır, dere "
+"köşklerin içinden akar. Dışarıdan ölümsüzlerin bağ evi gibi zariftir. Ama "
+"dikkatle dinleyince saçaktan geçen rüzgârın da havuza düşen damlanın da "
+"ritmini görünmez bir elin yeniden düzenlediği anlaşılır. En tehlikeli an "
+"vadinin musikiyle dolduğu an değil, birden sessizleştiği andır. O zaman "
+"sıradaki yankının nereden düşeceği bilinmez."
+
+#. sect_region.csv: SECT_REGION_410_NAME
+msgid "SECT_REGION_410_NAME"
+msgstr "Yankı Vadisi"
+
+#. sect_region.csv: SECT_REGION_411_DESC
+msgid "SECT_REGION_411_DESC"
+msgstr ""
+"Yitik İz Göğü dışarıdan tek başına bir doruktur. Ama dağ kapısından "
+"gerçekten girince köşklerin, basamakların, asma köprülerin ve dağ yollarının"
+" kat kat katlanmış mekânın içine yerleştirildiği görülür. Aynı yol, öndeyken"
+" ve dönüp bakınca bambaşka görünebilir. Yamaçta dizilim desenleriyle kaplı "
+"meydanlar, havada asılı köprüler ve bir görünüp bir kaybolan köşkler vardır."
+" Yerde arada bir akan ışık gibi desenler yanar, sanki bütün dağ ağır ağır "
+"düşünüyordur. Burada sabit bir yön duygusu yoktur, manzaranın kendisi dağ "
+"kapısının bir parçasıdır. Gelen, her adımda başka bir dünyaya giriyor gibi "
+"olur."
+
+#. sect_region.csv: SECT_REGION_411_NAME
+msgid "SECT_REGION_411_NAME"
+msgstr "Yitik İz Göğü"
+
+#. sect_region.csv: SECT_REGION_412_DESC
+msgid "SECT_REGION_412_DESC"
+msgstr ""
+"Kutup Işığı Göğü, en kuzeyin bitmeyen gecesinin derinlerindedir. Dışarıdaki "
+"buz ovası uzun ve sessizdir, yalnızca bu saray şehri yıl boyu akan kutup "
+"ışığıyla gündüz gibi aydınlanır. Yüksek buz duvarlar, kara demir kapılar, "
+"buz köprüler ve talim alanı ışık perdesinin altında soğuk soğuk parlar. "
+"Sarayın derinindeki kutsal ateş sunağı da bütün o soğuğa hiç sönmeyen sıcak "
+"bir kızıllık verir. Buranın en etkileyici yanı görkemi değil, buzla ateşin, "
+"durgunlukla ışığın bir arada durduğu o düzendir. Sanki şehrin kendisi ayazın"
+" içinde uzun uzun yanan bir ışık topudur."
+
+#. sect_region.csv: SECT_REGION_412_NAME
+msgid "SECT_REGION_412_NAME"
+msgstr "Kutup Işığı Göğü"
+
+#. sect_region.csv: SECT_REGION_413_DESC
+msgid "SECT_REGION_413_DESC"
+msgstr ""
+"Bilgeler Ormanı, orta diyarda ruh damarlarının kesiştiği yerdedir. Yaşlı "
+"ağaçlar göğe uzanır, dikilitaşlar her yana dağılır, ders salonları, "
+"kitaplıklar ve su kıyısındaki küçük avlular ağaç gölgelerine saklanır. "
+"Burada yürürken sık sık yaprak kaplı taş yollardan ve eski yazılarla dolu "
+"revaklardan geçilir. Gündüz okuma sesleri orman rüzgârıyla uzaklara gider, "
+"gece dikilitaşların yazısı ay altında hafifçe ışır, ağaç gölgeleri ve "
+"saçaklar iyice sessizleşir. Kapalı bir tarikattan çok, durmadan büyüyen bir "
+"okula benzer. Havasında bile kâğıt, mürekkep, ot ve ağaç kokusuyla yılların "
+"biriktirdiği bir duruluk vardır."
+
+#. sect_region.csv: SECT_REGION_413_NAME
+msgid "SECT_REGION_413_NAME"
+msgstr "Bilgeler Ormanı"
+
+#. sect_region.csv: SECT_REGION_414_DESC
+msgid "SECT_REGION_414_DESC"
+msgstr ""
+"Asura Kan Havuzu'nun bulunduğu dağ baştan başa koyu kızıldır, kaya "
+"çatlaklarından sık sık kan renginde sis ve sıcak hava yükselir. Dağın bağrı "
+"oyulup yeraltında dev kan havuzlarına, üst üste binen salonlara ve kurban "
+"alanlarına çevrilmiştir. Zincir köprüler kan ırmağını aşar, taş basamaklar "
+"kızıl ışıkla aydınlanan dövüş kürsülerine, kemik mağaralarına ve sunaklara "
+"iner. Derine indikçe pas, ilaç ve nemli kan kokusu ağırlaşır. Bütün diyar "
+"ağır ağır soluyan azgın bir canavara benzer. Yer yüzü onun sessiz kabuğudur,"
+" asıl tehlike hep daha derinde saklıdır."
+
+#. sect_region.csv: SECT_REGION_414_NAME
+msgid "SECT_REGION_414_NAME"
+msgstr "Asura Kan Havuzu"

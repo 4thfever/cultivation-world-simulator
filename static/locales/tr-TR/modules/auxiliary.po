@@ -1,0 +1,98 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Auxiliary System - Auxiliaries
+msgid " Devoured Souls: {count}"
+msgstr " Yutulan Ruh: {count}"
+
+msgid " Devoured Souls: {count}, Battle Bonus: +{bonus}"
+msgstr " Yutulan Ruh: {count}, Dövüş Bonusu: +{bonus}"
+
+msgid "A rogue cultivator {name} has appeared in the world."
+msgstr "Dünyaya yeni bir gezgin yetişimci geldi: {name}."
+
+msgid ""
+"A rogue cultivator {name} appeared, but their lifespan was already "
+"exhausted."
+msgstr "Bir gezgin yetişimci ortaya çıktı ama ömrü çoktan tükenmişti: {name}."
+
+msgid ""
+"{name} awakened spiritual roots, but their lifespan was already exhausted."
+msgstr "{name} ruhsal kökünü uyandırdı ama ömrü çoktan tükenmişti."
+
+msgid "Age"
+msgstr "Yaş"
+
+msgid "Alignment"
+msgstr "Taraf"
+
+msgid "Appearance"
+msgstr "Görünüş"
+
+msgid "Auxiliary"
+msgstr "Yardımcı"
+
+msgid "Backstory"
+msgstr "Geçmişi"
+
+msgid "Backstory: {backstory}"
+msgstr "Geçmişi: {backstory}"
+
+msgid "Fate"
+msgstr "Kaderi"
+
+msgid "Fate Revelation"
+msgstr "Kaderin Tecellisi"
+
+msgid "Current Action"
+msgstr "Şu Anki Eylem"
+
+msgid "Current Action: {action}"
+msgstr "Şu Anki Eylem: {action}"
+
+msgid "Current Effects"
+msgstr "Etkin Etkiler"
+
+msgid "Emotion"
+msgstr "Duygu"
+
+msgid "Gender"
+msgstr "Cinsiyet"
+
+msgid "HP"
+msgstr "Can"
+
+msgid "Long-term Goal"
+msgstr "Uzun Vadeli Hedef"
+
+msgid "Major Events"
+msgstr "Büyük Olaylar"
+
+msgid "Materials"
+msgstr "Malzemeler"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Nearby Avatars"
+msgstr "Yakındaki Karakterler"
+
+msgid "Nickname"
+msgstr "Lakap"
+
+msgid "{desc} (Devoured Souls: {souls})"
+msgstr "{desc} (Yutulan Ruh: {souls})"
+
+msgid "{desc} (Devoured Souls: {souls}, Battle Bonus: +{bonus})"
+msgstr "{desc} (Yutulan Ruh: {souls}, Dövüş Bonusu: +{bonus})"

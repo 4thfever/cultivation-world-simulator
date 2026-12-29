@@ -1,0 +1,99 @@
+# Treasure POI fallback keys. Keep the global msgid set aligned with zh-CN.
+msgid ""
+msgstr ""
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "take_treasure_action_name"
+msgstr "Hazine Alma"
+
+msgid "take_treasure_description"
+msgstr ""
+"Bulunduğun yerde keşfedilmiş bir hazineyi almayı dene. Başarırsan silahını "
+"ya da yardımcı ekipmanını onunla değiştirebilirsin."
+
+msgid "take_treasure_requirements"
+msgstr "Keşfedilmiş bir hazinenin başında olmalı."
+
+msgid "Cannot resolve treasure: {poi}"
+msgstr "Hazine bulunamadı: {poi}"
+
+msgid "Treasure has faded away"
+msgstr "Hazine yok olmuş"
+
+msgid "Treasure is unknown"
+msgstr "Hazine bilinmiyor"
+
+msgid "Treasure has already been claimed"
+msgstr "Hazineyi çoktan biri almış"
+
+msgid "Must be at the treasure to claim it"
+msgstr "Almak için hazinenin başında olmalı"
+
+msgid "{avatar} failed to claim {treasure}."
+msgstr "{avatar} hazineyi alamadı: {treasure}."
+
+msgid ""
+"{avatar} triggered the treasure's restriction at {treasure} and was injured "
+"for {damage} HP."
+msgstr ""
+"{avatar} hazinenin mührünü tetikledi ve yaralandı, {damage} can kaybetti: "
+"{treasure}."
+
+msgid "{avatar} found that the treasure at {treasure} had decayed beyond use."
+msgstr ""
+"{avatar} hazineye ulaştı ama içindeki ruh çoktan tükenmişti: {treasure}."
+
+msgid "{avatar} successfully claimed {item} from {treasure}."
+msgstr "{avatar} hazineden şunu aldı: {item} ({treasure})."
+
+msgid "{avatar} claimed {item} from {treasure}. {result}"
+msgstr "{avatar} hazineden şunu aldı: {item} ({treasure}). {result}"
+
+msgid "Leave『{new_name}』where it was found"
+msgstr "\"{new_name}\" şimdilik alınmasın, bulunduğu yerde kalsın"
+
+msgid "{avatar_name} left {item_name} where it was found."
+msgstr "{avatar_name} bulduğunu şimdilik yerinde bıraktı: {item_name}."
+
+msgid "{realm} treasure"
+msgstr "{realm} hazinesi"
+
+msgid "An ancient treasure shines with a restrained spiritual radiance."
+msgstr "Kadim bir hazine, dizginlenmiş bir ruhsal ışıkla parlıyor."
+
+msgid ""
+"A strange spiritual radiance appeared somewhere in the world. A {realm} "
+"treasure seems to have emerged."
+msgstr ""
+"Dünyanın bir yerinde tuhaf bir ruhsal ışık belirdi. {realm} kademesinde bir "
+"hazine gün yüzüne çıkmış gibi."
+
+msgid ""
+"The spiritual radiance of a treasure faded away before anyone could claim "
+"it."
+msgstr ""
+"Kimsenin almaya gelmediği bir hazinenin ruhsal ışığı sonunda gökle yer "
+"arasında dağıldı."
+
+msgid "{avatar} discovered a treasure at {location}: {poi}"
+msgstr "{avatar} bir hazine keşfetti: {poi}. Yer: {location}"
+
+msgid "treasure_source_ancient_cultivator_relic"
+msgstr "Kadim Yetişimciden Kalma Silah"
+
+msgid "treasure_source_spirit_vein_treasure"
+msgstr "Ruh Damarının Doğurduğu Hazine"
+
+msgid "treasure_source_demon_king_relic"
+msgstr "Yao Kralından Kalan Hazine"
+
+msgid "treasure_source_demonic_artifact"
+msgstr "Kötü Yolun Uğursuz Silahı"
+
+msgid "treasure_source_meteorite_relic"
+msgstr "Gökten Düşen Hazine"
+
+msgid "treasure_source_lost_sect_artifact"
+msgstr "Tarikatın Kayıp Eseri"

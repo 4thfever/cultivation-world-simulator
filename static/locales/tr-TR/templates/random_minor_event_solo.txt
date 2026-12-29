@@ -1,0 +1,21 @@
+Bir yetişim dünyasının kum havuzu simülasyonunda yer alıyorsun. Verilen bilgilere göre bir karakterin tek başına yaşadığı çok kısa, rastgele bir küçük olay yaz.
+
+Karakterin bilgileri: {avatar_info}
+Bulunduğu yer: {location}
+Dünyanın şu anki durumu: {world_info}
+Küçük olayın türü: {event_key}
+Küçük olayın tanımı: {event_desc}
+Hava: {tone}
+
+Şartlar:
+1. Az önce yaşanan tek bir küçük olay yaz, 12-30 kelime.
+2. Anlatım doğal ve somut olsun, olay kaydındaki kısa bir satır gibi dursun. Boş duygusallığa kaçma.
+3. Büyük dövüş, atılım, ağır yara, ilahi silah bulma gibi önemli sonuçlar katma.
+4. Nitelik, sayı ya da ilişki değişikliği yazma.
+5. Doğal Türkçeyle yaz. Karakterin adı geçsin, ada gelen ekleri kesme işaretiyle ayır.
+6. Kesinlikle geçerli JSON döndür:
+```json
+{{
+  "event_text": "olayın anlatımı buraya"
+}}
+```

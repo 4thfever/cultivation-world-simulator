@@ -1,0 +1,133 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-21 00:00+0000\n"
+"PO-Revision-Date: 2026-03-21 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. dynasty.csv: DYNASTY_QIN_NAME
+msgid "DYNASTY_QIN_NAME"
+msgstr "Qin"
+
+#. dynasty.csv: DYNASTY_QIN_DESC
+msgid "DYNASTY_QIN_DESC"
+msgstr ""
+"Yasayı yüceltir, orduya önem verir. Saray disiplini sıkıdır, ölümlülerin "
+"düzeni demir gibidir."
+
+#. dynasty.csv: DYNASTY_JIN_NAME
+msgid "DYNASTY_JIN_NAME"
+msgstr "Jin"
+
+#. dynasty.csv: DYNASTY_JIN_DESC
+msgid "DYNASTY_JIN_DESC"
+msgstr ""
+"Soylu aileler katı bir sıraya dizilir, okumuşlar soylu sohbetlere dalar. "
+"Sarayda da halk arasında da görgüye ve ahlak öğretisine değer verilir."
+
+#. dynasty.csv: DYNASTY_SONG_NAME
+msgid "DYNASTY_SONG_NAME"
+msgstr "Song"
+
+#. dynasty.csv: DYNASTY_SONG_DESC
+msgid "DYNASTY_SONG_DESC"
+msgstr ""
+"Kalemi kılıçtan üstün tutar. Yasaları ve kuralları ayrıntılıdır, halk "
+"arasında özel akademiler gelişir."
+
+#. dynasty.csv: DYNASTY_LIANG_NAME
+msgid "DYNASTY_LIANG_NAME"
+msgstr "Liang"
+
+#. dynasty.csv: DYNASTY_LIANG_DESC
+msgid "DYNASTY_LIANG_DESC"
+msgstr ""
+"Saray zarif, okumuşların havası gösterişlidir. Her görüşe yer açar, ince "
+"hesabı da boldur."
+
+#. dynasty.csv: DYNASTY_CHU_NAME
+msgid "DYNASTY_CHU_NAME"
+msgstr "Chu"
+
+#. dynasty.csv: DYNASTY_CHU_DESC
+msgid "DYNASTY_CHU_DESC"
+msgstr ""
+"Toprağı geniş, töreleri çeşit çeşittir. Şaman havası hâlâ sürer, sınır "
+"boylarında yerel güçler baş kaldırır."
+
+#. dynasty.csv: DYNASTY_QI_NAME
+msgid "DYNASTY_QI_NAME"
+msgstr "Qi"
+
+#. dynasty.csv: DYNASTY_QI_DESC
+msgid "DYNASTY_QI_DESC"
+msgstr ""
+"Zanaatı ve ticareti zengindir, kıyıları dünyaya açıktır. Saray gelir "
+"toplamayı ve kaynak dağıtmayı iyi bilir."
+
+#. dynasty.csv: DYNASTY_YAN_NAME
+msgid "DYNASTY_YAN_NAME"
+msgstr "Yan"
+
+#. dynasty.csv: DYNASTY_YAN_DESC
+msgid "DYNASTY_YAN_DESC"
+msgstr ""
+"Kuzey toprakları çetin ve soğuktur. Savaşçılığa değer verir, sınırı bekler. "
+"Sarayın tavrı ağırbaşlı ve kararlıdır."
+
+#. dynasty.csv: DYNASTY_ZHAO_NAME
+msgid "DYNASTY_ZHAO_NAME"
+msgstr "Zhao"
+
+#. dynasty.csv: DYNASTY_ZHAO_DESC
+msgid "DYNASTY_ZHAO_DESC"
+msgstr ""
+"At binmek ve ok atmak töredir. Orduyla yönetim eşit ağırlıktadır, sınır "
+"kasabası havası her yerde hissedilir."
+
+#. dynasty.csv: DYNASTY_WEI_NAME
+msgid "DYNASTY_WEI_NAME"
+msgstr "Wei"
+
+#. dynasty.csv: DYNASTY_WEI_DESC
+msgid "DYNASTY_WEI_DESC"
+msgstr ""
+"Yasaları açık ve sıkıdır, hükümdarın gücü yüksektir. Memurlar işini hızlı "
+"görür."
+
+#. dynasty.csv: DYNASTY_HAN_NAME
+msgid "DYNASTY_HAN_NAME"
+msgstr "Han"
+
+#. dynasty.csv: DYNASTY_HAN_DESC
+msgid "DYNASTY_HAN_DESC"
+msgstr ""
+"Gücünü pek göstermez ama iş görmeye ve halka en yakın yerdeki yönetime önem "
+"verir."
+
+#. dynasty.csv: DYNASTY_WU_NAME
+msgid "DYNASTY_WU_NAME"
+msgstr "Wu"
+
+#. dynasty.csv: DYNASTY_WU_DESC
+msgid "DYNASTY_WU_DESC"
+msgstr ""
+"Su yolları her yanı ağ gibi örer, tüccarlar sık gelip gider. Saray kayık ve "
+"gemilerden iyi yararlanır."
+
+#. dynasty.csv: DYNASTY_YUE_NAME
+msgid "DYNASTY_YUE_NAME"
+msgstr "Yue"
+
+#. dynasty.csv: DYNASTY_YUE_DESC
+msgid "DYNASTY_YUE_DESC"
+msgstr ""
+"Dağları ve bataklıkları sık ve derindir, halkı dayanıklıdır. Saray önce iyi "
+"savunur, sonra vurur."

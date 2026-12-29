@@ -1,0 +1,132 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "cultivation_alias.profile.dao"
+msgstr "Daocu"
+
+msgid "cultivation_alias.profile.sanxiu"
+msgstr "Gezgin Yetişimci"
+
+msgid "cultivation_alias.profile.wu"
+msgstr "Dövüş Yolu"
+
+msgid "cultivation_alias.profile.confucianism"
+msgstr "Konfüçyüsçü Yol"
+
+msgid "cultivation_alias.profile.buddhism"
+msgstr "Budist Yol"
+
+msgid "cultivation_alias.profile.yao"
+msgstr "Yao"
+
+msgid "cultivation_alias.dao.realm.qi_refinement"
+msgstr "Qi Arıtma"
+
+msgid "cultivation_alias.dao.realm.foundation_establishment"
+msgstr "Temel Kurma"
+
+msgid "cultivation_alias.dao.realm.core_formation"
+msgstr "Altın Çekirdek"
+
+msgid "cultivation_alias.dao.realm.nascent_soul"
+msgstr "Yeni Doğan Ruh"
+
+msgid "cultivation_alias.dao.stage.early"
+msgstr " Erken Evre"
+
+msgid "cultivation_alias.dao.stage.middle"
+msgstr " Orta Evre"
+
+msgid "cultivation_alias.dao.stage.late"
+msgstr " Geç Evre"
+
+msgid "cultivation_alias.wu.realm.qi_refinement"
+msgstr "Beden Tavlama"
+
+msgid "cultivation_alias.wu.realm.foundation_establishment"
+msgstr "Kiriş Dönüşümü"
+
+msgid "cultivation_alias.wu.realm.core_formation"
+msgstr "Büyük Usta"
+
+msgid "cultivation_alias.wu.realm.nascent_soul"
+msgstr "Dövüş Azizi"
+
+msgid "cultivation_alias.wu.stage.early"
+msgstr ", İlk Eriş"
+
+msgid "cultivation_alias.wu.stage.middle"
+msgstr ", Orta Eriş"
+
+msgid "cultivation_alias.wu.stage.late"
+msgstr ", Büyük Eriş"
+
+msgid "cultivation_alias.confucianism.realm.qi_refinement"
+msgstr "Qi Besleme"
+
+msgid "cultivation_alias.confucianism.realm.foundation_establishment"
+msgstr "Hakikati Kavrama"
+
+msgid "cultivation_alias.confucianism.realm.core_formation"
+msgstr "Kaderi Belirleme"
+
+msgid "cultivation_alias.confucianism.realm.nascent_soul"
+msgstr "Büyük Âlim"
+
+msgid "cultivation_alias.confucianism.stage.early"
+msgstr ", Erken Evre"
+
+msgid "cultivation_alias.confucianism.stage.middle"
+msgstr ", Orta Evre"
+
+msgid "cultivation_alias.confucianism.stage.late"
+msgstr ", Tam Eriş"
+
+msgid "cultivation_alias.buddhism.realm.qi_refinement"
+msgstr "Çömez Keşiş"
+
+msgid "cultivation_alias.buddhism.realm.foundation_establishment"
+msgstr "Keşiş"
+
+msgid "cultivation_alias.buddhism.realm.core_formation"
+msgstr "Arhat"
+
+msgid "cultivation_alias.buddhism.realm.nascent_soul"
+msgstr "Bodhisattva"
+
+msgid "cultivation_alias.buddhism.stage.early"
+msgstr ", Erken Evre"
+
+msgid "cultivation_alias.buddhism.stage.middle"
+msgstr ", Orta Evre"
+
+msgid "cultivation_alias.buddhism.stage.late"
+msgstr ", Tam Eriş"
+
+msgid "cultivation_alias.yao.realm.qi_refinement"
+msgstr "Ruh Uyanışı"
+
+msgid "cultivation_alias.yao.realm.foundation_establishment"
+msgstr "Biçim Değiştirme"
+
+msgid "cultivation_alias.yao.realm.core_formation"
+msgstr "Yao Çekirdeği"
+
+msgid "cultivation_alias.yao.realm.nascent_soul"
+msgstr "Yao Kralı"
+
+msgid "cultivation_alias.yao.stage.early"
+msgstr " Erken Evre"
+
+msgid "cultivation_alias.yao.stage.middle"
+msgstr " Orta Evre"
+
+msgid "cultivation_alias.yao.stage.late"
+msgstr " Geç Evre"

@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Hidden Domain
+msgid "hidden_domain_story_prompt"
+msgstr ""
+"Gizli diyarın keşfini anlat. Tek tek yaşananlara ya da kişiler arasındaki "
+"karşılaşma, iş birliği, rekabet, hatta saldırı gibi olaylara ağırlık ver. "
+"Karşılaşılan tehlikeleri, bulunan fırsatları ya da eli boş dönmenin hayal "
+"kırıklığını işle. Gizemli, gergin ya da ne olacağı belirsiz bir hava kur."
+
+msgid "perished"
+msgstr "can verdi"
+
+msgid "{names} returned from {domain} empty-handed."
+msgstr "{names} gizli diyardan eli boş döndü: {domain}."
+
+msgid "{name} found a treasure {loot} in {domain}!"
+msgstr "{name} gizli diyarda bir hazine buldu: {loot} ({domain})!"
+
+msgid "{name} perished in the hidden domain {domain}."
+msgstr "{name} gizli diyarda can verdi: {domain}."
+
+msgid "{}: {}"
+msgstr "{}: {}"

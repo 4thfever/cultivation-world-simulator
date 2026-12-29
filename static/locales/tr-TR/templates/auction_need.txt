@@ -1,0 +1,21 @@
+Sen bir değer biçicisin. Burası bir xianxia dünyası ve görevin, bazı eşyaların bazı karakterler için ne kadar değerli olduğunu biçmek.
+
+Değerlendireceğin karakterler, dict[AvatarName, info]:
+{avatar_infos}
+İhtiyaç derecesi biçilecek eşyalar:
+{items}
+
+Dikkat, yalnızca JSON biçiminde sonuç döndür.
+Biçim:
+{{
+    "{{avatar_name_1}}": {{
+        {{item_id_1}}: int, # 1~5
+        {{item_id_2}}: int,
+        ...
+    }}, ...
+}}
+
+Şartlar:
+1. Her karakter her eşyayı değerlendirmeli, yani sonunda num_avatar * num_item tane değer dönmeli. Hiçbiri eksik kalamaz.
+2. Her karakterin durumunu incele ve ihtiyacını ona göre belirle. Örneğin ömrü bitmek üzere olan biri en çok ömür uzatan iksire muhtaçtır.
+3. İhtiyaç 1 ile 5 arasındadır. 1 hiç gerekmez, 5 çok gerekir demektir.

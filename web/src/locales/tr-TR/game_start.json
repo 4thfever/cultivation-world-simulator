@@ -1,0 +1,35 @@
+{
+  "title": "Yeni Oyun",
+  "description": "Dünyanın başlangıç durumunu ayarla. Bu ayarlar oyun başladıktan sonra değiştirilemez.",
+  "labels": {
+    "map": "Dünya Haritası",
+    "init_npc_num": "Başlangıçtaki Yetişimci Sayısı",
+    "sect_num": "Faal Tarikat Sayısı",
+    "new_npc_rate": "Ayda Yeni Yetişimci Çıkma İhtimali",
+    "world_lore": "Dünya Düzeni ve Tarihi",
+    "world_secret": "Dünya Sırrı",
+    "test_mode": "Deneme Modu"
+  },
+  "tips": {
+    "sect_num": "Tarikat sayısının, karakter sayısının yarısından az olması önerilir",
+    "test_mode": "Yalnızca özellikleri ve oyunun genel akışını denemek içindir. Gerçek bir yapay zekâ çağrılmaz, sonuçları hazır kurallar üretir."
+  },
+  "placeholders": {
+    "world_lore": "Önce yetişim sistemini, iyi ile kötünün dengesini, tarikatların düzenini ve bölgelerin havasını anlat, sonra tarihteki büyük dönemleri ve olayları ekle. Bu alanı doldurursan yapay zekâ kullanılır ve oyunun açılması belirgin biçimde uzar. (İsteğe bağlı)"
+  },
+  "options": {
+    "test_mode": "Kurallarla çalışan deneme modunu aç"
+  },
+  "actions": {
+    "start": "Başlat"
+  },
+  "messages": {
+    "load_failed": "Ayarlar yüklenemedi",
+    "start_success": "Ayarlar kaydedildi, dünya kuruluyor...",
+    "start_failed": "Oyun başlatılamadı"
+  },
+  "fallback_map": {
+    "name": "Orta Diyar: Dokuz Eyalet",
+    "desc": ""
+  }
+}

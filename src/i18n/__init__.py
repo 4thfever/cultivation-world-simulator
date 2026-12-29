@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Optional
 
 from src.i18n.locale_registry import coerce_locale_code, get_default_locale, get_fallback_locale
+from src.i18n.turkish_suffix import apply_turkish_suffixes
 
 # Cache for loaded translations.
 _translations: dict[str, Optional[gettext.GNUTranslations]] = {}
@@ -147,6 +148,11 @@ def _has_explicit_translation_entry(
     return False
 
 
+def _format(translated: str, lang: str, kwargs: dict) -> str:
+    text = translated.format(**kwargs)
+    return apply_turkish_suffixes(text) if lang == "tr-TR" else text
+
+
 def t(message: str, **kwargs) -> str:
     """
     Translate a message and format with kwargs.
@@ -185,7 +191,7 @@ def t(message: str, **kwargs) -> str:
     
     if kwargs:
         try:
-            return translated.format(**kwargs)
+            return _format(translated, _get_current_lang(), kwargs)
         except KeyError as e:
             # If format fails, return translated string without formatting.
             return translated
@@ -201,7 +207,7 @@ def t_for_locale(message: str, lang_code: str, **kwargs) -> str:
 
     if kwargs:
         try:
-            return translated.format(**kwargs)
+            return _format(translated, lang_code, kwargs)
         except KeyError:
             return translated
     return translated

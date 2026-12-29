@@ -1,0 +1,179 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cultivation-world-simulator 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-20 00:00+0000\n"
+"PO-Revision-Date: 2024-01-20 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: tr-TR\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"\n"
+"--- Current Effects Detail ---"
+msgstr ""
+"\n"
+"--- Etkin Etkilerin Ayrıntısı ---"
+
+msgid "Contains elements: {elements}"
+msgstr "Elementleri: {elements}"
+
+msgid "Identity: {identity}"
+msgstr "Kimlik: {identity}"
+
+msgid "No additional effects"
+msgstr "Ek etki yok"
+
+msgid "Performing {action}"
+msgstr "Yaptığı: {action}"
+
+msgid "Realm: {realm}"
+msgstr "Âlem: {realm}"
+
+# Feedback labels
+msgid "feedback_accept"
+msgstr "Kabul Et"
+
+msgid "feedback_attack"
+msgstr "Kal ve Dövüş"
+
+msgid "feedback_escape"
+msgstr "Kaç"
+
+msgid "feedback_move_away_from_avatar"
+msgstr "Uzaklaşmaya Çalış"
+
+msgid "feedback_move_away_from_region"
+msgstr "Buradan Ayrıl"
+
+msgid "feedback_reject"
+msgstr "Reddet"
+
+msgid "Goldfinger"
+msgstr "Altın Parmak"
+
+msgid "{avatar} attempted to escape from {target}: {result}"
+msgstr "{avatar}, {target}~den kaçmayı denedi: {result}"
+
+msgid "{avatar} attempts to escape from {target}"
+msgstr "{avatar}, {target}~den kaçmaya çalışıyor"
+
+msgid "{avatar} attempts to tame spirit beast at {location}"
+msgstr ""
+"{avatar} bir ruh canavarını evcilleştirmeye çalışıyor. Yer: {location}"
+
+msgid "{avatar} begins harvesting at {location}"
+msgstr "{avatar} bitki toplamaya başladı. Yer: {location}"
+
+msgid "{avatar} begins hunting at {location}"
+msgstr "{avatar} avlanmaya başladı. Yer: {location}"
+
+msgid "{avatar} begins leaving {region}"
+msgstr "{avatar} bölgeden ayrılıyor: {region}"
+
+msgid "{avatar} begins mining at {location}"
+msgstr "{avatar} maden kazmaya başladı. Yer: {location}"
+
+msgid "{avatar} begins moving away from {target}"
+msgstr "{avatar}, {target}~den uzaklaşmaya başladı"
+
+msgid "{avatar} begins moving toward {direction}"
+msgstr "{avatar} yola çıktı. Yön: {direction}"
+
+msgid "{avatar} begins moving toward {region}"
+msgstr "{avatar} yola çıktı. Hedef: {region}"
+
+msgid "{avatar} begins moving toward {target}"
+msgstr "{avatar}, {target}~in yanına gitmek için yola çıktı"
+
+msgid "{avatar} begins nurturing {weapon}"
+msgstr "{avatar} silahını beslemeye başladı: {weapon}"
+
+msgid "{avatar} begins respiring at {location}, {efficiency}"
+msgstr "{avatar} Qi solumaya başladı, {efficiency}. Yer: {location}"
+
+msgid "{avatar} begins resting and healing at {location}"
+msgstr "{avatar} dinlenip yaralarını sarmaya başladı. Yer: {location}"
+
+msgid "{avatar} breakthrough result: {result}"
+msgstr "{avatar} atılımının sonucu: {result}"
+
+msgid "tribulation_inner_demon"
+msgstr "iç şeytan"
+
+msgid "tribulation_lightning_tribulation"
+msgstr "yıldırım"
+
+msgid "tribulation_body_reforging"
+msgstr "beden"
+
+msgid "tribulation_vengeance"
+msgstr "intikam"
+
+msgid "tribulation_love_tribulation"
+msgstr "aşk"
+
+msgid "tribulation_solar_force"
+msgstr "güneş gücü"
+
+msgid "tribulation_thunderflame"
+msgstr "yıldırım ateşi"
+
+msgid "tribulation_wind_disaster"
+msgstr "fırtına"
+
+msgid "tribulation_nether_prison"
+msgstr "yeraltı zindanı"
+
+msgid "tribulation_demonic_tribulation"
+msgstr "şeytani"
+
+msgid "{avatar} encountered {calamity} tribulation, breakthrough {result}"
+msgstr ""
+"{avatar} atılımda bir sınamayla karşılaştı ({calamity}). Atılım {result}"
+
+msgid "{avatar} finished harvesting, obtained: {materials}"
+msgstr "{avatar} toplamayı bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} finished hunting, obtained: {materials}"
+msgstr "{avatar} avı bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} finished mining, obtained: {materials}"
+msgstr "{avatar} madenciliği bitirdi. Elde ettikleri: {materials}"
+
+msgid "{avatar} finished moving toward {direction}"
+msgstr "{avatar} yolunu tamamladı. Yön: {direction}"
+
+msgid "{avatar} spent {price} spirit stones in town, {action} {item}{suffix}"
+msgstr "{avatar} şehirde {price} ruh taşına \"{item}\" {action}{suffix}"
+
+msgid "{avatar} starts {action}"
+msgstr "{avatar} başladı: {action}"
+
+msgid "{label}: {names}"
+msgstr "{label}: {names}"
+
+# Complex Formatted String (get_other_avatar_info)
+msgid ""
+"{name}, Nickname: {nickname}, Realm: {realm}, Relation: {relation}, Sect: "
+"{sect}, Alignment: {alignment}, Appearance: {appearance}, Goldfinger: "
+"{goldfinger}, Technique: {technique}, Weapon: {weapon}, Auxiliary: {aux}, "
+"HP: {hp}"
+msgstr ""
+"{name}, Lakap: {nickname}, Âlem: {realm}, İlişki: {relation}, Tarikat: "
+"{sect}, Taraf: {alignment}, Görünüş: {appearance}, Altın Parmak: "
+"{goldfinger}, Teknik: {technique}, Silah: {weapon}, Yardımcı: {aux}, Can: "
+"{hp}"
+
+msgid "{name}, Realm: {realm}"
+msgstr "{name}, Âlem: {realm}"
+
+msgid "{region} does not sell {item}"
+msgstr "{region} bölgesinde satılmıyor: {item}"
+
+msgid "{sect} {rank}"
+msgstr "{sect} {rank}"
