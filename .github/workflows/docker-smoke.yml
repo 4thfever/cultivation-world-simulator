@@ -61,7 +61,8 @@ jobs:
           if-no-files-found: ignore
 
   docker-frontend-browser-smoke:
-    runs-on: ubuntu-latest
+    # The locked Playwright version does not support Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     needs: docker-build
 

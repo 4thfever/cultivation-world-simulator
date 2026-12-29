@@ -4,6 +4,7 @@ from unittest.mock import AsyncMock, patch
 
 import pytest
 
+from src.systems import fate_revelation
 from src.systems.fate_revelation import (
     FATE_REVELATION_EVENT_TYPE,
     is_valid_oracle_text,
@@ -35,7 +36,7 @@ def test_should_not_trigger_when_avatar_already_has_fate(dummy_avatar, monkeypat
 
 
 def test_should_not_trigger_when_probability_zero(dummy_avatar, monkeypatch):
-    monkeypatch.setattr("src.systems.fate_revelation.CONFIG.world.fate_revelation_probability", 0.0)
+    monkeypatch.setitem(fate_revelation.CONFIG.world, "fate_revelation_probability", 0.0)
     monkeypatch.setattr("src.systems.fate_revelation.random.random", lambda: 0.0)
 
     assert should_trigger_fate_revelation(dummy_avatar) is False
@@ -44,7 +45,7 @@ def test_should_not_trigger_when_probability_zero(dummy_avatar, monkeypatch):
 @pytest.mark.asyncio
 async def test_try_trigger_fate_revelation_writes_avatar_and_event(dummy_avatar, monkeypatch):
     dummy_avatar.fate_revelation = None
-    monkeypatch.setattr("src.systems.fate_revelation.CONFIG.world.fate_revelation_probability", 1.0)
+    monkeypatch.setitem(fate_revelation.CONFIG.world, "fate_revelation_probability", 1.0)
     monkeypatch.setattr("src.systems.fate_revelation.random.random", lambda: 0.0)
 
     llm_result = {
@@ -76,7 +77,7 @@ async def test_try_trigger_fate_revelation_writes_avatar_and_event(dummy_avatar,
 @pytest.mark.asyncio
 async def test_try_trigger_fate_revelation_rejects_bad_oracle(dummy_avatar, monkeypatch):
     dummy_avatar.fate_revelation = None
-    monkeypatch.setattr("src.systems.fate_revelation.CONFIG.world.fate_revelation_probability", 1.0)
+    monkeypatch.setitem(fate_revelation.CONFIG.world, "fate_revelation_probability", 1.0)
     monkeypatch.setattr("src.systems.fate_revelation.random.random", lambda: 0.0)
 
     llm_result = {

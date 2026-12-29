@@ -86,8 +86,8 @@ def isolate_save_path(monkeypatch, tmp_path):
     temp_saves.mkdir(parents=True, exist_ok=True)
     
     # 1. Patch current CONFIG
-    # CONFIG.paths is likely an OmegaConf object or dict-like
-    monkeypatch.setattr(CONFIG.paths, "saves", temp_saves)
+    # DictConfig stores keys outside __dict__, so setattr rollback can delete them.
+    monkeypatch.setitem(CONFIG.paths, "saves", temp_saves)
     
     # 2. Patch load_config to ensure any reloads also use temp dir
     original_load_config = src.utils.config.load_config

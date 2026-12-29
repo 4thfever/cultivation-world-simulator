@@ -76,8 +76,8 @@ def test_resolve_template_path_falls_back_across_registered_locales(tmp_path, mo
         fallback_file = fallback_templates / "custom_content.txt"
         fallback_file.write_text("fallback", encoding="utf-8")
 
-        monkeypatch.setattr(CONFIG.paths, "templates", current_templates)
-        monkeypatch.setattr(CONFIG.paths, "locales", locales_dir)
+        monkeypatch.setitem(CONFIG.paths, "templates", current_templates)
+        monkeypatch.setitem(CONFIG.paths, "locales", locales_dir)
 
         assert _resolve_template_path("custom_content.txt") == fallback_file
 
