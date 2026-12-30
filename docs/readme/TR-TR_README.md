@@ -7,7 +7,6 @@
 # Yetişim Dünyası Simülatörü (Cultivation World Simulator)
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
-[![LINUX DO](https://img.shields.io/badge/LINUX.DO-Topluluk-2EA44F)](https://linux.do/t/topic/2439437)
 [![Bilibili](https://img.shields.io/badge/Bilibili-Videoyu_izle-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
 ![QQ Group](https://img.shields.io/badge/QQ%20Grubu-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Kat%C4%B1l-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
@@ -236,7 +235,6 @@ Bu repo için paylaşım yapan herkese teşekkürler.
 
 - [cultivation-world-simulator-api-skill](https://github.com/RealityError/cultivation-world-simulator-api-skill)
 - [cultivation-world-simulator-android](https://github.com/RealityError/cultivation-world-simulator-android)
-- [LINUX DO topluluğundaki paylaşım](https://linux.do/t/topic/2439437)
 
 ## 👥 Katkıda bulunanlar
 
