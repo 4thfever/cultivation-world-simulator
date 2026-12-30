@@ -8,7 +8,6 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
 [![Bilibili](https://img.shields.io/badge/Bilibili-Videoyu_izle-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
-![QQ Group](https://img.shields.io/badge/QQ%20Grubu-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Kat%C4%B1l-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
 [![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-%C3%9Ccretsiz-313131?logo=epicgames&logoColor=white)](https://store.epicgames.com/p/ai-cultivation-world-simulator-adebb8)
 
@@ -129,7 +128,7 @@ Kodu değiştirecek ya da hata ayıklayacak geliştiriciler için.
 3. **Arayüzü aç**
    Geliştirme modu ön uç sunucusunu kendiliğinden başlatır. Başlangıç günlüğünde yazan adrese git, bu adres genellikle `http://localhost:5173` olur.
 
-### Yöntem 2: Docker ile tek komutla kurulum (denenmedi)
+### Yöntem 2: Docker ile tek komutla kurulum
 
 Ortam ayarlamak gerekmez, doğrudan çalıştır:
 
@@ -213,7 +212,6 @@ Saf, keyifli, dolaysız ve yaşayan bir yetişim dünyasının içinde olma hiss
 Projeyle ilgili soruların ya da önerilerin varsa Issue açabilirsin.
 
 - **Bilibili**: [Takip et](https://space.bilibili.com/527346837)
-- **QQ grubu**: `1071821688` (giriş sorusunun cevabı: 肥桥今天吃什么)
 - **Discord**: [Topluluğa katıl](https://discord.gg/3Wnjvc7K)
 
 ---

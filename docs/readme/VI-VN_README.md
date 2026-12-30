@@ -8,7 +8,6 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
 [![Bilibili](https://img.shields.io/badge/Bilibili-%E6%9F%A5%E7%9C%8B%E8%A6%96%E9%A0%BB-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
-![QQ Group](https://img.shields.io/badge/QQ%E7%BE%A4-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
 [![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-Get%20It%20Free-313131?logo=epicgames&logoColor=white)](https://store.epicgames.com/p/ai-cultivation-world-simulator-adebb8)
 
@@ -130,7 +129,7 @@ Phù hợp cho nhà phát triển cần sửa code hoặc debug.
 3. **Mở frontend**
    Chế độ phát triển sẽ tự khởi chạy frontend dev server. Hãy mở địa chỉ frontend hiện trong log khởi động, thông thường là `http://localhost:5173`.
 
-### Cách 2: Triển khai Docker một lệnh (chưa thử nghiệm)
+### Cách 2: Triển khai Docker một lệnh
 
 Không cần tự cấu hình môi trường, chỉ cần chạy:
 
@@ -214,7 +213,6 @@ Tôi muốn tạo ra một cảm giác nhập vai thuần túy, trực tiếp, s
 Nếu bạn có bất kỳ câu hỏi hoặc góp ý nào về dự án, cứ tự nhiên mở Issue.
 
 - **Bilibili**: [Theo dõi](https://space.bilibili.com/527346837)
-- **QQ Group**: `1071821688` (Câu trả lời xác thực: 肥桥今天吃什么)
 - **Discord**: [Tham gia cộng đồng](https://discord.gg/3Wnjvc7K)
 
 ---

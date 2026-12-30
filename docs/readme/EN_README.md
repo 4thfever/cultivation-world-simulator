@@ -8,7 +8,6 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
 [![Bilibili](https://img.shields.io/badge/Bilibili-Watch_Video-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
-![QQ Group](https://img.shields.io/badge/QQ%20Group-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
 [![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-Get%20It%20Free-313131?logo=epicgames&logoColor=white)](https://store.epicgames.com/p/ai-cultivation-world-simulator-adebb8)
 
@@ -130,7 +129,7 @@ Suitable for developers who need to modify code or debug.
 3. **Visit Frontend**
    Development mode will automatically pull up the frontend development server. Please visit the frontend address shown in the startup logs, usually `http://localhost:5173`.
 
-### Method 2: Docker One-click Deployment (Untested)
+### Method 2: Docker One-click Deployment
 
 No environment configuration required, just run directly:
 
@@ -214,7 +213,6 @@ I hope to create a pure, happy, direct, and living sense of immersion in the cul
 If you have any questions or suggestions for the project, welcome to submit an Issue.
 
 - **Bilibili**: [Click to Follow](https://space.bilibili.com/527346837)
-- **QQ Group**: `1071821688` (Answer to join: 肥桥今天吃什么)
 - **Discord**: [Join Community](https://discord.gg/3Wnjvc7K)
 
 ---

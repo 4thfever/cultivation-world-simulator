@@ -8,7 +8,6 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
 [![Bilibili](https://img.shields.io/badge/Bilibili-%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
-![QQ 群](https://img.shields.io/badge/QQ%E7%BE%A4-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
 [![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-Get%20It%20Free-313131?logo=epicgames&logoColor=white)](https://store.epicgames.com/p/ai-cultivation-world-simulator-adebb8)
 
@@ -130,7 +129,7 @@
 3. **フロントエンドへのアクセス**
    開発モードではフロントエンド開発サーバーが自動的に立ち上がります。起動ログに表示されているフロントエンドのアドレス（通常は `http://localhost:5173`）にアクセスしてください。
 
-### 方法 2: Docker ワンクリックデプロイ（未テスト）
+### 方法 2: Docker ワンクリックデプロイ
 
 環境設定は不要で、直接実行するだけです：
 
@@ -214,7 +213,6 @@ docker-compose up -d --build
 プロジェクトに関する質問や提案があれば、Issue を提出してください。
 
 - **Bilibili**: [フォローはこちら](https://space.bilibili.com/527346837)
-- **QQ 群**: `1071821688` (入群の答え：肥桥今天吃什么)
 - **Discord**: [コミュニティに参加](https://discord.gg/3Wnjvc7K)
 
 ---

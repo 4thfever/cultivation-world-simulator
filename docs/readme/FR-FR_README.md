@@ -8,7 +8,6 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
 [![Bilibili](https://img.shields.io/badge/Bilibili-Voir_la_vidéo-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
-![QQ Group](https://img.shields.io/badge/Groupe%20QQ-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Rejoindre-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
 [![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-Gratuit-313131?logo=epicgames&logoColor=white)](https://store.epicgames.com/p/ai-cultivation-world-simulator-adebb8)
 
@@ -134,7 +133,7 @@ Adaptée aux développeurs et aux personnes qui veulent modifier ou inspecter le
 
    En mode développement, le serveur frontend est lancé automatiquement. L'adresse habituelle est `http://localhost:5173`.
 
-### Méthode 2 : déploiement Docker en une commande (non testé)
+### Méthode 2 : déploiement Docker en une commande
 
 ```bash
 git clone https://github.com/4thfever/cultivation-world-simulator.git
@@ -218,7 +217,6 @@ Le but est de créer un monde de cultivation vivant, direct et immersif : ni sim
 Pour toute question ou suggestion, ouvrez une Issue.
 
 - **Bilibili** : [Suivre](https://space.bilibili.com/527346837)
-- **Groupe QQ** : `1071821688` (réponse pour rejoindre : 肥桥今天吃什么)
 - **Discord** : [Rejoindre la communauté](https://discord.gg/3Wnjvc7K)
 
 ---

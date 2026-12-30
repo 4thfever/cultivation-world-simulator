@@ -8,7 +8,6 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/4thfever/cultivation-world-simulator?style=social)
 [![Bilibili](https://img.shields.io/badge/Bilibili-%E6%9F%A5%E7%9C%8B%E8%A7%86%E9%A2%91-FB7299?logo=bilibili)](https://space.bilibili.com/527346837)
-![QQ Group](https://img.shields.io/badge/QQ%E7%BE%A4-1071821688-deepskyblue?logo=tencent-qq&logoColor=white)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/3Wnjvc7K)
 [![Epic Games Store](https://img.shields.io/badge/Epic%20Games%20Store-Get%20It%20Free-313131?logo=epicgames&logoColor=white)](https://store.epicgames.com/p/ai-cultivation-world-simulator-adebb8)
 
@@ -130,7 +129,7 @@
 3. **访问前端**
    开发模式会自动拉起前端开发服务器，请访问启动日志中显示的前端地址，通常为 `http://localhost:5173`。
 
-### 方式二：Docker 一键部署（未测试）
+### 方式二：Docker 一键部署
 
 无需配置环境，直接运行即可：
 
@@ -214,7 +213,6 @@ docker-compose up -d --build
 如果您对项目有任何问题或建议，欢迎提交 Issue。
 
 - **Bilibili**: [点击关注](https://space.bilibili.com/527346837)
-- **QQ群**: `1071821688` (入群答案：肥桥今天吃什么)
 - **Discord**: [加入社区](https://discord.gg/3Wnjvc7K)
 
 ---
